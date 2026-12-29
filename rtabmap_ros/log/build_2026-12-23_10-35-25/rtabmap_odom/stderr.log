@@ -1,0 +1,31 @@
+/usr/bin/ld: librtabmap_odom_plugins.so: undefined reference to `rtabmap::LaserScan::isScanHasFMCW(rtabmap::LaserScan::Format const&)'
+collect2: error: ld returned 1 exit status
+gmake[2]: *** [CMakeFiles/rtabmap_icp_odometry.dir/build.make:524: icp_odometry] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:278: CMakeFiles/rtabmap_icp_odometry.dir/all] Error 2
+gmake[1]: *** Waiting for unfinished jobs....
+/usr/bin/ld: librtabmap_odom_plugins.so: undefined reference to `rtabmap::LaserScan::isScanHasFMCW(rtabmap::LaserScan::Format const&)'
+collect2: error: ld returned 1 exit status
+gmake[2]: *** [CMakeFiles/rtabmap_rgbd_odometry.dir/build.make:524: rgbd_odometry] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:224: CMakeFiles/rtabmap_rgbd_odometry.dir/all] Error 2
+/usr/bin/ld: librtabmap_odom_plugins.so: undefined reference to `rtabmap::LaserScan::isScanHasFMCW(rtabmap::LaserScan::Format const&)'
+collect2: error: ld returned 1 exit status
+gmake[2]: *** [CMakeFiles/rtabmap_stereo_odometry.dir/build.make:524: stereo_odometry] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:251: CMakeFiles/rtabmap_stereo_odometry.dir/all] Error 2
+/usr/bin/ld: librtabmap_odom_plugins.so: undefined reference to `rtabmap::LaserScan::isScanHasFMCW(rtabmap::LaserScan::Format const&)'
+collect2: error: ld returned 1 exit status
+gmake[2]: *** [CMakeFiles/test_stereo_odometry.dir/build.make:568: test_stereo_odometry] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:365: CMakeFiles/test_stereo_odometry.dir/all] Error 2
+/usr/bin/ld: librtabmap_odom_plugins.so: undefined reference to `rtabmap::LaserScan::isScanHasFMCW(rtabmap::LaserScan::Format const&)'
+collect2: error: ld returned 1 exit status
+gmake[2]: *** [CMakeFiles/test_odometry_ros.dir/build.make:568: test_odometry_ros] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:307: CMakeFiles/test_odometry_ros.dir/all] Error 2
+/usr/bin/ld: librtabmap_odom_plugins.so: undefined reference to `rtabmap::LaserScan::isScanHasFMCW(rtabmap::LaserScan::Format const&)'
+collect2: error: ld returned 1 exit status
+gmake[2]: *** [CMakeFiles/test_rgbd_odometry.dir/build.make:568: test_rgbd_odometry] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:336: CMakeFiles/test_rgbd_odometry.dir/all] Error 2
+/usr/bin/ld: CMakeFiles/test_icp_odometry.dir/test/test_icp_odometry.cpp.o: in function `rtabmap::LaserScan::hasFMCW() const':
+test_icp_odometry.cpp:(.text._ZNK7rtabmap9LaserScan7hasFMCWEv[_ZNK7rtabmap9LaserScan7hasFMCWEv]+0x1c): undefined reference to `rtabmap::LaserScan::isScanHasFMCW(rtabmap::LaserScan::Format const&)'
+collect2: error: ld returned 1 exit status
+gmake[2]: *** [CMakeFiles/test_icp_odometry.dir/build.make:568: test_icp_odometry] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:394: CMakeFiles/test_icp_odometry.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

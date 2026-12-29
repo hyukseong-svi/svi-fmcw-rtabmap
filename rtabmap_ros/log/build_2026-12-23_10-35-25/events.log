@@ -1,0 +1,660 @@
+[0.000000] (-) TimerEvent: {}
+[0.000050] (-) JobUnselected: {'identifier': 'rtabmap_conversions'}
+[0.000063] (-) JobUnselected: {'identifier': 'rtabmap_costmap_plugins'}
+[0.000071] (-) JobUnselected: {'identifier': 'rtabmap_demos'}
+[0.000076] (-) JobUnselected: {'identifier': 'rtabmap_examples'}
+[0.000081] (-) JobUnselected: {'identifier': 'rtabmap_launch'}
+[0.000087] (-) JobUnselected: {'identifier': 'rtabmap_msgs'}
+[0.000092] (-) JobUnselected: {'identifier': 'rtabmap_python'}
+[0.000097] (-) JobUnselected: {'identifier': 'rtabmap_ros'}
+[0.000102] (-) JobUnselected: {'identifier': 'rtabmap_rviz_plugins'}
+[0.000143] (-) JobUnselected: {'identifier': 'rtabmap_slam'}
+[0.000155] (-) JobUnselected: {'identifier': 'rtabmap_sync'}
+[0.000161] (-) JobUnselected: {'identifier': 'rtabmap_util'}
+[0.000167] (-) JobUnselected: {'identifier': 'rtabmap_viz'}
+[0.000173] (rtabmap_odom) JobQueued: {'identifier': 'rtabmap_odom', 'dependencies': OrderedDict([('rtabmap_msgs', '/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_msgs'), ('rtabmap_conversions', '/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_conversions'), ('rtabmap_sync', '/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_sync'), ('rtabmap_util', '/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_util')])}
+[0.000185] (rtabmap_odom) JobStarted: {'identifier': 'rtabmap_odom'}
+[0.011241] (rtabmap_odom) JobProgress: {'identifier': 'rtabmap_odom', 'progress': 'cmake'}
+[0.011285] (rtabmap_odom) Command: {'cmd': ['/usr/bin/cmake', '/home/hyukseong/code_devel01/rtabmap_ros/rtabmap_odom', '-DCMAKE_CXX_FLAGS=-I/home/hyukseong/code_devel01/rtabmap/corelib/include -I/home/hyukseong/code_devel01/rtabmap_ros/rtabmap_conversions/include', '-DRTABMap_DIR=/home/hyukseong/ros2_ws/install/rtabmap/lib/rtabmap-0.24', '-DCMAKE_INSTALL_PREFIX=/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_odom'], 'cwd': '/home/hyukseong/code_devel01/rtabmap_ros/build/rtabmap_odom', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('EGL_PLATFORM', 'wayland'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('AUTO_LOCAL_ROUTING', 'false'), ('RUBBER_DUCK_AGENT', 'true'), ('SEARCH_SUBAGENT_MODEL', 'copilot-search-a'), ('COPILOT_EXP_COPILOT_CLI_EXECUTION_SUBAGENT', 'false'), ('AI_AGENT', 'github_copilot_vscode_agent'), ('USER', 'hyukseong'), ('XDG_SESSION_TYPE', 'wayland'), ('GIT_ASKPASS', ''), ('SHLVL', '0'), ('LD_LIBRARY_PATH', '/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_conversions/lib:/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_msgs/lib:/home/hyukseong/ros2_ws/install/spark_fast_lio/lib:/home/hyukseong/ros2_ws/install/rtabmap_slam/lib:/home/hyukseong/ros2_ws/install/rtabmap_odom/lib:/home/hyukseong/ros2_ws/install/rtabmap_util/lib:/home/hyukseong/ros2_ws/install/rtabmap_sync/lib:/home/hyukseong/ros2_ws/install/rtabmap_rviz_plugins/lib:/home/hyukseong/ros2_ws/install/rtabmap_conversions/lib:/home/hyukseong/ros2_ws/install/rtabmap_msgs/lib:/home/hyukseong/ros2_ws/install/rtabmap_costmap_plugins/lib:/home/hyukseong/ros2_ws/install/rtabmap/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/hyukseong'), ('CHROME_DESKTOP', 'com.microsoft.VSCode.desktop'), ('GIT_CONFIG_COUNT', '3'), ('OLDPWD', '/home/hyukseong/code_devel01'), ('DESKTOP_SESSION', 'ubuntu'), ('COPILOT_CLI_RUN_AS_NODE', '1'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/com.microsoft.VSCode.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('MANAGERPID', '2510'), ('COPILOT_CLI', '1'), ('SYSTEMD_EXEC_PID', '2697'), ('IM_CONFIG_CHECK_ENV', '1'), ('SSH_ASKPASS', ''), ('ANTHROPIC_ADVISOR', 'false'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '5459'), ('COPILOT_HOME', '/home/hyukseong/.copilot'), ('GIT_OPTIONAL_LOCKS', '0'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/hyukseong/ros2_ws/install'), ('GCM_INTERACTIVE', 'Never'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'hyukseong'), ('JOURNAL_STREAM', '8:32099'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('SKILL_CHAR_BUDGET', '30000'), ('PKG_CONFIG_PATH', '/home/hyukseong/ros2_ws/install/rtabmap/lib/x86_64-linux-gnu/pkgconfig:/home/hyukseong/ros2_ws/install/rtabmap/lib/pkgconfig'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'hyukseong'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('WINML_LOCAL_MODELS', 'false'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('GIT_CONFIG_VALUE_0', 'explicit'), ('PATH', '/home/hyukseong/.local/bin:/home/hyukseong/ros2_ws/install/rtabmap/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/usr/share/code/resources/app/node_modules.asar.unpacked/@vscode/ripgrep-universal/bin/linux-x64:/usr/share/code/resources/app/node_modules.asar.unpacked/@github/copilot-sdk-linux-x64/ripgrep/bin/linux-x64'), ('SESSION_MANAGER', 'local/SVI-Alienware18-Area51:@/tmp/.ICE-unix/2668,unix/SVI-Alienware18-Area51:/tmp/.ICE-unix/2668'), ('INVOCATION_ID', 'b9bf014989244c80abba07636cbbb5fa'), ('GIT_CONFIG_VALUE_1', 'never'), ('CLAUDE_CODE_DISABLE_PRECOMPACT_SKIP', '1'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_SETUP_DISPLAY', ':1'), ('GIT_CONFIG_VALUE_2', ''), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.P8PF03'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_conversions:/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_msgs:/home/hyukseong/ros2_ws/install/spark_fast_lio:/home/hyukseong/ros2_ws/install/rtabmap_ros:/home/hyukseong/ros2_ws/install/rtabmap_launch:/home/hyukseong/ros2_ws/install/isaac_sim_mobile_robot_rtab_map:/home/hyukseong/ros2_ws/install/rtabmap_demos:/home/hyukseong/ros2_ws/install/rtabmap_examples:/home/hyukseong/ros2_ws/install/rtabmap_viz:/home/hyukseong/ros2_ws/install/rtabmap_slam:/home/hyukseong/ros2_ws/install/rtabmap_odom:/home/hyukseong/ros2_ws/install/rtabmap_util:/home/hyukseong/ros2_ws/install/rtabmap_sync:/home/hyukseong/ros2_ws/install/rtabmap_rviz_plugins:/home/hyukseong/ros2_ws/install/rtabmap_python:/home/hyukseong/ros2_ws/install/rtabmap_conversions:/home/hyukseong/ros2_ws/install/rtabmap_msgs:/home/hyukseong/ros2_ws/install/rtabmap_costmap_plugins:/home/hyukseong/ros2_ws/install/isaac-sim-mobile-robot-rtab-map:/opt/ros/humble'), ('COPILOT_AGENT_SESSION_ID', 'e8334277-5e23-4a36-8afa-62a7bd791ed8'), ('SHELL', '/bin/bash'), ('COPILOT_RUNTIME_PROCESS_FILE_LOGGING', '1'), ('GIT_TERMINAL_PROMPT', '0'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('GIT_CONFIG_KEY_0', 'safe.bareRepository'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GIT_CONFIG_KEY_1', 'credential.interactive'), ('GIT_CONFIG_KEY_2', 'core.fsmonitor'), ('COPILOT_MCP_APPS', 'true'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/hyukseong/code_devel01/rtabmap_ros/build/rtabmap_odom'), ('AUTO_APPROVAL', 'true'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('COPILOT_ENABLE_BUILTIN_GITHUB_MCP', 'true'), ('PYTHONPATH', '/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_msgs/local/lib/python3.10/dist-packages:/home/hyukseong/ros2_ws/build/rtabmap_python:/home/hyukseong/ros2_ws/install/rtabmap_python/lib/python3.10/site-packages:/home/hyukseong/ros2_ws/install/rtabmap_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COPILOT_EXP_COPILOT_CLI_EXECUTION_SUBAGENT_MODEL', 'gpt-5.6-luna'), ('COLCON', '1'), ('COPILOT_CLI_ENABLED_FEATURE_FLAGS', 'SHELL_SPAWN_BACKEND,DYNAMIC_AUTO_TIERS'), ('CMAKE_PREFIX_PATH', '/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_conversions:/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_msgs:/home/hyukseong/ros2_ws/install/spark_fast_lio:/home/hyukseong/ros2_ws/install/rtabmap_ros:/home/hyukseong/ros2_ws/install/rtabmap_launch:/home/hyukseong/ros2_ws/install/isaac_sim_mobile_robot_rtab_map:/home/hyukseong/ros2_ws/install/rtabmap_demos:/home/hyukseong/ros2_ws/install/rtabmap_examples:/home/hyukseong/ros2_ws/install/rtabmap_viz:/home/hyukseong/ros2_ws/install/rtabmap_slam:/home/hyukseong/ros2_ws/install/rtabmap_odom:/home/hyukseong/ros2_ws/install/rtabmap_util:/home/hyukseong/ros2_ws/install/rtabmap_sync:/home/hyukseong/ros2_ws/install/rtabmap_rviz_plugins:/home/hyukseong/ros2_ws/install/rtabmap_conversions:/home/hyukseong/ros2_ws/install/rtabmap_msgs:/home/hyukseong/ros2_ws/install/rtabmap_costmap_plugins:/home/hyukseong/ros2_ws/install/rtabmap:/home/hyukseong/ros2_ws/install/isaac-sim-mobile-robot-rtab-map:/home/hyukseong/ros2_ws/install/rtabmap_python:/opt/ros/humble')]), 'shell': False}
+[0.019462] (rtabmap_odom) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.10.1 (/opt/ros/humble/share/ament_cmake_ros/cmake)\n'}
+[0.084858] (rtabmap_odom) StdoutLine: {'line': b'-- Found cv_bridge: 3.2.1 (/opt/ros/humble/share/cv_bridge/cmake)\n'}
+[0.099301] (-) TimerEvent: {}
+[0.099487] (rtabmap_odom) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.9 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[0.100383] (rtabmap_odom) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.9 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.102882] (rtabmap_odom) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.9 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[0.106945] (rtabmap_odom) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.116007] (rtabmap_odom) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.138248] (rtabmap_odom) StdoutLine: {'line': b'-- Found image_geometry: 3.2.1 (/opt/ros/humble/share/image_geometry/cmake)\n'}
+[0.138859] (rtabmap_odom) StdoutLine: {'line': b'-- Found laser_geometry: 2.4.1 (/opt/ros/humble/share/laser_geometry/cmake)\n'}
+[0.154185] (rtabmap_odom) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.4 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[0.154860] (rtabmap_odom) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[0.199389] (-) TimerEvent: {}
+[0.210983] (rtabmap_odom) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[0.230622] (rtabmap_odom) StdoutLine: {'line': b'-- Found message_filters: 4.3.20 (/opt/ros/humble/share/message_filters/cmake)\n'}
+[0.231560] (rtabmap_odom) StdoutLine: {'line': b'-- Found nav_msgs: 4.9.2 (/opt/ros/humble/share/nav_msgs/cmake)\n'}
+[0.238519] (rtabmap_odom) StdoutLine: {'line': b'-- Found pcl_conversions: 2.4.5 (/opt/ros/humble/share/pcl_conversions/cmake)\n'}
+[0.255520] (rtabmap_odom) StdoutLine: {'line': b'-- Eigen found (include: /usr/include/eigen3, version: 3.4.0)\n'}
+[0.270973] (rtabmap_odom) StdoutLine: {'line': b'-- FLANN found (include: /usr/include, lib: /usr/lib/x86_64-linux-gnu/libflann_cpp.so)\n'}
+[0.299478] (-) TimerEvent: {}
+[0.399627] (-) TimerEvent: {}
+[0.446960] (rtabmap_odom) StdoutLine: {'line': b'-- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)\n'}
+[0.450730] (rtabmap_odom) StdoutLine: {'line': b'-- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)\n'}
+[0.499737] (-) TimerEvent: {}
+[0.528323] (rtabmap_odom) StdoutLine: {'line': b'-- Eigen found (include: /usr/include/eigen3, version: 3.4.0)\n'}
+[0.532278] (rtabmap_odom) StdoutLine: {'line': b'-- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)\n'}
+[0.537124] (rtabmap_odom) StdoutLine: {'line': b'-- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)\n'}
+[0.599848] (-) TimerEvent: {}
+[0.613585] (rtabmap_odom) StdoutLine: {'line': b'-- Found Qhull version 8.0.2\n'}
+[0.690715] (rtabmap_odom) StdoutLine: {'line': b'-- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)\n'}
+[0.699882] (-) TimerEvent: {}
+[0.766071] (rtabmap_odom) StdoutLine: {'line': b'-- Found pcl_ros: 2.4.5 (/opt/ros/humble/share/pcl_ros/cmake)\n'}
+[0.772052] (rtabmap_odom) StdoutLine: {'line': b'-- Ensuring Eigen3 include directory is part of orocos-kdl CMake target\n'}
+[0.799970] (-) TimerEvent: {}
+[0.805436] (rtabmap_odom) StdoutLine: {'line': b'-- Found pluginlib: 5.1.5 (/opt/ros/humble/share/pluginlib/cmake)\n'}
+[0.811830] (rtabmap_odom) StdoutLine: {'line': b'-- Found rtabmap_conversions: 0.23.13 (/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_conversions/share/rtabmap_conversions/cmake)\n'}
+[0.835429] (rtabmap_odom) StdoutLine: {'line': b'-- Found rtabmap_util: 0.23.13 (/home/hyukseong/ros2_ws/install/rtabmap_util/share/rtabmap_util/cmake)\n'}
+[0.900077] (-) TimerEvent: {}
+[0.917289] (rtabmap_odom) StdoutLine: {'line': b"-- Found gtest sources under '/opt/ros/humble/src/gtest_vendor': C++ tests using 'Google Test' will be built\n"}
+[0.990242] (rtabmap_odom) StdoutLine: {'line': b'-- Configuring done\n'}
+[1.000175] (-) TimerEvent: {}
+[1.100338] (-) TimerEvent: {}
+[1.159822] (rtabmap_odom) StdoutLine: {'line': b'-- Generating done\n'}
+[1.188058] (rtabmap_odom) StdoutLine: {'line': b'-- Build files have been written to: /home/hyukseong/code_devel01/rtabmap_ros/build/rtabmap_odom\n'}
+[1.201026] (-) TimerEvent: {}
+[1.202165] (rtabmap_odom) CommandEnded: {'returncode': 0}
+[1.203061] (rtabmap_odom) JobProgress: {'identifier': 'rtabmap_odom', 'progress': 'build'}
+[1.203081] (rtabmap_odom) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/hyukseong/code_devel01/rtabmap_ros/build/rtabmap_odom', '--', '-j24', '-l24'], 'cwd': '/home/hyukseong/code_devel01/rtabmap_ros/build/rtabmap_odom', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('EGL_PLATFORM', 'wayland'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('AUTO_LOCAL_ROUTING', 'false'), ('RUBBER_DUCK_AGENT', 'true'), ('SEARCH_SUBAGENT_MODEL', 'copilot-search-a'), ('COPILOT_EXP_COPILOT_CLI_EXECUTION_SUBAGENT', 'false'), ('AI_AGENT', 'github_copilot_vscode_agent'), ('USER', 'hyukseong'), ('XDG_SESSION_TYPE', 'wayland'), ('GIT_ASKPASS', ''), ('SHLVL', '0'), ('LD_LIBRARY_PATH', '/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_conversions/lib:/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_msgs/lib:/home/hyukseong/ros2_ws/install/spark_fast_lio/lib:/home/hyukseong/ros2_ws/install/rtabmap_slam/lib:/home/hyukseong/ros2_ws/install/rtabmap_odom/lib:/home/hyukseong/ros2_ws/install/rtabmap_util/lib:/home/hyukseong/ros2_ws/install/rtabmap_sync/lib:/home/hyukseong/ros2_ws/install/rtabmap_rviz_plugins/lib:/home/hyukseong/ros2_ws/install/rtabmap_conversions/lib:/home/hyukseong/ros2_ws/install/rtabmap_msgs/lib:/home/hyukseong/ros2_ws/install/rtabmap_costmap_plugins/lib:/home/hyukseong/ros2_ws/install/rtabmap/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/hyukseong'), ('CHROME_DESKTOP', 'com.microsoft.VSCode.desktop'), ('GIT_CONFIG_COUNT', '3'), ('OLDPWD', '/home/hyukseong/code_devel01'), ('DESKTOP_SESSION', 'ubuntu'), ('COPILOT_CLI_RUN_AS_NODE', '1'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/com.microsoft.VSCode.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('MANAGERPID', '2510'), ('COPILOT_CLI', '1'), ('SYSTEMD_EXEC_PID', '2697'), ('IM_CONFIG_CHECK_ENV', '1'), ('SSH_ASKPASS', ''), ('ANTHROPIC_ADVISOR', 'false'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '5459'), ('COPILOT_HOME', '/home/hyukseong/.copilot'), ('GIT_OPTIONAL_LOCKS', '0'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/hyukseong/ros2_ws/install'), ('GCM_INTERACTIVE', 'Never'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'hyukseong'), ('JOURNAL_STREAM', '8:32099'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('SKILL_CHAR_BUDGET', '30000'), ('PKG_CONFIG_PATH', '/home/hyukseong/ros2_ws/install/rtabmap/lib/x86_64-linux-gnu/pkgconfig:/home/hyukseong/ros2_ws/install/rtabmap/lib/pkgconfig'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'hyukseong'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('WINML_LOCAL_MODELS', 'false'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('GIT_CONFIG_VALUE_0', 'explicit'), ('PATH', '/home/hyukseong/.local/bin:/home/hyukseong/ros2_ws/install/rtabmap/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/usr/share/code/resources/app/node_modules.asar.unpacked/@vscode/ripgrep-universal/bin/linux-x64:/usr/share/code/resources/app/node_modules.asar.unpacked/@github/copilot-sdk-linux-x64/ripgrep/bin/linux-x64'), ('SESSION_MANAGER', 'local/SVI-Alienware18-Area51:@/tmp/.ICE-unix/2668,unix/SVI-Alienware18-Area51:/tmp/.ICE-unix/2668'), ('INVOCATION_ID', 'b9bf014989244c80abba07636cbbb5fa'), ('GIT_CONFIG_VALUE_1', 'never'), ('CLAUDE_CODE_DISABLE_PRECOMPACT_SKIP', '1'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_SETUP_DISPLAY', ':1'), ('GIT_CONFIG_VALUE_2', ''), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.P8PF03'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_conversions:/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_msgs:/home/hyukseong/ros2_ws/install/spark_fast_lio:/home/hyukseong/ros2_ws/install/rtabmap_ros:/home/hyukseong/ros2_ws/install/rtabmap_launch:/home/hyukseong/ros2_ws/install/isaac_sim_mobile_robot_rtab_map:/home/hyukseong/ros2_ws/install/rtabmap_demos:/home/hyukseong/ros2_ws/install/rtabmap_examples:/home/hyukseong/ros2_ws/install/rtabmap_viz:/home/hyukseong/ros2_ws/install/rtabmap_slam:/home/hyukseong/ros2_ws/install/rtabmap_odom:/home/hyukseong/ros2_ws/install/rtabmap_util:/home/hyukseong/ros2_ws/install/rtabmap_sync:/home/hyukseong/ros2_ws/install/rtabmap_rviz_plugins:/home/hyukseong/ros2_ws/install/rtabmap_python:/home/hyukseong/ros2_ws/install/rtabmap_conversions:/home/hyukseong/ros2_ws/install/rtabmap_msgs:/home/hyukseong/ros2_ws/install/rtabmap_costmap_plugins:/home/hyukseong/ros2_ws/install/isaac-sim-mobile-robot-rtab-map:/opt/ros/humble'), ('COPILOT_AGENT_SESSION_ID', 'e8334277-5e23-4a36-8afa-62a7bd791ed8'), ('SHELL', '/bin/bash'), ('COPILOT_RUNTIME_PROCESS_FILE_LOGGING', '1'), ('GIT_TERMINAL_PROMPT', '0'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('GIT_CONFIG_KEY_0', 'safe.bareRepository'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GIT_CONFIG_KEY_1', 'credential.interactive'), ('GIT_CONFIG_KEY_2', 'core.fsmonitor'), ('COPILOT_MCP_APPS', 'true'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/hyukseong/code_devel01/rtabmap_ros/build/rtabmap_odom'), ('AUTO_APPROVAL', 'true'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('COPILOT_ENABLE_BUILTIN_GITHUB_MCP', 'true'), ('PYTHONPATH', '/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_msgs/local/lib/python3.10/dist-packages:/home/hyukseong/ros2_ws/build/rtabmap_python:/home/hyukseong/ros2_ws/install/rtabmap_python/lib/python3.10/site-packages:/home/hyukseong/ros2_ws/install/rtabmap_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COPILOT_EXP_COPILOT_CLI_EXECUTION_SUBAGENT_MODEL', 'gpt-5.6-luna'), ('COLCON', '1'), ('COPILOT_CLI_ENABLED_FEATURE_FLAGS', 'SHELL_SPAWN_BACKEND,DYNAMIC_AUTO_TIERS'), ('CMAKE_PREFIX_PATH', '/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_conversions:/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_msgs:/home/hyukseong/ros2_ws/install/spark_fast_lio:/home/hyukseong/ros2_ws/install/rtabmap_ros:/home/hyukseong/ros2_ws/install/rtabmap_launch:/home/hyukseong/ros2_ws/install/isaac_sim_mobile_robot_rtab_map:/home/hyukseong/ros2_ws/install/rtabmap_demos:/home/hyukseong/ros2_ws/install/rtabmap_examples:/home/hyukseong/ros2_ws/install/rtabmap_viz:/home/hyukseong/ros2_ws/install/rtabmap_slam:/home/hyukseong/ros2_ws/install/rtabmap_odom:/home/hyukseong/ros2_ws/install/rtabmap_util:/home/hyukseong/ros2_ws/install/rtabmap_sync:/home/hyukseong/ros2_ws/install/rtabmap_rviz_plugins:/home/hyukseong/ros2_ws/install/rtabmap_conversions:/home/hyukseong/ros2_ws/install/rtabmap_msgs:/home/hyukseong/ros2_ws/install/rtabmap_costmap_plugins:/home/hyukseong/ros2_ws/install/rtabmap:/home/hyukseong/ros2_ws/install/isaac-sim-mobile-robot-rtab-map:/home/hyukseong/ros2_ws/install/rtabmap_python:/opt/ros/humble')]), 'shell': False}
+[1.237292] (rtabmap_odom) StdoutLine: {'line': b'Consolidate compiler generated dependencies of target gtest_main\n'}
+[1.237419] (rtabmap_odom) StdoutLine: {'line': b'Consolidate compiler generated dependencies of target gtest\n'}
+[1.240548] (rtabmap_odom) StdoutLine: {'line': b'Consolidate compiler generated dependencies of target rtabmap_odom\n'}
+[1.244291] (rtabmap_odom) StdoutLine: {'line': b'[  8%] Building CXX object gtest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o\n'}
+[1.244418] (rtabmap_odom) StdoutLine: {'line': b'[  8%] Building CXX object gtest/CMakeFiles/gtest.dir/src/gtest-all.cc.o\n'}
+[1.256186] (rtabmap_odom) StdoutLine: {'line': b'[ 12%] Building CXX object CMakeFiles/rtabmap_odom.dir/src/OdometryROS.cpp.o\n'}
+[1.301113] (-) TimerEvent: {}
+[1.402180] (-) TimerEvent: {}
+[1.502428] (-) TimerEvent: {}
+[1.602792] (-) TimerEvent: {}
+[1.623633] (rtabmap_odom) StdoutLine: {'line': b'[ 16%] Linking CXX static library libgtest_main.a\n'}
+[1.645783] (rtabmap_odom) StdoutLine: {'line': b'[ 16%] Built target gtest_main\n'}
+[1.703011] (-) TimerEvent: {}
+[1.803322] (-) TimerEvent: {}
+[1.903704] (-) TimerEvent: {}
+[2.004064] (-) TimerEvent: {}
+[2.104376] (-) TimerEvent: {}
+[2.204704] (-) TimerEvent: {}
+[2.305063] (-) TimerEvent: {}
+[2.405369] (-) TimerEvent: {}
+[2.505678] (-) TimerEvent: {}
+[2.605918] (-) TimerEvent: {}
+[2.621136] (rtabmap_odom) StdoutLine: {'line': b'[ 20%] Linking CXX static library libgtest.a\n'}
+[2.656153] (rtabmap_odom) StdoutLine: {'line': b'[ 20%] Built target gtest\n'}
+[2.706136] (-) TimerEvent: {}
+[2.806438] (-) TimerEvent: {}
+[2.906741] (-) TimerEvent: {}
+[3.007023] (-) TimerEvent: {}
+[3.107343] (-) TimerEvent: {}
+[3.207503] (-) TimerEvent: {}
+[3.307767] (-) TimerEvent: {}
+[3.407938] (-) TimerEvent: {}
+[3.508117] (-) TimerEvent: {}
+[3.608315] (-) TimerEvent: {}
+[3.708568] (-) TimerEvent: {}
+[3.808856] (-) TimerEvent: {}
+[3.909055] (-) TimerEvent: {}
+[4.009306] (-) TimerEvent: {}
+[4.110214] (-) TimerEvent: {}
+[4.210394] (-) TimerEvent: {}
+[4.310689] (-) TimerEvent: {}
+[4.410965] (-) TimerEvent: {}
+[4.511139] (-) TimerEvent: {}
+[4.611306] (-) TimerEvent: {}
+[4.711468] (-) TimerEvent: {}
+[4.811755] (-) TimerEvent: {}
+[4.911878] (-) TimerEvent: {}
+[5.012065] (-) TimerEvent: {}
+[5.112240] (-) TimerEvent: {}
+[5.212409] (-) TimerEvent: {}
+[5.312671] (-) TimerEvent: {}
+[5.412924] (-) TimerEvent: {}
+[5.513091] (-) TimerEvent: {}
+[5.613381] (-) TimerEvent: {}
+[5.713559] (-) TimerEvent: {}
+[5.813843] (-) TimerEvent: {}
+[5.914039] (-) TimerEvent: {}
+[6.014207] (-) TimerEvent: {}
+[6.114479] (-) TimerEvent: {}
+[6.214811] (-) TimerEvent: {}
+[6.314987] (-) TimerEvent: {}
+[6.415150] (-) TimerEvent: {}
+[6.515336] (-) TimerEvent: {}
+[6.615640] (-) TimerEvent: {}
+[6.715935] (-) TimerEvent: {}
+[6.816226] (-) TimerEvent: {}
+[6.916510] (-) TimerEvent: {}
+[7.016771] (-) TimerEvent: {}
+[7.116990] (-) TimerEvent: {}
+[7.217161] (-) TimerEvent: {}
+[7.317345] (-) TimerEvent: {}
+[7.417526] (-) TimerEvent: {}
+[7.517781] (-) TimerEvent: {}
+[7.617994] (-) TimerEvent: {}
+[7.718279] (-) TimerEvent: {}
+[7.818438] (-) TimerEvent: {}
+[7.919283] (-) TimerEvent: {}
+[8.019458] (-) TimerEvent: {}
+[8.119919] (-) TimerEvent: {}
+[8.220086] (-) TimerEvent: {}
+[8.320296] (-) TimerEvent: {}
+[8.420577] (-) TimerEvent: {}
+[8.520864] (-) TimerEvent: {}
+[8.622872] (-) TimerEvent: {}
+[8.723043] (-) TimerEvent: {}
+[8.823268] (-) TimerEvent: {}
+[8.923494] (-) TimerEvent: {}
+[9.023784] (-) TimerEvent: {}
+[9.124010] (-) TimerEvent: {}
+[9.224215] (-) TimerEvent: {}
+[9.324417] (-) TimerEvent: {}
+[9.424999] (-) TimerEvent: {}
+[9.525207] (-) TimerEvent: {}
+[9.625436] (-) TimerEvent: {}
+[9.725710] (-) TimerEvent: {}
+[9.825952] (-) TimerEvent: {}
+[9.926166] (-) TimerEvent: {}
+[10.026370] (-) TimerEvent: {}
+[10.126572] (-) TimerEvent: {}
+[10.226809] (-) TimerEvent: {}
+[10.327046] (-) TimerEvent: {}
+[10.427341] (-) TimerEvent: {}
+[10.527646] (-) TimerEvent: {}
+[10.627928] (-) TimerEvent: {}
+[10.728244] (-) TimerEvent: {}
+[10.828534] (-) TimerEvent: {}
+[10.928741] (-) TimerEvent: {}
+[11.028896] (-) TimerEvent: {}
+[11.129200] (-) TimerEvent: {}
+[11.229473] (-) TimerEvent: {}
+[11.329729] (-) TimerEvent: {}
+[11.430046] (-) TimerEvent: {}
+[11.530307] (-) TimerEvent: {}
+[11.630525] (-) TimerEvent: {}
+[11.730693] (-) TimerEvent: {}
+[11.756525] (rtabmap_odom) StdoutLine: {'line': b'[ 25%] Linking CXX shared library librtabmap_odom.so\n'}
+[11.830801] (-) TimerEvent: {}
+[11.931125] (-) TimerEvent: {}
+[12.031353] (-) TimerEvent: {}
+[12.131514] (-) TimerEvent: {}
+[12.231681] (-) TimerEvent: {}
+[12.331863] (-) TimerEvent: {}
+[12.432031] (-) TimerEvent: {}
+[12.532222] (-) TimerEvent: {}
+[12.632452] (-) TimerEvent: {}
+[12.732797] (-) TimerEvent: {}
+[12.833105] (-) TimerEvent: {}
+[12.933378] (-) TimerEvent: {}
+[13.033687] (-) TimerEvent: {}
+[13.101086] (rtabmap_odom) StdoutLine: {'line': b'[ 25%] Built target rtabmap_odom\n'}
+[13.120272] (rtabmap_odom) StdoutLine: {'line': b'Consolidate compiler generated dependencies of target rtabmap_odom_plugins\n'}
+[13.133859] (-) TimerEvent: {}
+[13.140073] (rtabmap_odom) StdoutLine: {'line': b'[ 29%] Building CXX object CMakeFiles/rtabmap_odom_plugins.dir/src/nodelets/stereo_odometry.cpp.o\n'}
+[13.141260] (rtabmap_odom) StdoutLine: {'line': b'[ 33%] Building CXX object CMakeFiles/rtabmap_odom_plugins.dir/src/nodelets/rgbd_odometry.cpp.o\n'}
+[13.141338] (rtabmap_odom) StdoutLine: {'line': b'[ 37%] Building CXX object CMakeFiles/rtabmap_odom_plugins.dir/src/nodelets/icp_odometry.cpp.o\n'}
+[13.233971] (-) TimerEvent: {}
+[13.334173] (-) TimerEvent: {}
+[13.434355] (-) TimerEvent: {}
+[13.534524] (-) TimerEvent: {}
+[13.634695] (-) TimerEvent: {}
+[13.734864] (-) TimerEvent: {}
+[13.835257] (-) TimerEvent: {}
+[13.935437] (-) TimerEvent: {}
+[14.035759] (-) TimerEvent: {}
+[14.136185] (-) TimerEvent: {}
+[14.236504] (-) TimerEvent: {}
+[14.336843] (-) TimerEvent: {}
+[14.437133] (-) TimerEvent: {}
+[14.537423] (-) TimerEvent: {}
+[14.637800] (-) TimerEvent: {}
+[14.738266] (-) TimerEvent: {}
+[14.838648] (-) TimerEvent: {}
+[14.938967] (-) TimerEvent: {}
+[15.039305] (-) TimerEvent: {}
+[15.139673] (-) TimerEvent: {}
+[15.240067] (-) TimerEvent: {}
+[15.340385] (-) TimerEvent: {}
+[15.440737] (-) TimerEvent: {}
+[15.541094] (-) TimerEvent: {}
+[15.641418] (-) TimerEvent: {}
+[15.741762] (-) TimerEvent: {}
+[15.842142] (-) TimerEvent: {}
+[15.942458] (-) TimerEvent: {}
+[16.042770] (-) TimerEvent: {}
+[16.143018] (-) TimerEvent: {}
+[16.243368] (-) TimerEvent: {}
+[16.343822] (-) TimerEvent: {}
+[16.444187] (-) TimerEvent: {}
+[16.544511] (-) TimerEvent: {}
+[16.644815] (-) TimerEvent: {}
+[16.745156] (-) TimerEvent: {}
+[16.845518] (-) TimerEvent: {}
+[16.945941] (-) TimerEvent: {}
+[17.046272] (-) TimerEvent: {}
+[17.146599] (-) TimerEvent: {}
+[17.246920] (-) TimerEvent: {}
+[17.347154] (-) TimerEvent: {}
+[17.447501] (-) TimerEvent: {}
+[17.547891] (-) TimerEvent: {}
+[17.648242] (-) TimerEvent: {}
+[17.748658] (-) TimerEvent: {}
+[17.849100] (-) TimerEvent: {}
+[17.949445] (-) TimerEvent: {}
+[18.049779] (-) TimerEvent: {}
+[18.150147] (-) TimerEvent: {}
+[18.250474] (-) TimerEvent: {}
+[18.350889] (-) TimerEvent: {}
+[18.451309] (-) TimerEvent: {}
+[18.551735] (-) TimerEvent: {}
+[18.652114] (-) TimerEvent: {}
+[18.752532] (-) TimerEvent: {}
+[18.852985] (-) TimerEvent: {}
+[18.953347] (-) TimerEvent: {}
+[19.053710] (-) TimerEvent: {}
+[19.154204] (-) TimerEvent: {}
+[19.254590] (-) TimerEvent: {}
+[19.355035] (-) TimerEvent: {}
+[19.455377] (-) TimerEvent: {}
+[19.555846] (-) TimerEvent: {}
+[19.656174] (-) TimerEvent: {}
+[19.756626] (-) TimerEvent: {}
+[19.857037] (-) TimerEvent: {}
+[19.957500] (-) TimerEvent: {}
+[20.057893] (-) TimerEvent: {}
+[20.158097] (-) TimerEvent: {}
+[20.258284] (-) TimerEvent: {}
+[20.358459] (-) TimerEvent: {}
+[20.458730] (-) TimerEvent: {}
+[20.558932] (-) TimerEvent: {}
+[20.659116] (-) TimerEvent: {}
+[20.759291] (-) TimerEvent: {}
+[20.859459] (-) TimerEvent: {}
+[20.959618] (-) TimerEvent: {}
+[21.059843] (-) TimerEvent: {}
+[21.159990] (-) TimerEvent: {}
+[21.260171] (-) TimerEvent: {}
+[21.360580] (-) TimerEvent: {}
+[21.460743] (-) TimerEvent: {}
+[21.560888] (-) TimerEvent: {}
+[21.661050] (-) TimerEvent: {}
+[21.761212] (-) TimerEvent: {}
+[21.861373] (-) TimerEvent: {}
+[21.961528] (-) TimerEvent: {}
+[22.062110] (-) TimerEvent: {}
+[22.162273] (-) TimerEvent: {}
+[22.262467] (-) TimerEvent: {}
+[22.362660] (-) TimerEvent: {}
+[22.462965] (-) TimerEvent: {}
+[22.563131] (-) TimerEvent: {}
+[22.663327] (-) TimerEvent: {}
+[22.763484] (-) TimerEvent: {}
+[22.863661] (-) TimerEvent: {}
+[22.963868] (-) TimerEvent: {}
+[23.064038] (-) TimerEvent: {}
+[23.164203] (-) TimerEvent: {}
+[23.264362] (-) TimerEvent: {}
+[23.364522] (-) TimerEvent: {}
+[23.464782] (-) TimerEvent: {}
+[23.564947] (-) TimerEvent: {}
+[23.665099] (-) TimerEvent: {}
+[23.765263] (-) TimerEvent: {}
+[23.865463] (-) TimerEvent: {}
+[23.965648] (-) TimerEvent: {}
+[24.065935] (-) TimerEvent: {}
+[24.166127] (-) TimerEvent: {}
+[24.266489] (-) TimerEvent: {}
+[24.367115] (-) TimerEvent: {}
+[24.467275] (-) TimerEvent: {}
+[24.567445] (-) TimerEvent: {}
+[24.667810] (-) TimerEvent: {}
+[24.767974] (-) TimerEvent: {}
+[24.868171] (-) TimerEvent: {}
+[24.968360] (-) TimerEvent: {}
+[25.068581] (-) TimerEvent: {}
+[25.169900] (-) TimerEvent: {}
+[25.270055] (-) TimerEvent: {}
+[25.370272] (-) TimerEvent: {}
+[25.470474] (-) TimerEvent: {}
+[25.570695] (-) TimerEvent: {}
+[25.670882] (-) TimerEvent: {}
+[25.771082] (-) TimerEvent: {}
+[25.871507] (-) TimerEvent: {}
+[25.972632] (-) TimerEvent: {}
+[26.072840] (-) TimerEvent: {}
+[26.173062] (-) TimerEvent: {}
+[26.273270] (-) TimerEvent: {}
+[26.373494] (-) TimerEvent: {}
+[26.473705] (-) TimerEvent: {}
+[26.574121] (-) TimerEvent: {}
+[26.674275] (-) TimerEvent: {}
+[26.774495] (-) TimerEvent: {}
+[26.874715] (-) TimerEvent: {}
+[26.974934] (-) TimerEvent: {}
+[27.075139] (-) TimerEvent: {}
+[27.175346] (-) TimerEvent: {}
+[27.275557] (-) TimerEvent: {}
+[27.375765] (-) TimerEvent: {}
+[27.476011] (-) TimerEvent: {}
+[27.576238] (-) TimerEvent: {}
+[27.676409] (-) TimerEvent: {}
+[27.776655] (-) TimerEvent: {}
+[27.794382] (rtabmap_odom) StdoutLine: {'line': b'[ 41%] Linking CXX shared library librtabmap_odom_plugins.so\n'}
+[27.876841] (-) TimerEvent: {}
+[27.977024] (-) TimerEvent: {}
+[28.077743] (-) TimerEvent: {}
+[28.177913] (-) TimerEvent: {}
+[28.278117] (-) TimerEvent: {}
+[28.378287] (-) TimerEvent: {}
+[28.478585] (-) TimerEvent: {}
+[28.578853] (-) TimerEvent: {}
+[28.679099] (-) TimerEvent: {}
+[28.779374] (-) TimerEvent: {}
+[28.882877] (-) TimerEvent: {}
+[28.983047] (-) TimerEvent: {}
+[29.083248] (-) TimerEvent: {}
+[29.183424] (-) TimerEvent: {}
+[29.283708] (-) TimerEvent: {}
+[29.383966] (-) TimerEvent: {}
+[29.484149] (-) TimerEvent: {}
+[29.584316] (-) TimerEvent: {}
+[29.684503] (-) TimerEvent: {}
+[29.784791] (-) TimerEvent: {}
+[29.885063] (-) TimerEvent: {}
+[29.985238] (-) TimerEvent: {}
+[30.085409] (-) TimerEvent: {}
+[30.185663] (-) TimerEvent: {}
+[30.285832] (-) TimerEvent: {}
+[30.386416] (rtabmap_odom) StdoutLine: {'line': b'[ 41%] Built target rtabmap_odom_plugins\n'}
+[30.386533] (-) TimerEvent: {}
+[30.407994] (rtabmap_odom) StdoutLine: {'line': b'[ 45%] Building CXX object CMakeFiles/test_rgbd_odometry.dir/test/test_rgbd_odometry.cpp.o\n'}
+[30.408155] (rtabmap_odom) StdoutLine: {'line': b'[ 50%] Building CXX object CMakeFiles/test_odometry_ros.dir/test/test_odometry_ros.cpp.o\n'}
+[30.408192] (rtabmap_odom) StdoutLine: {'line': b'[ 54%] Building CXX object CMakeFiles/rtabmap_rgbd_odometry.dir/src/RGBDOdometryNode.cpp.o\n'}
+[30.408220] (rtabmap_odom) StdoutLine: {'line': b'[ 58%] Building CXX object CMakeFiles/test_icp_odometry.dir/test/test_icp_odometry.cpp.o\n'}
+[30.410172] (rtabmap_odom) StdoutLine: {'line': b'[ 62%] Building CXX object CMakeFiles/test_stereo_odometry.dir/test/test_stereo_odometry.cpp.o\n'}
+[30.410260] (rtabmap_odom) StdoutLine: {'line': b'[ 66%] Building CXX object CMakeFiles/rtabmap_icp_odometry.dir/src/ICPOdometryNode.cpp.o\n'}
+[30.410297] (rtabmap_odom) StdoutLine: {'line': b'[ 70%] Building CXX object CMakeFiles/rtabmap_stereo_odometry.dir/src/StereoOdometryNode.cpp.o\n'}
+[30.486779] (-) TimerEvent: {}
+[30.587037] (-) TimerEvent: {}
+[30.687377] (-) TimerEvent: {}
+[30.787687] (-) TimerEvent: {}
+[30.887900] (-) TimerEvent: {}
+[30.988125] (-) TimerEvent: {}
+[31.088315] (-) TimerEvent: {}
+[31.188661] (-) TimerEvent: {}
+[31.289189] (-) TimerEvent: {}
+[31.389796] (-) TimerEvent: {}
+[31.490874] (-) TimerEvent: {}
+[31.591033] (-) TimerEvent: {}
+[31.691190] (-) TimerEvent: {}
+[31.791350] (-) TimerEvent: {}
+[31.891518] (-) TimerEvent: {}
+[31.991677] (-) TimerEvent: {}
+[32.091845] (-) TimerEvent: {}
+[32.192005] (-) TimerEvent: {}
+[32.293302] (-) TimerEvent: {}
+[32.393530] (-) TimerEvent: {}
+[32.493916] (-) TimerEvent: {}
+[32.594111] (-) TimerEvent: {}
+[32.694300] (-) TimerEvent: {}
+[32.794492] (-) TimerEvent: {}
+[32.894703] (-) TimerEvent: {}
+[32.994890] (-) TimerEvent: {}
+[33.095116] (-) TimerEvent: {}
+[33.195357] (-) TimerEvent: {}
+[33.295532] (-) TimerEvent: {}
+[33.396430] (-) TimerEvent: {}
+[33.496642] (-) TimerEvent: {}
+[33.596956] (-) TimerEvent: {}
+[33.697222] (-) TimerEvent: {}
+[33.797397] (-) TimerEvent: {}
+[33.897574] (-) TimerEvent: {}
+[33.997752] (-) TimerEvent: {}
+[34.098101] (-) TimerEvent: {}
+[34.198413] (-) TimerEvent: {}
+[34.298640] (-) TimerEvent: {}
+[34.398848] (-) TimerEvent: {}
+[34.499067] (-) TimerEvent: {}
+[34.599277] (-) TimerEvent: {}
+[34.699613] (-) TimerEvent: {}
+[34.799814] (-) TimerEvent: {}
+[34.900126] (-) TimerEvent: {}
+[35.000351] (-) TimerEvent: {}
+[35.100715] (-) TimerEvent: {}
+[35.200892] (-) TimerEvent: {}
+[35.301125] (-) TimerEvent: {}
+[35.401452] (-) TimerEvent: {}
+[35.501656] (-) TimerEvent: {}
+[35.601907] (-) TimerEvent: {}
+[35.702150] (-) TimerEvent: {}
+[35.802340] (-) TimerEvent: {}
+[35.902571] (-) TimerEvent: {}
+[36.002792] (-) TimerEvent: {}
+[36.079540] (rtabmap_odom) StdoutLine: {'line': b'[ 75%] Linking CXX executable icp_odometry\n'}
+[36.102931] (-) TimerEvent: {}
+[36.166592] (rtabmap_odom) StdoutLine: {'line': b'[ 79%] Linking CXX executable rgbd_odometry\n'}
+[36.203014] (-) TimerEvent: {}
+[36.303204] (-) TimerEvent: {}
+[36.309934] (rtabmap_odom) StdoutLine: {'line': b'[ 83%] Linking CXX executable stereo_odometry\n'}
+[36.403308] (-) TimerEvent: {}
+[36.503561] (-) TimerEvent: {}
+[36.603859] (-) TimerEvent: {}
+[36.704082] (-) TimerEvent: {}
+[36.804361] (-) TimerEvent: {}
+[36.904552] (-) TimerEvent: {}
+[37.005023] (-) TimerEvent: {}
+[37.105324] (-) TimerEvent: {}
+[37.205538] (-) TimerEvent: {}
+[37.305832] (-) TimerEvent: {}
+[37.406120] (-) TimerEvent: {}
+[37.506387] (-) TimerEvent: {}
+[37.606642] (-) TimerEvent: {}
+[37.706937] (-) TimerEvent: {}
+[37.807202] (-) TimerEvent: {}
+[37.907687] (-) TimerEvent: {}
+[38.008219] (-) TimerEvent: {}
+[38.108461] (-) TimerEvent: {}
+[38.208695] (-) TimerEvent: {}
+[38.308884] (-) TimerEvent: {}
+[38.330305] (rtabmap_odom) StderrLine: {'line': b"/usr/bin/ld: librtabmap_odom_plugins.so: undefined reference to `rtabmap::LaserScan::isScanHasFMCW(rtabmap::LaserScan::Format const&)'\n"}
+[38.350154] (rtabmap_odom) StderrLine: {'line': b'collect2: error: ld returned 1 exit status\n'}
+[38.352250] (rtabmap_odom) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/rtabmap_icp_odometry.dir/build.make:524: icp_odometry] Error 1\n'}
+[38.352389] (rtabmap_odom) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:278: CMakeFiles/rtabmap_icp_odometry.dir/all] Error 2\n'}
+[38.352429] (rtabmap_odom) StderrLine: {'line': b'gmake[1]: *** Waiting for unfinished jobs....\n'}
+[38.409224] (-) TimerEvent: {}
+[38.509069] (rtabmap_odom) StderrLine: {'line': b"/usr/bin/ld: librtabmap_odom_plugins.so: undefined reference to `rtabmap::LaserScan::isScanHasFMCW(rtabmap::LaserScan::Format const&)'\n"}
+[38.509259] (-) TimerEvent: {}
+[38.527806] (rtabmap_odom) StderrLine: {'line': b'collect2: error: ld returned 1 exit status\n'}
+[38.529753] (rtabmap_odom) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/rtabmap_rgbd_odometry.dir/build.make:524: rgbd_odometry] Error 1\n'}
+[38.530798] (rtabmap_odom) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:224: CMakeFiles/rtabmap_rgbd_odometry.dir/all] Error 2\n'}
+[38.540099] (rtabmap_odom) StderrLine: {'line': b"/usr/bin/ld: librtabmap_odom_plugins.so: undefined reference to `rtabmap::LaserScan::isScanHasFMCW(rtabmap::LaserScan::Format const&)'\n"}
+[38.557616] (rtabmap_odom) StderrLine: {'line': b'collect2: error: ld returned 1 exit status\n'}
+[38.559963] (rtabmap_odom) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/rtabmap_stereo_odometry.dir/build.make:524: stereo_odometry] Error 1\n'}
+[38.560596] (rtabmap_odom) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:251: CMakeFiles/rtabmap_stereo_odometry.dir/all] Error 2\n'}
+[38.609375] (-) TimerEvent: {}
+[38.709733] (-) TimerEvent: {}
+[38.810067] (-) TimerEvent: {}
+[38.910424] (-) TimerEvent: {}
+[39.010733] (-) TimerEvent: {}
+[39.111065] (-) TimerEvent: {}
+[39.211496] (-) TimerEvent: {}
+[39.311923] (-) TimerEvent: {}
+[39.412331] (-) TimerEvent: {}
+[39.512708] (-) TimerEvent: {}
+[39.613137] (-) TimerEvent: {}
+[39.713472] (-) TimerEvent: {}
+[39.813853] (-) TimerEvent: {}
+[39.914294] (-) TimerEvent: {}
+[40.014726] (-) TimerEvent: {}
+[40.115127] (-) TimerEvent: {}
+[40.215503] (-) TimerEvent: {}
+[40.315777] (-) TimerEvent: {}
+[40.416199] (-) TimerEvent: {}
+[40.516564] (-) TimerEvent: {}
+[40.616926] (-) TimerEvent: {}
+[40.717389] (-) TimerEvent: {}
+[40.817814] (-) TimerEvent: {}
+[40.918256] (-) TimerEvent: {}
+[41.018524] (-) TimerEvent: {}
+[41.118920] (-) TimerEvent: {}
+[41.219180] (-) TimerEvent: {}
+[41.319592] (-) TimerEvent: {}
+[41.419947] (-) TimerEvent: {}
+[41.520200] (-) TimerEvent: {}
+[41.620462] (-) TimerEvent: {}
+[41.720782] (-) TimerEvent: {}
+[41.821108] (-) TimerEvent: {}
+[41.921445] (-) TimerEvent: {}
+[42.021812] (-) TimerEvent: {}
+[42.122232] (-) TimerEvent: {}
+[42.222634] (-) TimerEvent: {}
+[42.322999] (-) TimerEvent: {}
+[42.423353] (-) TimerEvent: {}
+[42.523735] (-) TimerEvent: {}
+[42.624015] (-) TimerEvent: {}
+[42.724190] (-) TimerEvent: {}
+[42.824347] (-) TimerEvent: {}
+[42.924536] (-) TimerEvent: {}
+[43.024701] (-) TimerEvent: {}
+[43.124863] (-) TimerEvent: {}
+[43.225047] (-) TimerEvent: {}
+[43.325241] (-) TimerEvent: {}
+[43.425504] (-) TimerEvent: {}
+[43.525727] (-) TimerEvent: {}
+[43.625878] (-) TimerEvent: {}
+[43.726075] (-) TimerEvent: {}
+[43.826255] (-) TimerEvent: {}
+[43.926441] (-) TimerEvent: {}
+[44.026664] (-) TimerEvent: {}
+[44.127478] (-) TimerEvent: {}
+[44.227676] (-) TimerEvent: {}
+[44.327984] (-) TimerEvent: {}
+[44.428288] (-) TimerEvent: {}
+[44.528950] (-) TimerEvent: {}
+[44.629132] (-) TimerEvent: {}
+[44.729406] (-) TimerEvent: {}
+[44.829650] (-) TimerEvent: {}
+[44.929928] (-) TimerEvent: {}
+[45.030187] (-) TimerEvent: {}
+[45.130557] (-) TimerEvent: {}
+[45.230784] (-) TimerEvent: {}
+[45.292710] (rtabmap_odom) StdoutLine: {'line': b'[ 87%] Linking CXX executable test_stereo_odometry\n'}
+[45.331198] (-) TimerEvent: {}
+[45.431363] (-) TimerEvent: {}
+[45.531607] (-) TimerEvent: {}
+[45.631773] (-) TimerEvent: {}
+[45.731968] (-) TimerEvent: {}
+[45.832129] (-) TimerEvent: {}
+[45.932682] (-) TimerEvent: {}
+[46.032846] (-) TimerEvent: {}
+[46.133009] (-) TimerEvent: {}
+[46.233195] (-) TimerEvent: {}
+[46.333784] (-) TimerEvent: {}
+[46.433982] (-) TimerEvent: {}
+[46.534186] (-) TimerEvent: {}
+[46.634349] (-) TimerEvent: {}
+[46.734515] (-) TimerEvent: {}
+[46.835884] (-) TimerEvent: {}
+[46.857314] (rtabmap_odom) StdoutLine: {'line': b'[ 91%] Linking CXX executable test_odometry_ros\n'}
+[46.935977] (-) TimerEvent: {}
+[47.036283] (-) TimerEvent: {}
+[47.136451] (-) TimerEvent: {}
+[47.236631] (-) TimerEvent: {}
+[47.336801] (-) TimerEvent: {}
+[47.437450] (-) TimerEvent: {}
+[47.483749] (rtabmap_odom) StdoutLine: {'line': b'[ 95%] Linking CXX executable test_rgbd_odometry\n'}
+[47.537577] (-) TimerEvent: {}
+[47.638148] (-) TimerEvent: {}
+[47.738479] (-) TimerEvent: {}
+[47.839234] (-) TimerEvent: {}
+[47.939875] (-) TimerEvent: {}
+[48.040055] (-) TimerEvent: {}
+[48.140219] (-) TimerEvent: {}
+[48.240918] (-) TimerEvent: {}
+[48.341088] (-) TimerEvent: {}
+[48.441366] (-) TimerEvent: {}
+[48.453201] (rtabmap_odom) StderrLine: {'line': b"/usr/bin/ld: librtabmap_odom_plugins.so: undefined reference to `rtabmap::LaserScan::isScanHasFMCW(rtabmap::LaserScan::Format const&)'\n"}
+[48.498028] (rtabmap_odom) StderrLine: {'line': b'collect2: error: ld returned 1 exit status\n'}
+[48.499945] (rtabmap_odom) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/test_stereo_odometry.dir/build.make:568: test_stereo_odometry] Error 1\n'}
+[48.500354] (rtabmap_odom) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:365: CMakeFiles/test_stereo_odometry.dir/all] Error 2\n'}
+[48.541488] (-) TimerEvent: {}
+[48.641693] (-) TimerEvent: {}
+[48.741895] (-) TimerEvent: {}
+[48.842087] (-) TimerEvent: {}
+[48.942249] (-) TimerEvent: {}
+[49.042408] (-) TimerEvent: {}
+[49.142745] (-) TimerEvent: {}
+[49.242998] (-) TimerEvent: {}
+[49.343333] (-) TimerEvent: {}
+[49.443579] (-) TimerEvent: {}
+[49.543917] (-) TimerEvent: {}
+[49.644160] (-) TimerEvent: {}
+[49.744405] (-) TimerEvent: {}
+[49.844636] (-) TimerEvent: {}
+[49.930925] (rtabmap_odom) StderrLine: {'line': b"/usr/bin/ld: librtabmap_odom_plugins.so: undefined reference to `rtabmap::LaserScan::isScanHasFMCW(rtabmap::LaserScan::Format const&)'\n"}
+[49.944745] (-) TimerEvent: {}
+[49.980009] (rtabmap_odom) StderrLine: {'line': b'collect2: error: ld returned 1 exit status\n'}
+[49.982349] (rtabmap_odom) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/test_odometry_ros.dir/build.make:568: test_odometry_ros] Error 1\n'}
+[49.982427] (rtabmap_odom) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:307: CMakeFiles/test_odometry_ros.dir/all] Error 2\n'}
+[50.044968] (-) TimerEvent: {}
+[50.145245] (-) TimerEvent: {}
+[50.245507] (-) TimerEvent: {}
+[50.345817] (-) TimerEvent: {}
+[50.413710] (rtabmap_odom) StderrLine: {'line': b"/usr/bin/ld: librtabmap_odom_plugins.so: undefined reference to `rtabmap::LaserScan::isScanHasFMCW(rtabmap::LaserScan::Format const&)'\n"}
+[50.446103] (-) TimerEvent: {}
+[50.459571] (rtabmap_odom) StderrLine: {'line': b'collect2: error: ld returned 1 exit status\n'}
+[50.461009] (rtabmap_odom) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/test_rgbd_odometry.dir/build.make:568: test_rgbd_odometry] Error 1\n'}
+[50.461356] (rtabmap_odom) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:336: CMakeFiles/test_rgbd_odometry.dir/all] Error 2\n'}
+[50.546189] (-) TimerEvent: {}
+[50.646529] (-) TimerEvent: {}
+[50.746793] (-) TimerEvent: {}
+[50.847160] (-) TimerEvent: {}
+[50.947462] (-) TimerEvent: {}
+[50.975462] (rtabmap_odom) StdoutLine: {'line': b'[100%] Linking CXX executable test_icp_odometry\n'}
+[51.047638] (-) TimerEvent: {}
+[51.147952] (-) TimerEvent: {}
+[51.248305] (-) TimerEvent: {}
+[51.348498] (-) TimerEvent: {}
+[51.448671] (-) TimerEvent: {}
+[51.548858] (-) TimerEvent: {}
+[51.649249] (-) TimerEvent: {}
+[51.749409] (-) TimerEvent: {}
+[51.849745] (-) TimerEvent: {}
+[51.950047] (-) TimerEvent: {}
+[52.050249] (-) TimerEvent: {}
+[52.150453] (-) TimerEvent: {}
+[52.250745] (-) TimerEvent: {}
+[52.351055] (-) TimerEvent: {}
+[52.451229] (-) TimerEvent: {}
+[52.551431] (-) TimerEvent: {}
+[52.651703] (-) TimerEvent: {}
+[52.751902] (-) TimerEvent: {}
+[52.852104] (-) TimerEvent: {}
+[52.952313] (-) TimerEvent: {}
+[53.052609] (-) TimerEvent: {}
+[53.152949] (-) TimerEvent: {}
+[53.253122] (-) TimerEvent: {}
+[53.353409] (-) TimerEvent: {}
+[53.453785] (-) TimerEvent: {}
+[53.553988] (-) TimerEvent: {}
+[53.654250] (-) TimerEvent: {}
+[53.754484] (-) TimerEvent: {}
+[53.854844] (-) TimerEvent: {}
+[53.955060] (-) TimerEvent: {}
+[54.036603] (rtabmap_odom) StderrLine: {'line': b"/usr/bin/ld: CMakeFiles/test_icp_odometry.dir/test/test_icp_odometry.cpp.o: in function `rtabmap::LaserScan::hasFMCW() const':\n"}
+[54.036713] (rtabmap_odom) StderrLine: {'line': b"test_icp_odometry.cpp:(.text._ZNK7rtabmap9LaserScan7hasFMCWEv[_ZNK7rtabmap9LaserScan7hasFMCWEv]+0x1c): undefined reference to `rtabmap::LaserScan::isScanHasFMCW(rtabmap::LaserScan::Format const&)'\n"}
+[54.055125] (-) TimerEvent: {}
+[54.155258] (-) TimerEvent: {}
+[54.167404] (rtabmap_odom) StderrLine: {'line': b'collect2: error: ld returned 1 exit status\n'}
+[54.168624] (rtabmap_odom) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/test_icp_odometry.dir/build.make:568: test_icp_odometry] Error 1\n'}
+[54.169654] (rtabmap_odom) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:394: CMakeFiles/test_icp_odometry.dir/all] Error 2\n'}
+[54.169721] (rtabmap_odom) StderrLine: {'line': b'gmake: *** [Makefile:146: all] Error 2\n'}
+[54.170494] (rtabmap_odom) CommandEnded: {'returncode': 2}
+[54.175665] (rtabmap_odom) JobEnded: {'identifier': 'rtabmap_odom', 'rc': 2}
+[54.176213] (-) EventReactorShutdown: {}

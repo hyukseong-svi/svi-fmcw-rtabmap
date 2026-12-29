@@ -1,0 +1,180 @@
+[0.000000] (-) TimerEvent: {}
+[0.000104] (rtabmap_demos) JobQueued: {'identifier': 'rtabmap_demos', 'dependencies': OrderedDict([('rtabmap_msgs', '/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_msgs'), ('rtabmap_conversions', '/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_conversions'), ('rtabmap_rviz_plugins', '/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_rviz_plugins'), ('rtabmap_sync', '/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_sync'), ('rtabmap_util', '/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_util'), ('rtabmap_viz', '/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_viz'), ('rtabmap_odom', '/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_odom'), ('rtabmap_slam', '/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_slam'), ('rtabmap_launch', '/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_launch'), ('rtabmap_examples', '/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_examples'), ('rtabmap_demos', '/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_demos')])}
+[0.000253] (rtabmap_demos) JobStarted: {'identifier': 'rtabmap_demos'}
+[0.024420] (rtabmap_demos) Command: {'cmd': ['/usr/bin/ctest', '-C', 'Release', '-D', 'ExperimentalTest', '--no-compress-output', '-V', '--force-new-ctest-process'], 'cwd': '/home/hyukseong/code_devel01/rtabmap_ros/build/rtabmap_demos', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('EGL_PLATFORM', 'wayland'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('AUTO_LOCAL_ROUTING', 'false'), ('RUBBER_DUCK_AGENT', 'true'), ('SEARCH_SUBAGENT_MODEL', 'copilot-search-a'), ('COPILOT_EXP_COPILOT_CLI_EXECUTION_SUBAGENT', 'false'), ('AI_AGENT', 'github_copilot_vscode_agent'), ('USER', 'hyukseong'), ('XDG_SESSION_TYPE', 'wayland'), ('GIT_ASKPASS', ''), ('SHLVL', '0'), ('LD_LIBRARY_PATH', '/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_conversions/lib:/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_msgs/lib:/home/hyukseong/ros2_ws/install/spark_fast_lio/lib:/home/hyukseong/ros2_ws/install/rtabmap_slam/lib:/home/hyukseong/ros2_ws/install/rtabmap_odom/lib:/home/hyukseong/ros2_ws/install/rtabmap_util/lib:/home/hyukseong/ros2_ws/install/rtabmap_sync/lib:/home/hyukseong/ros2_ws/install/rtabmap_rviz_plugins/lib:/home/hyukseong/ros2_ws/install/rtabmap_conversions/lib:/home/hyukseong/ros2_ws/install/rtabmap_msgs/lib:/home/hyukseong/ros2_ws/install/rtabmap_costmap_plugins/lib:/home/hyukseong/ros2_ws/install/rtabmap/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/hyukseong'), ('CHROME_DESKTOP', 'com.microsoft.VSCode.desktop'), ('GIT_CONFIG_COUNT', '3'), ('OLDPWD', '/home/hyukseong/code_devel01'), ('DESKTOP_SESSION', 'ubuntu'), ('COPILOT_CLI_RUN_AS_NODE', '1'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/com.microsoft.VSCode.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('MANAGERPID', '2510'), ('COPILOT_CLI', '1'), ('SYSTEMD_EXEC_PID', '2697'), ('IM_CONFIG_CHECK_ENV', '1'), ('SSH_ASKPASS', ''), ('ANTHROPIC_ADVISOR', 'false'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '5459'), ('COPILOT_HOME', '/home/hyukseong/.copilot'), ('GIT_OPTIONAL_LOCKS', '0'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/hyukseong/ros2_ws/install'), ('GCM_INTERACTIVE', 'Never'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'hyukseong'), ('JOURNAL_STREAM', '8:32099'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('SKILL_CHAR_BUDGET', '30000'), ('PKG_CONFIG_PATH', '/home/hyukseong/ros2_ws/install/rtabmap/lib/x86_64-linux-gnu/pkgconfig:/home/hyukseong/ros2_ws/install/rtabmap/lib/pkgconfig'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'hyukseong'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('WINML_LOCAL_MODELS', 'false'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('GIT_CONFIG_VALUE_0', 'explicit'), ('PATH', '/home/hyukseong/.local/bin:/home/hyukseong/ros2_ws/install/rtabmap/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/usr/share/code/resources/app/node_modules.asar.unpacked/@vscode/ripgrep-universal/bin/linux-x64:/usr/share/code/resources/app/node_modules.asar.unpacked/@github/copilot-sdk-linux-x64/ripgrep/bin/linux-x64'), ('SESSION_MANAGER', 'local/SVI-Alienware18-Area51:@/tmp/.ICE-unix/2668,unix/SVI-Alienware18-Area51:/tmp/.ICE-unix/2668'), ('INVOCATION_ID', 'b9bf014989244c80abba07636cbbb5fa'), ('GIT_CONFIG_VALUE_1', 'never'), ('CLAUDE_CODE_DISABLE_PRECOMPACT_SKIP', '1'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_SETUP_DISPLAY', ':1'), ('GIT_CONFIG_VALUE_2', ''), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.P8PF03'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_demos:/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_conversions:/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_msgs:/home/hyukseong/ros2_ws/install/spark_fast_lio:/home/hyukseong/ros2_ws/install/rtabmap_ros:/home/hyukseong/ros2_ws/install/rtabmap_launch:/home/hyukseong/ros2_ws/install/isaac_sim_mobile_robot_rtab_map:/home/hyukseong/ros2_ws/install/rtabmap_demos:/home/hyukseong/ros2_ws/install/rtabmap_examples:/home/hyukseong/ros2_ws/install/rtabmap_viz:/home/hyukseong/ros2_ws/install/rtabmap_slam:/home/hyukseong/ros2_ws/install/rtabmap_odom:/home/hyukseong/ros2_ws/install/rtabmap_util:/home/hyukseong/ros2_ws/install/rtabmap_sync:/home/hyukseong/ros2_ws/install/rtabmap_rviz_plugins:/home/hyukseong/ros2_ws/install/rtabmap_python:/home/hyukseong/ros2_ws/install/rtabmap_conversions:/home/hyukseong/ros2_ws/install/rtabmap_msgs:/home/hyukseong/ros2_ws/install/rtabmap_costmap_plugins:/home/hyukseong/ros2_ws/install/isaac-sim-mobile-robot-rtab-map:/opt/ros/humble'), ('COPILOT_AGENT_SESSION_ID', 'e8334277-5e23-4a36-8afa-62a7bd791ed8'), ('SHELL', '/bin/bash'), ('COPILOT_RUNTIME_PROCESS_FILE_LOGGING', '1'), ('GIT_TERMINAL_PROMPT', '0'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('GIT_CONFIG_KEY_0', 'safe.bareRepository'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GIT_CONFIG_KEY_1', 'credential.interactive'), ('GIT_CONFIG_KEY_2', 'core.fsmonitor'), ('COPILOT_MCP_APPS', 'true'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/hyukseong/code_devel01/rtabmap_ros/build/rtabmap_demos'), ('AUTO_APPROVAL', 'true'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('COPILOT_ENABLE_BUILTIN_GITHUB_MCP', 'true'), ('PYTHONPATH', '/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_msgs/local/lib/python3.10/dist-packages:/home/hyukseong/ros2_ws/build/rtabmap_python:/home/hyukseong/ros2_ws/install/rtabmap_python/lib/python3.10/site-packages:/home/hyukseong/ros2_ws/install/rtabmap_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COPILOT_EXP_COPILOT_CLI_EXECUTION_SUBAGENT_MODEL', 'gpt-5.6-luna'), ('COLCON', '1'), ('COPILOT_CLI_ENABLED_FEATURE_FLAGS', 'SHELL_SPAWN_BACKEND,DYNAMIC_AUTO_TIERS'), ('CMAKE_PREFIX_PATH', '/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_demos:/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_conversions:/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_msgs:/home/hyukseong/ros2_ws/install/spark_fast_lio:/home/hyukseong/ros2_ws/install/rtabmap_ros:/home/hyukseong/ros2_ws/install/rtabmap_launch:/home/hyukseong/ros2_ws/install/isaac_sim_mobile_robot_rtab_map:/home/hyukseong/ros2_ws/install/rtabmap_demos:/home/hyukseong/ros2_ws/install/rtabmap_examples:/home/hyukseong/ros2_ws/install/rtabmap_viz:/home/hyukseong/ros2_ws/install/rtabmap_slam:/home/hyukseong/ros2_ws/install/rtabmap_odom:/home/hyukseong/ros2_ws/install/rtabmap_util:/home/hyukseong/ros2_ws/install/rtabmap_sync:/home/hyukseong/ros2_ws/install/rtabmap_rviz_plugins:/home/hyukseong/ros2_ws/install/rtabmap_conversions:/home/hyukseong/ros2_ws/install/rtabmap_msgs:/home/hyukseong/ros2_ws/install/rtabmap_costmap_plugins:/home/hyukseong/ros2_ws/install/rtabmap:/home/hyukseong/ros2_ws/install/isaac-sim-mobile-robot-rtab-map')]), 'shell': False}
+[0.029325] (rtabmap_demos) StdoutLine: {'line': b'UpdateCTestConfiguration  from :/home/hyukseong/code_devel01/rtabmap_ros/build/rtabmap_demos/CTestConfiguration.ini\n'}
+[0.029426] (rtabmap_demos) StdoutLine: {'line': b'Parse Config file:/home/hyukseong/code_devel01/rtabmap_ros/build/rtabmap_demos/CTestConfiguration.ini\n'}
+[0.029456] (rtabmap_demos) StdoutLine: {'line': b'   Site: SVI-Alienware18-Area51\n'}
+[0.029478] (rtabmap_demos) StdoutLine: {'line': b'   Build name: (empty)\n'}
+[0.029498] (rtabmap_demos) StdoutLine: {'line': b' Add coverage exclude regular expressions.\n'}
+[0.029517] (rtabmap_demos) StdoutLine: {'line': b'Create new tag: 20261223-1837 - Experimental\n'}
+[0.029539] (rtabmap_demos) StdoutLine: {'line': b'UpdateCTestConfiguration  from :/home/hyukseong/code_devel01/rtabmap_ros/build/rtabmap_demos/CTestConfiguration.ini\n'}
+[0.029559] (rtabmap_demos) StdoutLine: {'line': b'Parse Config file:/home/hyukseong/code_devel01/rtabmap_ros/build/rtabmap_demos/CTestConfiguration.ini\n'}
+[0.029582] (rtabmap_demos) StdoutLine: {'line': b'Test project /home/hyukseong/code_devel01/rtabmap_ros/build/rtabmap_demos\n'}
+[0.029602] (rtabmap_demos) StdoutLine: {'line': b'Constructing a list of tests\n'}
+[0.029663] (rtabmap_demos) StdoutLine: {'line': b'Done constructing a list of tests\n'}
+[0.029689] (rtabmap_demos) StdoutLine: {'line': b'Updating test list for fixtures\n'}
+[0.029709] (rtabmap_demos) StdoutLine: {'line': b'Added 0 tests to meet fixture requirements\n'}
+[0.029728] (rtabmap_demos) StdoutLine: {'line': b'Checking test dependency graph...\n'}
+[0.029747] (rtabmap_demos) StdoutLine: {'line': b'Checking test dependency graph end\n'}
+[0.029764] (rtabmap_demos) StdoutLine: {'line': b'test 1\n'}
+[0.029783] (rtabmap_demos) StdoutLine: {'line': b'    Start 1: test_launch_files\n'}
+[0.029802] (rtabmap_demos) StdoutLine: {'line': b'\n'}
+[0.029818] (rtabmap_demos) StdoutLine: {'line': b'1: Test command: /usr/bin/python3 "-u" "/opt/ros/humble/share/ament_cmake_test/cmake/run_test.py" "/home/hyukseong/code_devel01/rtabmap_ros/build/rtabmap_demos/test_results/rtabmap_demos/test_launch_files.xunit.xml" "--package-name" "rtabmap_demos" "--output-file" "/home/hyukseong/code_devel01/rtabmap_ros/build/rtabmap_demos/ament_cmake_pytest/test_launch_files.txt" "--env" "RTABMAP_LAUNCH_TEST_PACKAGE=rtabmap_demos" "PYTEST_ADDOPTS=-p no:cacheprovider" "--command" "/usr/bin/python3" "-u" "-m" "pytest" "/home/hyukseong/ros2_ws/install/rtabmap_launch/share/rtabmap_launch/cmake/../test/test_launch_files.py" "-o" "cache_dir=/home/hyukseong/code_devel01/rtabmap_ros/build/rtabmap_demos/ament_cmake_pytest/test_launch_files/.cache" "--junit-xml=/home/hyukseong/code_devel01/rtabmap_ros/build/rtabmap_demos/test_results/rtabmap_demos/test_launch_files.xunit.xml" "--junit-prefix=rtabmap_demos"\n'}
+[0.029838] (rtabmap_demos) StdoutLine: {'line': b'1: Test timeout computed to be: 900\n'}
+[0.057349] (rtabmap_demos) StdoutLine: {'line': b'1: -- run_test.py: extra environment variables:\n'}
+[0.057446] (rtabmap_demos) StdoutLine: {'line': b'1:  - PYTEST_ADDOPTS=-p no:cacheprovider\n'}
+[0.057473] (rtabmap_demos) StdoutLine: {'line': b'1:  - RTABMAP_LAUNCH_TEST_PACKAGE=rtabmap_demos\n'}
+[0.057496] (rtabmap_demos) StdoutLine: {'line': b"1: -- run_test.py: invoking following command in '/home/hyukseong/code_devel01/rtabmap_ros/build/rtabmap_demos':\n"}
+[0.057519] (rtabmap_demos) StdoutLine: {'line': b'1:  - /usr/bin/python3 -u -m pytest /home/hyukseong/ros2_ws/install/rtabmap_launch/share/rtabmap_launch/cmake/../test/test_launch_files.py -o cache_dir=/home/hyukseong/code_devel01/rtabmap_ros/build/rtabmap_demos/ament_cmake_pytest/test_launch_files/.cache --junit-xml=/home/hyukseong/code_devel01/rtabmap_ros/build/rtabmap_demos/test_results/rtabmap_demos/test_launch_files.xunit.xml --junit-prefix=rtabmap_demos\n'}
+[0.099733] (-) TimerEvent: {}
+[0.185771] (rtabmap_demos) StdoutLine: {'line': b'1: ============================= test session starts ==============================\n'}
+[0.185900] (rtabmap_demos) StdoutLine: {'line': b'1: platform linux -- Python 3.10.12, pytest-6.2.5, py-1.10.0, pluggy-0.13.0\n'}
+[0.185929] (rtabmap_demos) StdoutLine: {'line': b'1: rootdir: /home/hyukseong\n'}
+[0.185952] (rtabmap_demos) StdoutLine: {'line': b'1: plugins: launch-testing-ros-0.19.14, ament-xmllint-0.12.15, launch-testing-1.0.15, ament-pep257-0.12.15, ament-lint-0.12.15, ament-copyright-0.12.15, ament-flake8-0.12.15, cov-3.0.0, colcon-core-0.21.3\n'}
+[0.199814] (-) TimerEvent: {}
+[0.300954] (rtabmap_demos) StdoutLine: {'line': b'1: collected 0 items / 1 error\n'}
+[0.301061] (-) TimerEvent: {}
+[0.313117] (rtabmap_demos) StdoutLine: {'line': b'1: \n'}
+[0.313234] (rtabmap_demos) StdoutLine: {'line': b'1: ==================================== ERRORS ====================================\n'}
+[0.313267] (rtabmap_demos) StdoutLine: {'line': b'1: _ ERROR collecting ros2_ws/install/rtabmap_launch/share/rtabmap_launch/test/test_launch_files.py _\n'}
+[0.313291] (rtabmap_demos) StdoutLine: {'line': b'1: /usr/lib/python3/dist-packages/_pytest/python.py:578: in _importtestmodule\n'}
+[0.313365] (rtabmap_demos) StdoutLine: {'line': b'1:     mod = import_path(self.fspath, mode=importmode)\n'}
+[0.313387] (rtabmap_demos) StdoutLine: {'line': b'1: /usr/lib/python3/dist-packages/_pytest/pathlib.py:524: in import_path\n'}
+[0.313408] (rtabmap_demos) StdoutLine: {'line': b'1:     importlib.import_module(module_name)\n'}
+[0.313428] (rtabmap_demos) StdoutLine: {'line': b'1: /usr/lib/python3.10/importlib/__init__.py:126: in import_module\n'}
+[0.313446] (rtabmap_demos) StdoutLine: {'line': b'1:     return _bootstrap._gcd_import(name[level:], package, level)\n'}
+[0.313464] (rtabmap_demos) StdoutLine: {'line': b'1: <frozen importlib._bootstrap>:1050: in _gcd_import\n'}
+[0.313481] (rtabmap_demos) StdoutLine: {'line': b'1:     ???\n'}
+[0.313499] (rtabmap_demos) StdoutLine: {'line': b'1: <frozen importlib._bootstrap>:1027: in _find_and_load\n'}
+[0.313517] (rtabmap_demos) StdoutLine: {'line': b'1:     ???\n'}
+[0.313534] (rtabmap_demos) StdoutLine: {'line': b'1: <frozen importlib._bootstrap>:1006: in _find_and_load_unlocked\n'}
+[0.313552] (rtabmap_demos) StdoutLine: {'line': b'1:     ???\n'}
+[0.313574] (rtabmap_demos) StdoutLine: {'line': b'1: <frozen importlib._bootstrap>:688: in _load_unlocked\n'}
+[0.313593] (rtabmap_demos) StdoutLine: {'line': b'1:     ???\n'}
+[0.313610] (rtabmap_demos) StdoutLine: {'line': b'1: /usr/lib/python3/dist-packages/_pytest/assertion/rewrite.py:170: in exec_module\n'}
+[0.313627] (rtabmap_demos) StdoutLine: {'line': b'1:     exec(co, module.__dict__)\n'}
+[0.313645] (rtabmap_demos) StdoutLine: {'line': b'1: ../../../../ros2_ws/install/rtabmap_launch/share/rtabmap_launch/test/test_launch_files.py:40: in <module>\n'}
+[0.313662] (rtabmap_demos) StdoutLine: {'line': b'1:     GROUND_TRUTH_LAUNCH_FILES = [f for f in LAUNCH_FILES if _with_ground_truth_arguments(f)]\n'}
+[0.313679] (rtabmap_demos) StdoutLine: {'line': b'1: ../../../../ros2_ws/install/rtabmap_launch/share/rtabmap_launch/test/test_launch_files.py:40: in <listcomp>\n'}
+[0.313703] (rtabmap_demos) StdoutLine: {'line': b'1:     GROUND_TRUTH_LAUNCH_FILES = [f for f in LAUNCH_FILES if _with_ground_truth_arguments(f)]\n'}
+[0.313720] (rtabmap_demos) StdoutLine: {'line': b'1: ../../../../ros2_ws/install/rtabmap_launch/share/rtabmap_launch/test/test_launch_files.py:36: in _with_ground_truth_arguments\n'}
+[0.313738] (rtabmap_demos) StdoutLine: {'line': b'1:     names = {a.name for a in declared_arguments(str(LAUNCH_DIR / launch_file))}\n'}
+[0.313756] (rtabmap_demos) StdoutLine: {'line': b'1: ../../../../ros2_ws/install/rtabmap_launch/share/rtabmap_launch/test/launch_dry_run.py:393: in declared_arguments\n'}
+[0.313775] (rtabmap_demos) StdoutLine: {'line': b'1:     description = get_launch_description_from_python_launch_file(launch_file)\n'}
+[0.313791] (rtabmap_demos) StdoutLine: {'line': b'1: /opt/ros/humble/lib/python3.10/site-packages/launch/launch_description_sources/python_launch_file_utilities.py:64: in get_launch_description_from_python_launch_file\n'}
+[0.313809] (rtabmap_demos) StdoutLine: {'line': b'1:     launch_file_module = load_python_launch_file_as_module(python_launch_file_path)\n'}
+[0.313827] (rtabmap_demos) StdoutLine: {'line': b'1: /opt/ros/humble/lib/python3.10/site-packages/launch/launch_description_sources/python_launch_file_utilities.py:39: in load_python_launch_file_as_module\n'}
+[0.313844] (rtabmap_demos) StdoutLine: {'line': b'1:     loader.exec_module(mod)\n'}
+[0.313861] (rtabmap_demos) StdoutLine: {'line': b'1: <frozen importlib._bootstrap_external>:879: in exec_module\n'}
+[0.313877] (rtabmap_demos) StdoutLine: {'line': b'1:     ???\n'}
+[0.313893] (rtabmap_demos) StdoutLine: {'line': b'1: <frozen importlib._bootstrap_external>:1017: in get_code\n'}
+[0.313910] (rtabmap_demos) StdoutLine: {'line': b'1:     ???\n'}
+[0.313926] (rtabmap_demos) StdoutLine: {'line': b'1: <frozen importlib._bootstrap_external>:947: in source_to_code\n'}
+[0.313942] (rtabmap_demos) StdoutLine: {'line': b'1:     ???\n'}
+[0.313958] (rtabmap_demos) StdoutLine: {'line': b'1: <frozen importlib._bootstrap>:241: in _call_with_frames_removed\n'}
+[0.313973] (rtabmap_demos) StdoutLine: {'line': b'1:     ???\n'}
+[0.313989] (rtabmap_demos) StdoutLine: {'line': b'1: E     File "/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_demos/share/rtabmap_demos/launch/fmcw_lidar_rtabmap.launch.py", line 40\n'}
+[0.314005] (rtabmap_demos) StdoutLine: {'line': b"1: E       '''Node(\n"}
+[0.314021] (rtabmap_demos) StdoutLine: {'line': b'1: E       ^\n'}
+[0.314037] (rtabmap_demos) StdoutLine: {'line': b'1: E   SyntaxError: invalid syntax. Perhaps you forgot a comma?\n'}
+[0.314052] (rtabmap_demos) StdoutLine: {'line': b'1: - generated xml file: /home/hyukseong/code_devel01/rtabmap_ros/build/rtabmap_demos/test_results/rtabmap_demos/test_launch_files.xunit.xml -\n'}
+[0.314069] (rtabmap_demos) StdoutLine: {'line': b'1: =========================== short test summary info ============================\n'}
+[0.314088] (rtabmap_demos) StdoutLine: {'line': b'1: ERROR ../../../../ros2_ws/install/rtabmap_launch/share/rtabmap_launch/test/test_launch_files.py\n'}
+[0.314105] (rtabmap_demos) StdoutLine: {'line': b'1: !!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n'}
+[0.314123] (rtabmap_demos) StdoutLine: {'line': b'1: =============================== 1 error in 0.13s ===============================\n'}
+[0.340249] (rtabmap_demos) StdoutLine: {'line': b'1: -- run_test.py: return code 2\n'}
+[0.340368] (rtabmap_demos) StdoutLine: {'line': b"1: -- run_test.py: verify result file '/home/hyukseong/code_devel01/rtabmap_ros/build/rtabmap_demos/test_results/rtabmap_demos/test_launch_files.xunit.xml'\n"}
+[0.344988] (rtabmap_demos) StdoutLine: {'line': b'1/2 Test #1: test_launch_files ................***Failed    0.32 sec\n'}
+[0.345125] (rtabmap_demos) StdoutLine: {'line': b'test 2\n'}
+[0.345150] (rtabmap_demos) StdoutLine: {'line': b'    Start 2: test_demo_playback\n'}
+[0.345172] (rtabmap_demos) StdoutLine: {'line': b'\n'}
+[0.345192] (rtabmap_demos) StdoutLine: {'line': b'2: Test command: /usr/bin/python3 "-u" "/opt/ros/humble/share/ament_cmake_test/cmake/run_test.py" "/home/hyukseong/code_devel01/rtabmap_ros/build/rtabmap_demos/test_results/rtabmap_demos/test_demo_playback.xunit.xml" "--package-name" "rtabmap_demos" "--output-file" "/home/hyukseong/code_devel01/rtabmap_ros/build/rtabmap_demos/ament_cmake_pytest/test_demo_playback.txt" "--env" "ROS_DOMAIN_ID=110" "--command" "/usr/bin/python3" "-u" "-m" "pytest" "/home/hyukseong/code_devel01/rtabmap_ros/rtabmap_demos/test/test_demo_playback.py" "-o" "cache_dir=/home/hyukseong/code_devel01/rtabmap_ros/build/rtabmap_demos/ament_cmake_pytest/test_demo_playback/.cache" "--junit-xml=/home/hyukseong/code_devel01/rtabmap_ros/build/rtabmap_demos/test_results/rtabmap_demos/test_demo_playback.xunit.xml" "--junit-prefix=rtabmap_demos"\n'}
+[0.345226] (rtabmap_demos) StdoutLine: {'line': b'2: Test timeout computed to be: 7200\n'}
+[0.378957] (rtabmap_demos) StdoutLine: {'line': b'2: -- run_test.py: extra environment variables:\n'}
+[0.379076] (rtabmap_demos) StdoutLine: {'line': b'2:  - ROS_DOMAIN_ID=110\n'}
+[0.379106] (rtabmap_demos) StdoutLine: {'line': b"2: -- run_test.py: invoking following command in '/home/hyukseong/code_devel01/rtabmap_ros/build/rtabmap_demos':\n"}
+[0.379131] (rtabmap_demos) StdoutLine: {'line': b'2:  - /usr/bin/python3 -u -m pytest /home/hyukseong/code_devel01/rtabmap_ros/rtabmap_demos/test/test_demo_playback.py -o cache_dir=/home/hyukseong/code_devel01/rtabmap_ros/build/rtabmap_demos/ament_cmake_pytest/test_demo_playback/.cache --junit-xml=/home/hyukseong/code_devel01/rtabmap_ros/build/rtabmap_demos/test_results/rtabmap_demos/test_demo_playback.xunit.xml --junit-prefix=rtabmap_demos\n'}
+[0.401155] (-) TimerEvent: {}
+[0.503009] (-) TimerEvent: {}
+[0.508083] (rtabmap_demos) StdoutLine: {'line': b'2: ============================= test session starts ==============================\n'}
+[0.508205] (rtabmap_demos) StdoutLine: {'line': b'2: platform linux -- Python 3.10.12, pytest-6.2.5, py-1.10.0, pluggy-0.13.0\n'}
+[0.511579] (rtabmap_demos) StdoutLine: {'line': b'2: cachedir: build/rtabmap_demos/ament_cmake_pytest/test_demo_playback/.cache\n'}
+[0.511645] (rtabmap_demos) StdoutLine: {'line': b'2: rootdir: /home/hyukseong/code_devel01/rtabmap_ros\n'}
+[0.511678] (rtabmap_demos) StdoutLine: {'line': b'2: plugins: launch-testing-ros-0.19.14, ament-xmllint-0.12.15, launch-testing-1.0.15, ament-pep257-0.12.15, ament-lint-0.12.15, ament-copyright-0.12.15, ament-flake8-0.12.15, cov-3.0.0, colcon-core-0.21.3\n'}
+[0.603088] (-) TimerEvent: {}
+[0.703239] (-) TimerEvent: {}
+[0.732103] (rtabmap_demos) StdoutLine: {'line': b'2: collected 0 items / 1 error\n'}
+[0.743958] (rtabmap_demos) StdoutLine: {'line': b'2: \n'}
+[0.744036] (rtabmap_demos) StdoutLine: {'line': b'2: ==================================== ERRORS ====================================\n'}
+[0.744061] (rtabmap_demos) StdoutLine: {'line': b'2: ________________________ ERROR collecting test session _________________________\n'}
+[0.744081] (rtabmap_demos) StdoutLine: {'line': b'2: /usr/lib/python3/dist-packages/pluggy/hooks.py:286: in __call__\n'}
+[0.744099] (rtabmap_demos) StdoutLine: {'line': b'2:     return self._hookexec(self, self.get_hookimpls(), kwargs)\n'}
+[0.744117] (rtabmap_demos) StdoutLine: {'line': b'2: /usr/lib/python3/dist-packages/pluggy/manager.py:92: in _hookexec\n'}
+[0.744135] (rtabmap_demos) StdoutLine: {'line': b'2:     return self._inner_hookexec(hook, methods, kwargs)\n'}
+[0.744152] (rtabmap_demos) StdoutLine: {'line': b'2: /usr/lib/python3/dist-packages/pluggy/manager.py:83: in <lambda>\n'}
+[0.744169] (rtabmap_demos) StdoutLine: {'line': b'2:     self._inner_hookexec = lambda hook, methods, kwargs: hook.multicall(\n'}
+[0.744186] (rtabmap_demos) StdoutLine: {'line': b'2: /usr/lib/python3/dist-packages/_pytest/python.py:200: in pytest_collect_file\n'}
+[0.744203] (rtabmap_demos) StdoutLine: {'line': b'2:     module: Module = ihook.pytest_pycollect_makemodule(path=path, parent=parent)\n'}
+[0.744219] (rtabmap_demos) StdoutLine: {'line': b'2: /usr/lib/python3/dist-packages/pluggy/hooks.py:286: in __call__\n'}
+[0.744235] (rtabmap_demos) StdoutLine: {'line': b'2:     return self._hookexec(self, self.get_hookimpls(), kwargs)\n'}
+[0.744251] (rtabmap_demos) StdoutLine: {'line': b'2: /usr/lib/python3/dist-packages/pluggy/manager.py:92: in _hookexec\n'}
+[0.744267] (rtabmap_demos) StdoutLine: {'line': b'2:     return self._inner_hookexec(hook, methods, kwargs)\n'}
+[0.744283] (rtabmap_demos) StdoutLine: {'line': b'2: /usr/lib/python3/dist-packages/pluggy/manager.py:83: in <lambda>\n'}
+[0.744299] (rtabmap_demos) StdoutLine: {'line': b'2:     self._inner_hookexec = lambda hook, methods, kwargs: hook.multicall(\n'}
+[0.744314] (rtabmap_demos) StdoutLine: {'line': b'2: /opt/ros/humble/lib/python3.10/site-packages/launch_testing/pytest/hooks.py:193: in pytest_pycollect_makemodule\n'}
+[0.744334] (rtabmap_demos) StdoutLine: {'line': b'2:     entrypoint = find_launch_test_entrypoint(path)\n'}
+[0.744350] (rtabmap_demos) StdoutLine: {'line': b'2: /opt/ros/humble/lib/python3.10/site-packages/launch_testing/pytest/hooks.py:186: in find_launch_test_entrypoint\n'}
+[0.744365] (rtabmap_demos) StdoutLine: {'line': b'2:     module = path.pyimport()\n'}
+[0.744381] (rtabmap_demos) StdoutLine: {'line': b'2: /usr/lib/python3/dist-packages/py/_path/local.py:704: in pyimport\n'}
+[0.744397] (rtabmap_demos) StdoutLine: {'line': b'2:     __import__(modname)\n'}
+[0.744412] (rtabmap_demos) StdoutLine: {'line': b'2: <frozen importlib._bootstrap>:1027: in _find_and_load\n'}
+[0.744428] (rtabmap_demos) StdoutLine: {'line': b'2:     ???\n'}
+[0.744443] (rtabmap_demos) StdoutLine: {'line': b'2: <frozen importlib._bootstrap>:1006: in _find_and_load_unlocked\n'}
+[0.744459] (rtabmap_demos) StdoutLine: {'line': b'2:     ???\n'}
+[0.744474] (rtabmap_demos) StdoutLine: {'line': b'2: <frozen importlib._bootstrap>:688: in _load_unlocked\n'}
+[0.744489] (rtabmap_demos) StdoutLine: {'line': b'2:     ???\n'}
+[0.744505] (rtabmap_demos) StdoutLine: {'line': b'2: /usr/lib/python3/dist-packages/_pytest/assertion/rewrite.py:170: in exec_module\n'}
+[0.744523] (rtabmap_demos) StdoutLine: {'line': b'2:     exec(co, module.__dict__)\n'}
+[0.744538] (rtabmap_demos) StdoutLine: {'line': b'2: ../../rtabmap_demos/test/test_demo_playback.py:44: in <module>\n'}
+[0.744553] (rtabmap_demos) StdoutLine: {'line': b'2:     from bag_lockstep import LockstepPlayer, ProcessTree\n'}
+[0.744576] (rtabmap_demos) StdoutLine: {'line': b'2: ../../rtabmap_demos/test/bag_lockstep.py:46: in <module>\n'}
+[0.744592] (rtabmap_demos) StdoutLine: {'line': b'2:     from scipy.spatial.transform import Rotation, Slerp\n'}
+[0.744607] (rtabmap_demos) StdoutLine: {'line': b'2: /usr/lib/python3/dist-packages/scipy/spatial/__init__.py:102: in <module>\n'}
+[0.744625] (rtabmap_demos) StdoutLine: {'line': b'2:     from ._kdtree import *\n'}
+[0.744644] (rtabmap_demos) StdoutLine: {'line': b'2: /usr/lib/python3/dist-packages/scipy/spatial/_kdtree.py:5: in <module>\n'}
+[0.744662] (rtabmap_demos) StdoutLine: {'line': b'2:     from ._ckdtree import cKDTree, cKDTreeNode\n'}
+[0.744679] (rtabmap_demos) StdoutLine: {'line': b'2: _ckdtree.pyx:1: in init scipy.spatial._ckdtree\n'}
+[0.744694] (rtabmap_demos) StdoutLine: {'line': b'2:     ???\n'}
+[0.744710] (rtabmap_demos) StdoutLine: {'line': b'2: E   ValueError: numpy.dtype size changed, may indicate binary incompatibility. Expected 96 from C header, got 88 from PyObject\n'}
+[0.744728] (rtabmap_demos) StdoutLine: {'line': b'2: =============================== warnings summary ===============================\n'}
+[0.744743] (rtabmap_demos) StdoutLine: {'line': b'2: ../../../../../../usr/lib/python3/dist-packages/scipy/__init__.py:146\n'}
+[0.744759] (rtabmap_demos) StdoutLine: {'line': b'2:   Warning: A NumPy version >=1.17.3 and <1.25.0 is required for this version of SciPy (detected version 2.2.6\n'}
+[0.744775] (rtabmap_demos) StdoutLine: {'line': b'2: \n'}
+[0.744791] (rtabmap_demos) StdoutLine: {'line': b'2: -- Docs: https://docs.pytest.org/en/stable/warnings.html\n'}
+[0.744806] (rtabmap_demos) StdoutLine: {'line': b'2: - generated xml file: /home/hyukseong/code_devel01/rtabmap_ros/build/rtabmap_demos/test_results/rtabmap_demos/test_demo_playback.xunit.xml -\n'}
+[0.744822] (rtabmap_demos) StdoutLine: {'line': b'2: =========================== short test summary info ============================\n'}
+[0.744838] (rtabmap_demos) StdoutLine: {'line': b'2: ERROR ../.. - ValueError: numpy.dtype size changed, may indicate binary incom...\n'}
+[0.744853] (rtabmap_demos) StdoutLine: {'line': b'2: !!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n'}
+[0.744869] (rtabmap_demos) StdoutLine: {'line': b'2: ========================= 1 warning, 1 error in 0.24s ==========================\n'}
+[0.780553] (rtabmap_demos) StdoutLine: {'line': b'2: -- run_test.py: return code 2\n'}
+[0.780664] (rtabmap_demos) StdoutLine: {'line': b"2: -- run_test.py: verify result file '/home/hyukseong/code_devel01/rtabmap_ros/build/rtabmap_demos/test_results/rtabmap_demos/test_demo_playback.xunit.xml'\n"}
+[0.784763] (rtabmap_demos) StdoutLine: {'line': b'2/2 Test #2: test_demo_playback ...............***Failed    0.44 sec\n'}
+[0.784872] (rtabmap_demos) StdoutLine: {'line': b'\n'}
+[0.784900] (rtabmap_demos) StdoutLine: {'line': b'0% tests passed, 2 tests failed out of 2\n'}
+[0.784922] (rtabmap_demos) StdoutLine: {'line': b'\n'}
+[0.784942] (rtabmap_demos) StdoutLine: {'line': b'Label Time Summary:\n'}
+[0.784961] (rtabmap_demos) StdoutLine: {'line': b'pytest    =   0.76 sec*proc (2 tests)\n'}
+[0.784981] (rtabmap_demos) StdoutLine: {'line': b'\n'}
+[0.784998] (rtabmap_demos) StdoutLine: {'line': b'Total Test time (real) =   0.76 sec\n'}
+[0.785014] (rtabmap_demos) StdoutLine: {'line': b'\n'}
+[0.785030] (rtabmap_demos) StdoutLine: {'line': b'The following tests FAILED:\n'}
+[0.785047] (rtabmap_demos) StdoutLine: {'line': b'\t  1 - test_launch_files (Failed)\n'}
+[0.785062] (rtabmap_demos) StdoutLine: {'line': b'\t  2 - test_demo_playback (Failed)\n'}
+[0.788276] (rtabmap_demos) StderrLine: {'line': b'Errors while running CTest\n'}
+[0.789155] (rtabmap_demos) StderrLine: {'line': b'Output from these tests are in: /home/hyukseong/code_devel01/rtabmap_ros/build/rtabmap_demos/Testing/Temporary/LastTest.log\n'}
+[0.789213] (rtabmap_demos) StderrLine: {'line': b'Use "--rerun-failed --output-on-failure" to re-run the failed cases verbosely.\n'}
+[0.789754] (rtabmap_demos) CommandEnded: {'returncode': 8}
+[0.789912] (rtabmap_demos) TestFailure: {'identifier': 'rtabmap_demos'}
+[0.789924] (rtabmap_demos) JobEnded: {'identifier': 'rtabmap_demos', 'rc': 0}
+[0.790079] (-) EventReactorShutdown: {}

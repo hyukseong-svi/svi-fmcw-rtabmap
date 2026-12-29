@@ -1,0 +1,23 @@
+/home/hyukseong/code_devel01/rtabmap_ros/rtabmap_odom/src/nodelets/icp_odometry.cpp: In member function ‘void rtabmap_odom::ICPOdometry::callbackCloud(sensor_msgs::msg::PointCloud2_<std::allocator<void> >::SharedPtr)’:
+/home/hyukseong/code_devel01/rtabmap_ros/rtabmap_odom/src/nodelets/icp_odometry.cpp:618:64: error: no matching function for call to ‘deskew(std::__shared_ptr_access<sensor_msgs::msg::PointCloud2_<std::allocator<void> >, __gnu_cxx::_S_atomic, false, false>::element_type&, std::__shared_ptr_access<sensor_msgs::msg::PointCloud2_<std::allocator<void> >, __gnu_cxx::_S_atomic, false, false>::element_type&, rtabmap_odom::ICPOdometry::callbackCloud(sensor_msgs::msg::PointCloud2_<std::allocator<void> >::SharedPtr)::<lambda(const rclcpp::Time&)>&, bool&)’
+  618 |                                 if(!rtabmap_conversions::deskew(*pointCloudMsg, *cloudMsg, motion, deskewingSlerp_))
+      |                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /opt/ros/humble/include/rtabmap_sync/SyncDiagnostic.h:9,
+                 from /home/hyukseong/code_devel01/rtabmap_ros/rtabmap_odom/include/rtabmap_odom/OdometryROS.h:59,
+                 from /home/hyukseong/code_devel01/rtabmap_ros/rtabmap_odom/include/rtabmap_odom/icp_odometry.hpp:30,
+                 from /home/hyukseong/code_devel01/rtabmap_ros/rtabmap_odom/src/nodelets/icp_odometry.cpp:29:
+/opt/ros/humble/include/rtabmap_conversions/MsgConversion.h:926:6: note: candidate: ‘bool rtabmap_conversions::deskew(const PointCloud2&, sensor_msgs::msg::PointCloud2&, const string&, tf2_ros::Buffer&, double, bool)’
+  926 | bool deskew(
+      |      ^~~~~~
+/opt/ros/humble/include/rtabmap_conversions/MsgConversion.h:926:6: note:   candidate expects 6 arguments, 4 provided
+/opt/ros/humble/include/rtabmap_conversions/MsgConversion.h:950:6: note: candidate: ‘bool rtabmap_conversions::deskew(const PointCloud2&, sensor_msgs::msg::PointCloud2&, const rtabmap::Transform&)’
+  950 | bool deskew(
+      |      ^~~~~~
+/opt/ros/humble/include/rtabmap_conversions/MsgConversion.h:950:6: note:   candidate expects 3 arguments, 4 provided
+/home/hyukseong/code_devel01/rtabmap_ros/rtabmap_odom/src/nodelets/icp_odometry.cpp:762:21: error: ‘class rtabmap::LaserScan’ has no member named ‘hasFMCW’
+  762 |         if(fmcwScan.hasFMCW())
+      |                     ^~~~~~~
+gmake[2]: *** [CMakeFiles/rtabmap_odom_plugins.dir/build.make:104: CMakeFiles/rtabmap_odom_plugins.dir/src/nodelets/icp_odometry.cpp.o] Error 1
+gmake[2]: *** Waiting for unfinished jobs....
+gmake[1]: *** [CMakeFiles/Makefile2:197: CMakeFiles/rtabmap_odom_plugins.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

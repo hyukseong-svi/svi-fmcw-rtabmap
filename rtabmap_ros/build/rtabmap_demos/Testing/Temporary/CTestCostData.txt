@@ -1,0 +1,5 @@
+test_launch_files 0 0
+test_demo_playback 0 0
+---
+test_launch_files
+test_demo_playback

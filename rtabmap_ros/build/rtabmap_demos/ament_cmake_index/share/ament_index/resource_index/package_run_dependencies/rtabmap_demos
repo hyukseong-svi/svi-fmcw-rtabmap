@@ -1,0 +1,1 @@
+rtabmap_odom;rtabmap_slam;rtabmap_util;rtabmap_rviz_plugins;rqt_image_view;rviz2;rtabmap_viz;tf2_ros;nav2_bringup;rtabmap_examples;imu_complementary_filter;find_object_2d;rclpy;tf2_ros_py;rtabmap_msgs;ament_cmake_pytest;ament_index_python;rtabmap_launch;launch;launch_ros;python3-pytest;python3-yaml;python3-numpy;python3-scipy;rosbag2_py;rosgraph_msgs;rosidl_runtime_py

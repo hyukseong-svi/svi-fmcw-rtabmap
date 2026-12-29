@@ -1,0 +1,139 @@
+[0.000000] (-) TimerEvent: {}
+[0.000051] (-) JobUnselected: {'identifier': 'rtabmap_conversions'}
+[0.000064] (-) JobUnselected: {'identifier': 'rtabmap_costmap_plugins'}
+[0.000070] (-) JobUnselected: {'identifier': 'rtabmap_demos'}
+[0.000076] (-) JobUnselected: {'identifier': 'rtabmap_examples'}
+[0.000081] (-) JobUnselected: {'identifier': 'rtabmap_launch'}
+[0.000086] (-) JobUnselected: {'identifier': 'rtabmap_msgs'}
+[0.000091] (-) JobUnselected: {'identifier': 'rtabmap_python'}
+[0.000095] (-) JobUnselected: {'identifier': 'rtabmap_ros'}
+[0.000100] (-) JobUnselected: {'identifier': 'rtabmap_rviz_plugins'}
+[0.000105] (-) JobUnselected: {'identifier': 'rtabmap_slam'}
+[0.000109] (-) JobUnselected: {'identifier': 'rtabmap_sync'}
+[0.000114] (-) JobUnselected: {'identifier': 'rtabmap_util'}
+[0.000119] (-) JobUnselected: {'identifier': 'rtabmap_viz'}
+[0.000125] (rtabmap_odom) JobQueued: {'identifier': 'rtabmap_odom', 'dependencies': OrderedDict([('rtabmap_msgs', '/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_msgs'), ('rtabmap_conversions', '/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_conversions'), ('rtabmap_sync', '/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_sync'), ('rtabmap_util', '/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_util')])}
+[0.000137] (rtabmap_odom) JobStarted: {'identifier': 'rtabmap_odom'}
+[0.009127] (rtabmap_odom) JobProgress: {'identifier': 'rtabmap_odom', 'progress': 'cmake'}
+[0.009534] (rtabmap_odom) Command: {'cmd': ['/usr/bin/cmake', '/home/hyukseong/code_devel01/rtabmap_ros/rtabmap_odom', '-DCMAKE_CXX_FLAGS=-I/home/hyukseong/code_devel01/rtabmap/corelib/include -I/home/hyukseong/code_devel01/rtabmap_ros/rtabmap_conversions/include', '-DRTABMap_DIR=/home/hyukseong/code_devel01/rtabmap/build', '-DCMAKE_INSTALL_PREFIX=/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_odom'], 'cwd': '/home/hyukseong/code_devel01/rtabmap_ros/build/rtabmap_odom', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('EGL_PLATFORM', 'wayland'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('AUTO_LOCAL_ROUTING', 'false'), ('RUBBER_DUCK_AGENT', 'true'), ('SEARCH_SUBAGENT_MODEL', 'copilot-search-a'), ('COPILOT_EXP_COPILOT_CLI_EXECUTION_SUBAGENT', 'false'), ('AI_AGENT', 'github_copilot_vscode_agent'), ('USER', 'hyukseong'), ('XDG_SESSION_TYPE', 'wayland'), ('GIT_ASKPASS', ''), ('SHLVL', '0'), ('LD_LIBRARY_PATH', '/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_conversions/lib:/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_msgs/lib:/home/hyukseong/ros2_ws/install/spark_fast_lio/lib:/home/hyukseong/ros2_ws/install/rtabmap_slam/lib:/home/hyukseong/ros2_ws/install/rtabmap_odom/lib:/home/hyukseong/ros2_ws/install/rtabmap_util/lib:/home/hyukseong/ros2_ws/install/rtabmap_sync/lib:/home/hyukseong/ros2_ws/install/rtabmap_rviz_plugins/lib:/home/hyukseong/ros2_ws/install/rtabmap_conversions/lib:/home/hyukseong/ros2_ws/install/rtabmap_msgs/lib:/home/hyukseong/ros2_ws/install/rtabmap_costmap_plugins/lib:/home/hyukseong/ros2_ws/install/rtabmap/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/hyukseong'), ('CHROME_DESKTOP', 'com.microsoft.VSCode.desktop'), ('GIT_CONFIG_COUNT', '3'), ('OLDPWD', '/home/hyukseong/code_devel01'), ('DESKTOP_SESSION', 'ubuntu'), ('COPILOT_CLI_RUN_AS_NODE', '1'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/com.microsoft.VSCode.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('MANAGERPID', '2510'), ('COPILOT_CLI', '1'), ('SYSTEMD_EXEC_PID', '2697'), ('IM_CONFIG_CHECK_ENV', '1'), ('SSH_ASKPASS', ''), ('ANTHROPIC_ADVISOR', 'false'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '5459'), ('COPILOT_HOME', '/home/hyukseong/.copilot'), ('GIT_OPTIONAL_LOCKS', '0'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/hyukseong/ros2_ws/install'), ('GCM_INTERACTIVE', 'Never'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'hyukseong'), ('JOURNAL_STREAM', '8:32099'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('SKILL_CHAR_BUDGET', '30000'), ('PKG_CONFIG_PATH', '/home/hyukseong/ros2_ws/install/rtabmap/lib/x86_64-linux-gnu/pkgconfig:/home/hyukseong/ros2_ws/install/rtabmap/lib/pkgconfig'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'hyukseong'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('WINML_LOCAL_MODELS', 'false'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('GIT_CONFIG_VALUE_0', 'explicit'), ('PATH', '/home/hyukseong/.local/bin:/home/hyukseong/ros2_ws/install/rtabmap/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/usr/share/code/resources/app/node_modules.asar.unpacked/@vscode/ripgrep-universal/bin/linux-x64:/usr/share/code/resources/app/node_modules.asar.unpacked/@github/copilot-sdk-linux-x64/ripgrep/bin/linux-x64'), ('SESSION_MANAGER', 'local/SVI-Alienware18-Area51:@/tmp/.ICE-unix/2668,unix/SVI-Alienware18-Area51:/tmp/.ICE-unix/2668'), ('INVOCATION_ID', 'b9bf014989244c80abba07636cbbb5fa'), ('GIT_CONFIG_VALUE_1', 'never'), ('CLAUDE_CODE_DISABLE_PRECOMPACT_SKIP', '1'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_SETUP_DISPLAY', ':1'), ('GIT_CONFIG_VALUE_2', ''), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.P8PF03'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_conversions:/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_msgs:/home/hyukseong/ros2_ws/install/spark_fast_lio:/home/hyukseong/ros2_ws/install/rtabmap_ros:/home/hyukseong/ros2_ws/install/rtabmap_launch:/home/hyukseong/ros2_ws/install/isaac_sim_mobile_robot_rtab_map:/home/hyukseong/ros2_ws/install/rtabmap_demos:/home/hyukseong/ros2_ws/install/rtabmap_examples:/home/hyukseong/ros2_ws/install/rtabmap_viz:/home/hyukseong/ros2_ws/install/rtabmap_slam:/home/hyukseong/ros2_ws/install/rtabmap_odom:/home/hyukseong/ros2_ws/install/rtabmap_util:/home/hyukseong/ros2_ws/install/rtabmap_sync:/home/hyukseong/ros2_ws/install/rtabmap_rviz_plugins:/home/hyukseong/ros2_ws/install/rtabmap_python:/home/hyukseong/ros2_ws/install/rtabmap_conversions:/home/hyukseong/ros2_ws/install/rtabmap_msgs:/home/hyukseong/ros2_ws/install/rtabmap_costmap_plugins:/home/hyukseong/ros2_ws/install/isaac-sim-mobile-robot-rtab-map:/opt/ros/humble'), ('COPILOT_AGENT_SESSION_ID', 'e8334277-5e23-4a36-8afa-62a7bd791ed8'), ('SHELL', '/bin/bash'), ('COPILOT_RUNTIME_PROCESS_FILE_LOGGING', '1'), ('GIT_TERMINAL_PROMPT', '0'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('GIT_CONFIG_KEY_0', 'safe.bareRepository'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GIT_CONFIG_KEY_1', 'credential.interactive'), ('GIT_CONFIG_KEY_2', 'core.fsmonitor'), ('COPILOT_MCP_APPS', 'true'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/hyukseong/code_devel01/rtabmap_ros/build/rtabmap_odom'), ('AUTO_APPROVAL', 'true'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('COPILOT_ENABLE_BUILTIN_GITHUB_MCP', 'true'), ('PYTHONPATH', '/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_msgs/local/lib/python3.10/dist-packages:/home/hyukseong/ros2_ws/build/rtabmap_python:/home/hyukseong/ros2_ws/install/rtabmap_python/lib/python3.10/site-packages:/home/hyukseong/ros2_ws/install/rtabmap_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COPILOT_EXP_COPILOT_CLI_EXECUTION_SUBAGENT_MODEL', 'gpt-5.6-luna'), ('COLCON', '1'), ('COPILOT_CLI_ENABLED_FEATURE_FLAGS', 'SHELL_SPAWN_BACKEND,DYNAMIC_AUTO_TIERS'), ('CMAKE_PREFIX_PATH', '/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_conversions:/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_msgs:/home/hyukseong/ros2_ws/install/spark_fast_lio:/home/hyukseong/ros2_ws/install/rtabmap_ros:/home/hyukseong/ros2_ws/install/rtabmap_launch:/home/hyukseong/ros2_ws/install/isaac_sim_mobile_robot_rtab_map:/home/hyukseong/ros2_ws/install/rtabmap_demos:/home/hyukseong/ros2_ws/install/rtabmap_examples:/home/hyukseong/ros2_ws/install/rtabmap_viz:/home/hyukseong/ros2_ws/install/rtabmap_slam:/home/hyukseong/ros2_ws/install/rtabmap_odom:/home/hyukseong/ros2_ws/install/rtabmap_util:/home/hyukseong/ros2_ws/install/rtabmap_sync:/home/hyukseong/ros2_ws/install/rtabmap_rviz_plugins:/home/hyukseong/ros2_ws/install/rtabmap_conversions:/home/hyukseong/ros2_ws/install/rtabmap_msgs:/home/hyukseong/ros2_ws/install/rtabmap_costmap_plugins:/home/hyukseong/ros2_ws/install/rtabmap:/home/hyukseong/ros2_ws/install/isaac-sim-mobile-robot-rtab-map:/home/hyukseong/ros2_ws/install/rtabmap_python:/opt/ros/humble')]), 'shell': False}
+[0.017956] (rtabmap_odom) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.10.1 (/opt/ros/humble/share/ament_cmake_ros/cmake)\n'}
+[0.085281] (rtabmap_odom) StdoutLine: {'line': b'-- Found cv_bridge: 3.2.1 (/opt/ros/humble/share/cv_bridge/cmake)\n'}
+[0.099702] (-) TimerEvent: {}
+[0.101185] (rtabmap_odom) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.9 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[0.101981] (rtabmap_odom) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.9 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.105383] (rtabmap_odom) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.9 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[0.109521] (rtabmap_odom) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.115845] (rtabmap_odom) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.141634] (rtabmap_odom) StdoutLine: {'line': b'-- Found image_geometry: 3.2.1 (/opt/ros/humble/share/image_geometry/cmake)\n'}
+[0.142348] (rtabmap_odom) StdoutLine: {'line': b'-- Found laser_geometry: 2.4.1 (/opt/ros/humble/share/laser_geometry/cmake)\n'}
+[0.157027] (rtabmap_odom) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.4 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[0.157734] (rtabmap_odom) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[0.199802] (-) TimerEvent: {}
+[0.212593] (rtabmap_odom) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[0.232820] (rtabmap_odom) StdoutLine: {'line': b'-- Found message_filters: 4.3.20 (/opt/ros/humble/share/message_filters/cmake)\n'}
+[0.233798] (rtabmap_odom) StdoutLine: {'line': b'-- Found nav_msgs: 4.9.2 (/opt/ros/humble/share/nav_msgs/cmake)\n'}
+[0.240948] (rtabmap_odom) StdoutLine: {'line': b'-- Found pcl_conversions: 2.4.5 (/opt/ros/humble/share/pcl_conversions/cmake)\n'}
+[0.257084] (rtabmap_odom) StdoutLine: {'line': b'-- Eigen found (include: /usr/include/eigen3, version: 3.4.0)\n'}
+[0.272920] (rtabmap_odom) StdoutLine: {'line': b'-- FLANN found (include: /usr/include, lib: /usr/lib/x86_64-linux-gnu/libflann_cpp.so)\n'}
+[0.300002] (-) TimerEvent: {}
+[0.400197] (-) TimerEvent: {}
+[0.438515] (rtabmap_odom) StdoutLine: {'line': b'-- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)\n'}
+[0.443021] (rtabmap_odom) StdoutLine: {'line': b'-- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)\n'}
+[0.501192] (-) TimerEvent: {}
+[0.525378] (rtabmap_odom) StdoutLine: {'line': b'-- Eigen found (include: /usr/include/eigen3, version: 3.4.0)\n'}
+[0.528589] (rtabmap_odom) StdoutLine: {'line': b'-- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)\n'}
+[0.532133] (rtabmap_odom) StdoutLine: {'line': b'-- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)\n'}
+[0.602112] (-) TimerEvent: {}
+[0.611662] (rtabmap_odom) StdoutLine: {'line': b'-- Found Qhull version 8.0.2\n'}
+[0.689655] (rtabmap_odom) StdoutLine: {'line': b'-- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)\n'}
+[0.701365] (-) TimerEvent: {}
+[0.766116] (rtabmap_odom) StdoutLine: {'line': b'-- Found pcl_ros: 2.4.5 (/opt/ros/humble/share/pcl_ros/cmake)\n'}
+[0.772097] (rtabmap_odom) StdoutLine: {'line': b'-- Ensuring Eigen3 include directory is part of orocos-kdl CMake target\n'}
+[0.801473] (-) TimerEvent: {}
+[0.805112] (rtabmap_odom) StdoutLine: {'line': b'-- Found pluginlib: 5.1.5 (/opt/ros/humble/share/pluginlib/cmake)\n'}
+[0.811555] (rtabmap_odom) StdoutLine: {'line': b'-- Found rtabmap_conversions: 0.23.13 (/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_conversions/share/rtabmap_conversions/cmake)\n'}
+[0.841875] (rtabmap_odom) StdoutLine: {'line': b'-- Found rtabmap_util: 0.23.13 (/home/hyukseong/ros2_ws/install/rtabmap_util/share/rtabmap_util/cmake)\n'}
+[0.901654] (-) TimerEvent: {}
+[0.921531] (rtabmap_odom) StdoutLine: {'line': b"-- Found gtest sources under '/opt/ros/humble/src/gtest_vendor': C++ tests using 'Google Test' will be built\n"}
+[0.993323] (rtabmap_odom) StdoutLine: {'line': b'-- Configuring done\n'}
+[1.001726] (-) TimerEvent: {}
+[1.004180] (rtabmap_odom) StderrLine: {'line': b'CMake Error at CMakeLists.txt:98 (add_library):\n'}
+[1.004300] (rtabmap_odom) StderrLine: {'line': b'  Target "rtabmap_odom" links to target "rtabmap::gui" but the target was not\n'}
+[1.004328] (rtabmap_odom) StderrLine: {'line': b'  found.  Perhaps a find_package() call is missing for an IMPORTED target, or\n'}
+[1.004350] (rtabmap_odom) StderrLine: {'line': b'  an ALIAS target is missing?\n'}
+[1.004367] (rtabmap_odom) StderrLine: {'line': b'\n'}
+[1.004384] (rtabmap_odom) StderrLine: {'line': b'\n'}
+[1.004626] (rtabmap_odom) StderrLine: {'line': b'CMake Error at CMakeLists.txt:104 (add_library):\n'}
+[1.004790] (rtabmap_odom) StderrLine: {'line': b'  Target "rtabmap_odom_plugins" links to target "rtabmap::gui" but the target\n'}
+[1.004816] (rtabmap_odom) StderrLine: {'line': b'  was not found.  Perhaps a find_package() call is missing for an IMPORTED\n'}
+[1.004836] (rtabmap_odom) StderrLine: {'line': b'  target, or an ALIAS target is missing?\n'}
+[1.004856] (rtabmap_odom) StderrLine: {'line': b'\n'}
+[1.004874] (rtabmap_odom) StderrLine: {'line': b'\n'}
+[1.004890] (rtabmap_odom) StderrLine: {'line': b'CMake Error at CMakeLists.txt:119 (add_executable):\n'}
+[1.004906] (rtabmap_odom) StderrLine: {'line': b'  Target "rtabmap_rgbd_odometry" links to target "rtabmap::gui" but the\n'}
+[1.004926] (rtabmap_odom) StderrLine: {'line': b'  target was not found.  Perhaps a find_package() call is missing for an\n'}
+[1.004946] (rtabmap_odom) StderrLine: {'line': b'  IMPORTED target, or an ALIAS target is missing?\n'}
+[1.004965] (rtabmap_odom) StderrLine: {'line': b'\n'}
+[1.004982] (rtabmap_odom) StderrLine: {'line': b'\n'}
+[1.004999] (rtabmap_odom) StderrLine: {'line': b'CMake Error at CMakeLists.txt:123 (add_executable):\n'}
+[1.005017] (rtabmap_odom) StderrLine: {'line': b'  Target "rtabmap_stereo_odometry" links to target "rtabmap::gui" but the\n'}
+[1.005036] (rtabmap_odom) StderrLine: {'line': b'  target was not found.  Perhaps a find_package() call is missing for an\n'}
+[1.005055] (rtabmap_odom) StderrLine: {'line': b'  IMPORTED target, or an ALIAS target is missing?\n'}
+[1.005073] (rtabmap_odom) StderrLine: {'line': b'\n'}
+[1.005091] (rtabmap_odom) StderrLine: {'line': b'\n'}
+[1.005109] (rtabmap_odom) StderrLine: {'line': b'CMake Error at CMakeLists.txt:127 (add_executable):\n'}
+[1.005127] (rtabmap_odom) StderrLine: {'line': b'  Target "rtabmap_icp_odometry" links to target "rtabmap::gui" but the target\n'}
+[1.005160] (rtabmap_odom) StderrLine: {'line': b'  was not found.  Perhaps a find_package() call is missing for an IMPORTED\n'}
+[1.005180] (rtabmap_odom) StderrLine: {'line': b'  target, or an ALIAS target is missing?\n'}
+[1.005273] (rtabmap_odom) StderrLine: {'line': b'\n'}
+[1.005290] (rtabmap_odom) StderrLine: {'line': b'\n'}
+[1.005305] (rtabmap_odom) StderrLine: {'line': b'CMake Error at /opt/ros/humble/share/ament_cmake_gtest/cmake/ament_add_gtest_executable.cmake:50 (add_executable):\n'}
+[1.005321] (rtabmap_odom) StderrLine: {'line': b'  Target "test_odometry_ros" links to target "rtabmap::gui" but the target\n'}
+[1.005337] (rtabmap_odom) StderrLine: {'line': b'  was not found.  Perhaps a find_package() call is missing for an IMPORTED\n'}
+[1.005355] (rtabmap_odom) StderrLine: {'line': b'  target, or an ALIAS target is missing?\n'}
+[1.005371] (rtabmap_odom) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[1.005387] (rtabmap_odom) StderrLine: {'line': b'  /opt/ros/humble/share/ament_cmake_gtest/cmake/ament_add_gtest_executable.cmake:37 (_ament_add_gtest_executable)\n'}
+[1.005403] (rtabmap_odom) StderrLine: {'line': b'  /opt/ros/humble/share/ament_cmake_gtest/cmake/ament_add_gtest.cmake:68 (ament_add_gtest_executable)\n'}
+[1.005418] (rtabmap_odom) StderrLine: {'line': b'  CMakeLists.txt:184 (ament_add_gtest)\n'}
+[1.005433] (rtabmap_odom) StderrLine: {'line': b'  CMakeLists.txt:202 (rtabmap_odom_add_node_test)\n'}
+[1.005448] (rtabmap_odom) StderrLine: {'line': b'\n'}
+[1.005463] (rtabmap_odom) StderrLine: {'line': b'\n'}
+[1.005477] (rtabmap_odom) StderrLine: {'line': b'CMake Error at /opt/ros/humble/share/ament_cmake_gtest/cmake/ament_add_gtest_executable.cmake:50 (add_executable):\n'}
+[1.005492] (rtabmap_odom) StderrLine: {'line': b'  Target "test_rgbd_odometry" links to target "rtabmap::gui" but the target\n'}
+[1.005509] (rtabmap_odom) StderrLine: {'line': b'  was not found.  Perhaps a find_package() call is missing for an IMPORTED\n'}
+[1.005524] (rtabmap_odom) StderrLine: {'line': b'  target, or an ALIAS target is missing?\n'}
+[1.005539] (rtabmap_odom) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[1.005557] (rtabmap_odom) StderrLine: {'line': b'  /opt/ros/humble/share/ament_cmake_gtest/cmake/ament_add_gtest_executable.cmake:37 (_ament_add_gtest_executable)\n'}
+[1.005573] (rtabmap_odom) StderrLine: {'line': b'  /opt/ros/humble/share/ament_cmake_gtest/cmake/ament_add_gtest.cmake:68 (ament_add_gtest_executable)\n'}
+[1.005588] (rtabmap_odom) StderrLine: {'line': b'  CMakeLists.txt:184 (ament_add_gtest)\n'}
+[1.005604] (rtabmap_odom) StderrLine: {'line': b'  CMakeLists.txt:203 (rtabmap_odom_add_node_test)\n'}
+[1.005619] (rtabmap_odom) StderrLine: {'line': b'\n'}
+[1.005634] (rtabmap_odom) StderrLine: {'line': b'\n'}
+[1.005650] (rtabmap_odom) StderrLine: {'line': b'CMake Error at /opt/ros/humble/share/ament_cmake_gtest/cmake/ament_add_gtest_executable.cmake:50 (add_executable):\n'}
+[1.005665] (rtabmap_odom) StderrLine: {'line': b'  Target "test_stereo_odometry" links to target "rtabmap::gui" but the target\n'}
+[1.005680] (rtabmap_odom) StderrLine: {'line': b'  was not found.  Perhaps a find_package() call is missing for an IMPORTED\n'}
+[1.005695] (rtabmap_odom) StderrLine: {'line': b'  target, or an ALIAS target is missing?\n'}
+[1.005710] (rtabmap_odom) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[1.005726] (rtabmap_odom) StderrLine: {'line': b'  /opt/ros/humble/share/ament_cmake_gtest/cmake/ament_add_gtest_executable.cmake:37 (_ament_add_gtest_executable)\n'}
+[1.005741] (rtabmap_odom) StderrLine: {'line': b'  /opt/ros/humble/share/ament_cmake_gtest/cmake/ament_add_gtest.cmake:68 (ament_add_gtest_executable)\n'}
+[1.005756] (rtabmap_odom) StderrLine: {'line': b'  CMakeLists.txt:184 (ament_add_gtest)\n'}
+[1.005771] (rtabmap_odom) StderrLine: {'line': b'  CMakeLists.txt:204 (rtabmap_odom_add_node_test)\n'}
+[1.005786] (rtabmap_odom) StderrLine: {'line': b'\n'}
+[1.005801] (rtabmap_odom) StderrLine: {'line': b'\n'}
+[1.005815] (rtabmap_odom) StderrLine: {'line': b'CMake Error at /opt/ros/humble/share/ament_cmake_gtest/cmake/ament_add_gtest_executable.cmake:50 (add_executable):\n'}
+[1.005830] (rtabmap_odom) StderrLine: {'line': b'  Target "test_icp_odometry" links to target "rtabmap::gui" but the target\n'}
+[1.005847] (rtabmap_odom) StderrLine: {'line': b'  was not found.  Perhaps a find_package() call is missing for an IMPORTED\n'}
+[1.005862] (rtabmap_odom) StderrLine: {'line': b'  target, or an ALIAS target is missing?\n'}
+[1.005877] (rtabmap_odom) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[1.005892] (rtabmap_odom) StderrLine: {'line': b'  /opt/ros/humble/share/ament_cmake_gtest/cmake/ament_add_gtest_executable.cmake:37 (_ament_add_gtest_executable)\n'}
+[1.005907] (rtabmap_odom) StderrLine: {'line': b'  /opt/ros/humble/share/ament_cmake_gtest/cmake/ament_add_gtest.cmake:68 (ament_add_gtest_executable)\n'}
+[1.005924] (rtabmap_odom) StderrLine: {'line': b'  CMakeLists.txt:184 (ament_add_gtest)\n'}
+[1.005941] (rtabmap_odom) StderrLine: {'line': b'  CMakeLists.txt:205 (rtabmap_odom_add_node_test)\n'}
+[1.005956] (rtabmap_odom) StderrLine: {'line': b'\n'}
+[1.005971] (rtabmap_odom) StderrLine: {'line': b'\n'}
+[1.101881] (-) TimerEvent: {}
+[1.158532] (rtabmap_odom) StdoutLine: {'line': b'-- Generating done\n'}
+[1.159857] (rtabmap_odom) StderrLine: {'line': b'CMake Generate step failed.  Build files cannot be regenerated correctly.\n'}
+[1.172283] (rtabmap_odom) CommandEnded: {'returncode': 1}
+[1.176178] (rtabmap_odom) JobEnded: {'identifier': 'rtabmap_odom', 'rc': 1}
+[1.186671] (-) EventReactorShutdown: {}

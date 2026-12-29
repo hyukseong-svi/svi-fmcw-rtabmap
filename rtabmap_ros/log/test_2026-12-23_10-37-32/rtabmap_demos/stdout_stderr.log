@@ -1,0 +1,165 @@
+UpdateCTestConfiguration  from :/home/hyukseong/code_devel01/rtabmap_ros/build/rtabmap_demos/CTestConfiguration.ini
+Parse Config file:/home/hyukseong/code_devel01/rtabmap_ros/build/rtabmap_demos/CTestConfiguration.ini
+   Site: SVI-Alienware18-Area51
+   Build name: (empty)
+ Add coverage exclude regular expressions.
+Create new tag: 20261223-1837 - Experimental
+UpdateCTestConfiguration  from :/home/hyukseong/code_devel01/rtabmap_ros/build/rtabmap_demos/CTestConfiguration.ini
+Parse Config file:/home/hyukseong/code_devel01/rtabmap_ros/build/rtabmap_demos/CTestConfiguration.ini
+Test project /home/hyukseong/code_devel01/rtabmap_ros/build/rtabmap_demos
+Constructing a list of tests
+Done constructing a list of tests
+Updating test list for fixtures
+Added 0 tests to meet fixture requirements
+Checking test dependency graph...
+Checking test dependency graph end
+test 1
+    Start 1: test_launch_files
+
+1: Test command: /usr/bin/python3 "-u" "/opt/ros/humble/share/ament_cmake_test/cmake/run_test.py" "/home/hyukseong/code_devel01/rtabmap_ros/build/rtabmap_demos/test_results/rtabmap_demos/test_launch_files.xunit.xml" "--package-name" "rtabmap_demos" "--output-file" "/home/hyukseong/code_devel01/rtabmap_ros/build/rtabmap_demos/ament_cmake_pytest/test_launch_files.txt" "--env" "RTABMAP_LAUNCH_TEST_PACKAGE=rtabmap_demos" "PYTEST_ADDOPTS=-p no:cacheprovider" "--command" "/usr/bin/python3" "-u" "-m" "pytest" "/home/hyukseong/ros2_ws/install/rtabmap_launch/share/rtabmap_launch/cmake/../test/test_launch_files.py" "-o" "cache_dir=/home/hyukseong/code_devel01/rtabmap_ros/build/rtabmap_demos/ament_cmake_pytest/test_launch_files/.cache" "--junit-xml=/home/hyukseong/code_devel01/rtabmap_ros/build/rtabmap_demos/test_results/rtabmap_demos/test_launch_files.xunit.xml" "--junit-prefix=rtabmap_demos"
+1: Test timeout computed to be: 900
+1: -- run_test.py: extra environment variables:
+1:  - PYTEST_ADDOPTS=-p no:cacheprovider
+1:  - RTABMAP_LAUNCH_TEST_PACKAGE=rtabmap_demos
+1: -- run_test.py: invoking following command in '/home/hyukseong/code_devel01/rtabmap_ros/build/rtabmap_demos':
+1:  - /usr/bin/python3 -u -m pytest /home/hyukseong/ros2_ws/install/rtabmap_launch/share/rtabmap_launch/cmake/../test/test_launch_files.py -o cache_dir=/home/hyukseong/code_devel01/rtabmap_ros/build/rtabmap_demos/ament_cmake_pytest/test_launch_files/.cache --junit-xml=/home/hyukseong/code_devel01/rtabmap_ros/build/rtabmap_demos/test_results/rtabmap_demos/test_launch_files.xunit.xml --junit-prefix=rtabmap_demos
+1: ============================= test session starts ==============================
+1: platform linux -- Python 3.10.12, pytest-6.2.5, py-1.10.0, pluggy-0.13.0
+1: rootdir: /home/hyukseong
+1: plugins: launch-testing-ros-0.19.14, ament-xmllint-0.12.15, launch-testing-1.0.15, ament-pep257-0.12.15, ament-lint-0.12.15, ament-copyright-0.12.15, ament-flake8-0.12.15, cov-3.0.0, colcon-core-0.21.3
+1: collected 0 items / 1 error
+1: 
+1: ==================================== ERRORS ====================================
+1: _ ERROR collecting ros2_ws/install/rtabmap_launch/share/rtabmap_launch/test/test_launch_files.py _
+1: /usr/lib/python3/dist-packages/_pytest/python.py:578: in _importtestmodule
+1:     mod = import_path(self.fspath, mode=importmode)
+1: /usr/lib/python3/dist-packages/_pytest/pathlib.py:524: in import_path
+1:     importlib.import_module(module_name)
+1: /usr/lib/python3.10/importlib/__init__.py:126: in import_module
+1:     return _bootstrap._gcd_import(name[level:], package, level)
+1: <frozen importlib._bootstrap>:1050: in _gcd_import
+1:     ???
+1: <frozen importlib._bootstrap>:1027: in _find_and_load
+1:     ???
+1: <frozen importlib._bootstrap>:1006: in _find_and_load_unlocked
+1:     ???
+1: <frozen importlib._bootstrap>:688: in _load_unlocked
+1:     ???
+1: /usr/lib/python3/dist-packages/_pytest/assertion/rewrite.py:170: in exec_module
+1:     exec(co, module.__dict__)
+1: ../../../../ros2_ws/install/rtabmap_launch/share/rtabmap_launch/test/test_launch_files.py:40: in <module>
+1:     GROUND_TRUTH_LAUNCH_FILES = [f for f in LAUNCH_FILES if _with_ground_truth_arguments(f)]
+1: ../../../../ros2_ws/install/rtabmap_launch/share/rtabmap_launch/test/test_launch_files.py:40: in <listcomp>
+1:     GROUND_TRUTH_LAUNCH_FILES = [f for f in LAUNCH_FILES if _with_ground_truth_arguments(f)]
+1: ../../../../ros2_ws/install/rtabmap_launch/share/rtabmap_launch/test/test_launch_files.py:36: in _with_ground_truth_arguments
+1:     names = {a.name for a in declared_arguments(str(LAUNCH_DIR / launch_file))}
+1: ../../../../ros2_ws/install/rtabmap_launch/share/rtabmap_launch/test/launch_dry_run.py:393: in declared_arguments
+1:     description = get_launch_description_from_python_launch_file(launch_file)
+1: /opt/ros/humble/lib/python3.10/site-packages/launch/launch_description_sources/python_launch_file_utilities.py:64: in get_launch_description_from_python_launch_file
+1:     launch_file_module = load_python_launch_file_as_module(python_launch_file_path)
+1: /opt/ros/humble/lib/python3.10/site-packages/launch/launch_description_sources/python_launch_file_utilities.py:39: in load_python_launch_file_as_module
+1:     loader.exec_module(mod)
+1: <frozen importlib._bootstrap_external>:879: in exec_module
+1:     ???
+1: <frozen importlib._bootstrap_external>:1017: in get_code
+1:     ???
+1: <frozen importlib._bootstrap_external>:947: in source_to_code
+1:     ???
+1: <frozen importlib._bootstrap>:241: in _call_with_frames_removed
+1:     ???
+1: E     File "/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_demos/share/rtabmap_demos/launch/fmcw_lidar_rtabmap.launch.py", line 40
+1: E       '''Node(
+1: E       ^
+1: E   SyntaxError: invalid syntax. Perhaps you forgot a comma?
+1: - generated xml file: /home/hyukseong/code_devel01/rtabmap_ros/build/rtabmap_demos/test_results/rtabmap_demos/test_launch_files.xunit.xml -
+1: =========================== short test summary info ============================
+1: ERROR ../../../../ros2_ws/install/rtabmap_launch/share/rtabmap_launch/test/test_launch_files.py
+1: !!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
+1: =============================== 1 error in 0.13s ===============================
+1: -- run_test.py: return code 2
+1: -- run_test.py: verify result file '/home/hyukseong/code_devel01/rtabmap_ros/build/rtabmap_demos/test_results/rtabmap_demos/test_launch_files.xunit.xml'
+1/2 Test #1: test_launch_files ................***Failed    0.32 sec
+test 2
+    Start 2: test_demo_playback
+
+2: Test command: /usr/bin/python3 "-u" "/opt/ros/humble/share/ament_cmake_test/cmake/run_test.py" "/home/hyukseong/code_devel01/rtabmap_ros/build/rtabmap_demos/test_results/rtabmap_demos/test_demo_playback.xunit.xml" "--package-name" "rtabmap_demos" "--output-file" "/home/hyukseong/code_devel01/rtabmap_ros/build/rtabmap_demos/ament_cmake_pytest/test_demo_playback.txt" "--env" "ROS_DOMAIN_ID=110" "--command" "/usr/bin/python3" "-u" "-m" "pytest" "/home/hyukseong/code_devel01/rtabmap_ros/rtabmap_demos/test/test_demo_playback.py" "-o" "cache_dir=/home/hyukseong/code_devel01/rtabmap_ros/build/rtabmap_demos/ament_cmake_pytest/test_demo_playback/.cache" "--junit-xml=/home/hyukseong/code_devel01/rtabmap_ros/build/rtabmap_demos/test_results/rtabmap_demos/test_demo_playback.xunit.xml" "--junit-prefix=rtabmap_demos"
+2: Test timeout computed to be: 7200
+2: -- run_test.py: extra environment variables:
+2:  - ROS_DOMAIN_ID=110
+2: -- run_test.py: invoking following command in '/home/hyukseong/code_devel01/rtabmap_ros/build/rtabmap_demos':
+2:  - /usr/bin/python3 -u -m pytest /home/hyukseong/code_devel01/rtabmap_ros/rtabmap_demos/test/test_demo_playback.py -o cache_dir=/home/hyukseong/code_devel01/rtabmap_ros/build/rtabmap_demos/ament_cmake_pytest/test_demo_playback/.cache --junit-xml=/home/hyukseong/code_devel01/rtabmap_ros/build/rtabmap_demos/test_results/rtabmap_demos/test_demo_playback.xunit.xml --junit-prefix=rtabmap_demos
+2: ============================= test session starts ==============================
+2: platform linux -- Python 3.10.12, pytest-6.2.5, py-1.10.0, pluggy-0.13.0
+2: cachedir: build/rtabmap_demos/ament_cmake_pytest/test_demo_playback/.cache
+2: rootdir: /home/hyukseong/code_devel01/rtabmap_ros
+2: plugins: launch-testing-ros-0.19.14, ament-xmllint-0.12.15, launch-testing-1.0.15, ament-pep257-0.12.15, ament-lint-0.12.15, ament-copyright-0.12.15, ament-flake8-0.12.15, cov-3.0.0, colcon-core-0.21.3
+2: collected 0 items / 1 error
+2: 
+2: ==================================== ERRORS ====================================
+2: ________________________ ERROR collecting test session _________________________
+2: /usr/lib/python3/dist-packages/pluggy/hooks.py:286: in __call__
+2:     return self._hookexec(self, self.get_hookimpls(), kwargs)
+2: /usr/lib/python3/dist-packages/pluggy/manager.py:92: in _hookexec
+2:     return self._inner_hookexec(hook, methods, kwargs)
+2: /usr/lib/python3/dist-packages/pluggy/manager.py:83: in <lambda>
+2:     self._inner_hookexec = lambda hook, methods, kwargs: hook.multicall(
+2: /usr/lib/python3/dist-packages/_pytest/python.py:200: in pytest_collect_file
+2:     module: Module = ihook.pytest_pycollect_makemodule(path=path, parent=parent)
+2: /usr/lib/python3/dist-packages/pluggy/hooks.py:286: in __call__
+2:     return self._hookexec(self, self.get_hookimpls(), kwargs)
+2: /usr/lib/python3/dist-packages/pluggy/manager.py:92: in _hookexec
+2:     return self._inner_hookexec(hook, methods, kwargs)
+2: /usr/lib/python3/dist-packages/pluggy/manager.py:83: in <lambda>
+2:     self._inner_hookexec = lambda hook, methods, kwargs: hook.multicall(
+2: /opt/ros/humble/lib/python3.10/site-packages/launch_testing/pytest/hooks.py:193: in pytest_pycollect_makemodule
+2:     entrypoint = find_launch_test_entrypoint(path)
+2: /opt/ros/humble/lib/python3.10/site-packages/launch_testing/pytest/hooks.py:186: in find_launch_test_entrypoint
+2:     module = path.pyimport()
+2: /usr/lib/python3/dist-packages/py/_path/local.py:704: in pyimport
+2:     __import__(modname)
+2: <frozen importlib._bootstrap>:1027: in _find_and_load
+2:     ???
+2: <frozen importlib._bootstrap>:1006: in _find_and_load_unlocked
+2:     ???
+2: <frozen importlib._bootstrap>:688: in _load_unlocked
+2:     ???
+2: /usr/lib/python3/dist-packages/_pytest/assertion/rewrite.py:170: in exec_module
+2:     exec(co, module.__dict__)
+2: ../../rtabmap_demos/test/test_demo_playback.py:44: in <module>
+2:     from bag_lockstep import LockstepPlayer, ProcessTree
+2: ../../rtabmap_demos/test/bag_lockstep.py:46: in <module>
+2:     from scipy.spatial.transform import Rotation, Slerp
+2: /usr/lib/python3/dist-packages/scipy/spatial/__init__.py:102: in <module>
+2:     from ._kdtree import *
+2: /usr/lib/python3/dist-packages/scipy/spatial/_kdtree.py:5: in <module>
+2:     from ._ckdtree import cKDTree, cKDTreeNode
+2: _ckdtree.pyx:1: in init scipy.spatial._ckdtree
+2:     ???
+2: E   ValueError: numpy.dtype size changed, may indicate binary incompatibility. Expected 96 from C header, got 88 from PyObject
+2: =============================== warnings summary ===============================
+2: ../../../../../../usr/lib/python3/dist-packages/scipy/__init__.py:146
+2:   Warning: A NumPy version >=1.17.3 and <1.25.0 is required for this version of SciPy (detected version 2.2.6
+2: 
+2: -- Docs: https://docs.pytest.org/en/stable/warnings.html
+2: - generated xml file: /home/hyukseong/code_devel01/rtabmap_ros/build/rtabmap_demos/test_results/rtabmap_demos/test_demo_playback.xunit.xml -
+2: =========================== short test summary info ============================
+2: ERROR ../.. - ValueError: numpy.dtype size changed, may indicate binary incom...
+2: !!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
+2: ========================= 1 warning, 1 error in 0.24s ==========================
+2: -- run_test.py: return code 2
+2: -- run_test.py: verify result file '/home/hyukseong/code_devel01/rtabmap_ros/build/rtabmap_demos/test_results/rtabmap_demos/test_demo_playback.xunit.xml'
+2/2 Test #2: test_demo_playback ...............***Failed    0.44 sec
+
+0% tests passed, 2 tests failed out of 2
+
+Label Time Summary:
+pytest    =   0.76 sec*proc (2 tests)
+
+Total Test time (real) =   0.76 sec
+
+The following tests FAILED:
+	  1 - test_launch_files (Failed)
+	  2 - test_demo_playback (Failed)
+Errors while running CTest
+Output from these tests are in: /home/hyukseong/code_devel01/rtabmap_ros/build/rtabmap_demos/Testing/Temporary/LastTest.log
+Use "--rerun-failed --output-on-failure" to re-run the failed cases verbosely.

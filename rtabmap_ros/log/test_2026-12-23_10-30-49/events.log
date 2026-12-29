@@ -1,0 +1,407 @@
+[0.000000] (-) TimerEvent: {}
+[0.000307] (rtabmap_conversions) JobQueued: {'identifier': 'rtabmap_conversions', 'dependencies': OrderedDict([('rtabmap_msgs', '/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_msgs'), ('rtabmap_conversions', '/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_conversions')])}
+[0.000384] (rtabmap_conversions) JobStarted: {'identifier': 'rtabmap_conversions'}
+[0.020889] (rtabmap_conversions) Command: {'cmd': ['/usr/bin/ctest', '-C', 'Release', '-D', 'ExperimentalTest', '--no-compress-output', '-V', '--force-new-ctest-process', '-R', 'test_msg_conversion'], 'cwd': '/home/hyukseong/code_devel01/rtabmap_ros/build/rtabmap_conversions', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('EGL_PLATFORM', 'wayland'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('AUTO_LOCAL_ROUTING', 'false'), ('RUBBER_DUCK_AGENT', 'true'), ('SEARCH_SUBAGENT_MODEL', 'copilot-search-a'), ('COPILOT_EXP_COPILOT_CLI_EXECUTION_SUBAGENT', 'false'), ('AI_AGENT', 'github_copilot_vscode_agent'), ('USER', 'hyukseong'), ('XDG_SESSION_TYPE', 'wayland'), ('GIT_ASKPASS', ''), ('SHLVL', '0'), ('LD_LIBRARY_PATH', '/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_conversions/lib:/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_msgs/lib:/home/hyukseong/ros2_ws/install/spark_fast_lio/lib:/home/hyukseong/ros2_ws/install/rtabmap_slam/lib:/home/hyukseong/ros2_ws/install/rtabmap_odom/lib:/home/hyukseong/ros2_ws/install/rtabmap_util/lib:/home/hyukseong/ros2_ws/install/rtabmap_sync/lib:/home/hyukseong/ros2_ws/install/rtabmap_rviz_plugins/lib:/home/hyukseong/ros2_ws/install/rtabmap_conversions/lib:/home/hyukseong/ros2_ws/install/rtabmap_msgs/lib:/home/hyukseong/ros2_ws/install/rtabmap_costmap_plugins/lib:/home/hyukseong/ros2_ws/install/rtabmap/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/hyukseong'), ('CHROME_DESKTOP', 'com.microsoft.VSCode.desktop'), ('GIT_CONFIG_COUNT', '3'), ('OLDPWD', '/home/hyukseong/code_devel01'), ('DESKTOP_SESSION', 'ubuntu'), ('COPILOT_CLI_RUN_AS_NODE', '1'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/com.microsoft.VSCode.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('MANAGERPID', '2510'), ('COPILOT_CLI', '1'), ('SYSTEMD_EXEC_PID', '2697'), ('IM_CONFIG_CHECK_ENV', '1'), ('SSH_ASKPASS', ''), ('ANTHROPIC_ADVISOR', 'false'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '5459'), ('COPILOT_HOME', '/home/hyukseong/.copilot'), ('GIT_OPTIONAL_LOCKS', '0'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/hyukseong/ros2_ws/install'), ('GCM_INTERACTIVE', 'Never'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'hyukseong'), ('JOURNAL_STREAM', '8:32099'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('SKILL_CHAR_BUDGET', '30000'), ('PKG_CONFIG_PATH', '/home/hyukseong/ros2_ws/install/rtabmap/lib/x86_64-linux-gnu/pkgconfig:/home/hyukseong/ros2_ws/install/rtabmap/lib/pkgconfig'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'hyukseong'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('WINML_LOCAL_MODELS', 'false'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('GIT_CONFIG_VALUE_0', 'explicit'), ('PATH', '/home/hyukseong/.local/bin:/home/hyukseong/ros2_ws/install/rtabmap/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/usr/share/code/resources/app/node_modules.asar.unpacked/@vscode/ripgrep-universal/bin/linux-x64:/usr/share/code/resources/app/node_modules.asar.unpacked/@github/copilot-sdk-linux-x64/ripgrep/bin/linux-x64'), ('SESSION_MANAGER', 'local/SVI-Alienware18-Area51:@/tmp/.ICE-unix/2668,unix/SVI-Alienware18-Area51:/tmp/.ICE-unix/2668'), ('INVOCATION_ID', 'b9bf014989244c80abba07636cbbb5fa'), ('GIT_CONFIG_VALUE_1', 'never'), ('CLAUDE_CODE_DISABLE_PRECOMPACT_SKIP', '1'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_SETUP_DISPLAY', ':1'), ('GIT_CONFIG_VALUE_2', ''), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.P8PF03'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_conversions:/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_msgs:/home/hyukseong/ros2_ws/install/spark_fast_lio:/home/hyukseong/ros2_ws/install/rtabmap_ros:/home/hyukseong/ros2_ws/install/rtabmap_launch:/home/hyukseong/ros2_ws/install/isaac_sim_mobile_robot_rtab_map:/home/hyukseong/ros2_ws/install/rtabmap_demos:/home/hyukseong/ros2_ws/install/rtabmap_examples:/home/hyukseong/ros2_ws/install/rtabmap_viz:/home/hyukseong/ros2_ws/install/rtabmap_slam:/home/hyukseong/ros2_ws/install/rtabmap_odom:/home/hyukseong/ros2_ws/install/rtabmap_util:/home/hyukseong/ros2_ws/install/rtabmap_sync:/home/hyukseong/ros2_ws/install/rtabmap_rviz_plugins:/home/hyukseong/ros2_ws/install/rtabmap_python:/home/hyukseong/ros2_ws/install/rtabmap_conversions:/home/hyukseong/ros2_ws/install/rtabmap_msgs:/home/hyukseong/ros2_ws/install/rtabmap_costmap_plugins:/home/hyukseong/ros2_ws/install/isaac-sim-mobile-robot-rtab-map:/opt/ros/humble'), ('COPILOT_AGENT_SESSION_ID', 'e8334277-5e23-4a36-8afa-62a7bd791ed8'), ('SHELL', '/bin/bash'), ('COPILOT_RUNTIME_PROCESS_FILE_LOGGING', '1'), ('GIT_TERMINAL_PROMPT', '0'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('GIT_CONFIG_KEY_0', 'safe.bareRepository'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GIT_CONFIG_KEY_1', 'credential.interactive'), ('GIT_CONFIG_KEY_2', 'core.fsmonitor'), ('COPILOT_MCP_APPS', 'true'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/hyukseong/code_devel01/rtabmap_ros/build/rtabmap_conversions'), ('AUTO_APPROVAL', 'true'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('COPILOT_ENABLE_BUILTIN_GITHUB_MCP', 'true'), ('PYTHONPATH', '/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_msgs/local/lib/python3.10/dist-packages:/home/hyukseong/ros2_ws/build/rtabmap_python:/home/hyukseong/ros2_ws/install/rtabmap_python/lib/python3.10/site-packages:/home/hyukseong/ros2_ws/install/rtabmap_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COPILOT_EXP_COPILOT_CLI_EXECUTION_SUBAGENT_MODEL', 'gpt-5.6-luna'), ('COLCON', '1'), ('COPILOT_CLI_ENABLED_FEATURE_FLAGS', 'SHELL_SPAWN_BACKEND,DYNAMIC_AUTO_TIERS'), ('CMAKE_PREFIX_PATH', '/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_conversions:/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_msgs:/home/hyukseong/ros2_ws/install/spark_fast_lio:/home/hyukseong/ros2_ws/install/rtabmap_ros:/home/hyukseong/ros2_ws/install/rtabmap_launch:/home/hyukseong/ros2_ws/install/isaac_sim_mobile_robot_rtab_map:/home/hyukseong/ros2_ws/install/rtabmap_demos:/home/hyukseong/ros2_ws/install/rtabmap_examples:/home/hyukseong/ros2_ws/install/rtabmap_viz:/home/hyukseong/ros2_ws/install/rtabmap_slam:/home/hyukseong/ros2_ws/install/rtabmap_odom:/home/hyukseong/ros2_ws/install/rtabmap_util:/home/hyukseong/ros2_ws/install/rtabmap_sync:/home/hyukseong/ros2_ws/install/rtabmap_rviz_plugins:/home/hyukseong/ros2_ws/install/rtabmap_conversions:/home/hyukseong/ros2_ws/install/rtabmap_msgs:/home/hyukseong/ros2_ws/install/rtabmap_costmap_plugins:/home/hyukseong/ros2_ws/install/rtabmap:/home/hyukseong/ros2_ws/install/isaac-sim-mobile-robot-rtab-map')]), 'shell': False}
+[0.025702] (rtabmap_conversions) StdoutLine: {'line': b'UpdateCTestConfiguration  from :/home/hyukseong/code_devel01/rtabmap_ros/build/rtabmap_conversions/CTestConfiguration.ini\n'}
+[0.025829] (rtabmap_conversions) StdoutLine: {'line': b'Parse Config file:/home/hyukseong/code_devel01/rtabmap_ros/build/rtabmap_conversions/CTestConfiguration.ini\n'}
+[0.025861] (rtabmap_conversions) StdoutLine: {'line': b'   Site: SVI-Alienware18-Area51\n'}
+[0.025886] (rtabmap_conversions) StdoutLine: {'line': b'   Build name: (empty)\n'}
+[0.025909] (rtabmap_conversions) StdoutLine: {'line': b' Add coverage exclude regular expressions.\n'}
+[0.025930] (rtabmap_conversions) StdoutLine: {'line': b'Create new tag: 20261223-1830 - Experimental\n'}
+[0.025949] (rtabmap_conversions) StdoutLine: {'line': b'UpdateCTestConfiguration  from :/home/hyukseong/code_devel01/rtabmap_ros/build/rtabmap_conversions/CTestConfiguration.ini\n'}
+[0.025967] (rtabmap_conversions) StdoutLine: {'line': b'Parse Config file:/home/hyukseong/code_devel01/rtabmap_ros/build/rtabmap_conversions/CTestConfiguration.ini\n'}
+[0.025985] (rtabmap_conversions) StdoutLine: {'line': b'Test project /home/hyukseong/code_devel01/rtabmap_ros/build/rtabmap_conversions\n'}
+[0.026003] (rtabmap_conversions) StdoutLine: {'line': b'Constructing a list of tests\n'}
+[0.026112] (rtabmap_conversions) StdoutLine: {'line': b'Done constructing a list of tests\n'}
+[0.026145] (rtabmap_conversions) StdoutLine: {'line': b'Updating test list for fixtures\n'}
+[0.026170] (rtabmap_conversions) StdoutLine: {'line': b'Added 0 tests to meet fixture requirements\n'}
+[0.026193] (rtabmap_conversions) StdoutLine: {'line': b'Checking test dependency graph...\n'}
+[0.026221] (rtabmap_conversions) StdoutLine: {'line': b'Checking test dependency graph end\n'}
+[0.026243] (rtabmap_conversions) StdoutLine: {'line': b'test 1\n'}
+[0.026266] (rtabmap_conversions) StdoutLine: {'line': b'    Start 1: test_msg_conversion\n'}
+[0.026294] (rtabmap_conversions) StdoutLine: {'line': b'\n'}
+[0.026316] (rtabmap_conversions) StdoutLine: {'line': b'1: Test command: /usr/bin/python3 "-u" "/opt/ros/humble/share/ament_cmake_test/cmake/run_test.py" "/home/hyukseong/code_devel01/rtabmap_ros/build/rtabmap_conversions/test_results/rtabmap_conversions/test_msg_conversion.gtest.xml" "--package-name" "rtabmap_conversions" "--output-file" "/home/hyukseong/code_devel01/rtabmap_ros/build/rtabmap_conversions/ament_cmake_gtest/test_msg_conversion.txt" "--command" "/home/hyukseong/code_devel01/rtabmap_ros/build/rtabmap_conversions/test_msg_conversion" "--gtest_output=xml:/home/hyukseong/code_devel01/rtabmap_ros/build/rtabmap_conversions/test_results/rtabmap_conversions/test_msg_conversion.gtest.xml"\n'}
+[0.026342] (rtabmap_conversions) StdoutLine: {'line': b'1: Test timeout computed to be: 60\n'}
+[0.064055] (rtabmap_conversions) StdoutLine: {'line': b"1: -- run_test.py: invoking following command in '/home/hyukseong/code_devel01/rtabmap_ros/build/rtabmap_conversions':\n"}
+[0.064165] (rtabmap_conversions) StdoutLine: {'line': b'1:  - /home/hyukseong/code_devel01/rtabmap_ros/build/rtabmap_conversions/test_msg_conversion --gtest_output=xml:/home/hyukseong/code_devel01/rtabmap_ros/build/rtabmap_conversions/test_results/rtabmap_conversions/test_msg_conversion.gtest.xml\n'}
+[0.098558] (-) TimerEvent: {}
+[0.179313] (rtabmap_conversions) StdoutLine: {'line': b'1: Running main() from /opt/ros/humble/src/gtest_vendor/src/gtest_main.cc\n'}
+[0.179793] (rtabmap_conversions) StdoutLine: {'line': b'1: [==========] Running 175 tests from 1 test suite.\n'}
+[0.179821] (rtabmap_conversions) StdoutLine: {'line': b'1: [----------] Global test environment set-up.\n'}
+[0.179845] (rtabmap_conversions) StdoutLine: {'line': b'1: [----------] 175 tests from MsgConversion\n'}
+[0.179868] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.transformGeometryMsgRoundTrip\n'}
+[0.179887] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.transformGeometryMsgRoundTrip (0 ms)\n'}
+[0.179907] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.transformGeometryMsgQuaternionIsNormalized\n'}
+[0.179926] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.transformGeometryMsgQuaternionIsNormalized (0 ms)\n'}
+[0.179945] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.transformGeometryMsgNullRoundTrip\n'}
+[0.179963] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.transformGeometryMsgNullRoundTrip (0 ms)\n'}
+[0.179985] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.transformGeometryMsgIdentityIsNotNull\n'}
+[0.180003] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.transformGeometryMsgIdentityIsNotNull (0 ms)\n'}
+[0.180019] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.transformTFRoundTrip\n'}
+[0.180036] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.transformTFRoundTrip (0 ms)\n'}
+[0.180053] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.transformTFIdentityRoundTrip\n'}
+[0.180072] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.transformTFIdentityRoundTrip (0 ms)\n'}
+[0.180090] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.transformToTFWritesTranslationAndRotation\n'}
+[0.180107] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.transformToTFWritesTranslationAndRotation (0 ms)\n'}
+[0.180124] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.transformToTFNullReturnsFalseAndNaN\n'}
+[0.180140] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.transformToTFNullReturnsFalseAndNaN (0 ms)\n'}
+[0.180156] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.transformToTFNullPoisonsComposition\n'}
+[0.180171] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.transformToTFNullPoisonsComposition (0 ms)\n'}
+[0.180187] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.transformFromTFDetectsNaN\n'}
+[0.180203] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.transformFromTFDetectsNaN (0 ms)\n'}
+[0.180219] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.transformTFNullRoundTrip\n'}
+[0.180235] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.transformTFNullRoundTrip (0 ms)\n'}
+[0.180251] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.transformFromTFAcceptsValidTransforms\n'}
+[0.180266] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.transformFromTFAcceptsValidTransforms (0 ms)\n'}
+[0.180282] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.transformPoseMsgRoundTrip\n'}
+[0.180298] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.transformPoseMsgRoundTrip (0 ms)\n'}
+[0.180315] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.transformPoseMsgNullIsNull\n'}
+[0.180332] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.transformPoseMsgNullIsNull (0 ms)\n'}
+[0.180349] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.transformPoseMsgIgnoreRotationIfNotSet\n'}
+[0.180371] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.transformPoseMsgIgnoreRotationIfNotSet (0 ms)\n'}
+[0.180388] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.point2fRoundTrip\n'}
+[0.180404] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.point2fRoundTrip (0 ms)\n'}
+[0.180421] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.points2fVectorRoundTrip\n'}
+[0.180437] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.points2fVectorRoundTrip (0 ms)\n'}
+[0.180454] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.point3fRoundTrip\n'}
+[0.180470] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.point3fRoundTrip (0 ms)\n'}
+[0.180486] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.points3fVectorRoundTripWithoutTransform\n'}
+[0.180502] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.points3fVectorRoundTripWithoutTransform (0 ms)\n'}
+[0.180522] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.points3fTransformIsAppliedOnBothDirections\n'}
+[0.180540] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.points3fTransformIsAppliedOnBothDirections (0 ms)\n'}
+[0.180556] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.points3fFromROSAppendsToExistingVector\n'}
+[0.180573] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.points3fFromROSAppendsToExistingVector (1 ms)\n'}
+[0.180590] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.keypointRoundTrip\n'}
+[0.180606] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.keypointRoundTrip (0 ms)\n'}
+[0.180622] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.keypointsFromROSAppendsAndAppliesXShift\n'}
+[0.180638] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.keypointsFromROSAppendsAndAppliesXShift (0 ms)\n'}
+[0.180654] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.timestampRoundTrip\n'}
+[0.180670] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.timestampRoundTrip (0 ms)\n'}
+[0.180685] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.timestampToROSUsesRosClock\n'}
+[0.180701] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.timestampToROSUsesRosClock (0 ms)\n'}
+[0.180717] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.timestampZeroRoundTrip\n'}
+[0.180733] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.timestampZeroRoundTrip (0 ms)\n'}
+[0.180749] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.sizeOfPointField\n'}
+[0.180765] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.sizeOfPointField (0 ms)\n'}
+[0.180780] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.sizeOfPointFieldThrowsOnUnknownType\n'}
+[0.180797] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.sizeOfPointFieldThrowsOnUnknownType (0 ms)\n'}
+[0.180813] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.getClosestIterator\n'}
+[0.180828] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.getClosestIterator (0 ms)\n'}
+[0.180845] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.getClosestIteratorSingleEntry\n'}
+[0.180860] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.getClosestIteratorSingleEntry (0 ms)\n'}
+[0.180877] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.compressedMatRoundTrip\n'}
+[0.180892] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.compressedMatRoundTrip (0 ms)\n'}
+[0.180908] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.compressedMatEmptyRoundTrip\n'}
+[0.180923] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.compressedMatEmptyRoundTrip (0 ms)\n'}
+[0.180938] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.compressedMatFromBytesCopyFlag\n'}
+[0.180955] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.compressedMatFromBytesCopyFlag (0 ms)\n'}
+[0.180974] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.envSensorRoundTrip\n'}
+[0.180991] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.envSensorRoundTrip (0 ms)\n'}
+[0.181007] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.envSensorsRoundTripKeyedByType\n'}
+[0.181024] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.envSensorsRoundTripKeyedByType (0 ms)\n'}
+[0.181040] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.linkRoundTrip\n'}
+[0.181056] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.linkRoundTrip (0 ms)\n'}
+[0.181072] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.cameraModelFromROSReadsIntrinsics\n'}
+[0.181089] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.cameraModelFromROSReadsIntrinsics (0 ms)\n'}
+[0.181106] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.cameraModelToROSRectifiedHasNoDistortion\n'}
+[0.181121] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.cameraModelToROSRectifiedHasNoDistortion (0 ms)\n'}
+[0.181137] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.cameraModelFromROSPacksFisheyeDistortion\n'}
+[0.181153] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.cameraModelFromROSPacksFisheyeDistortion (0 ms)\n'}
+[0.181169] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.cameraModelToROSUnpacksFisheyeDistortion\n'}
+[0.181184] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.cameraModelToROSUnpacksFisheyeDistortion (0 ms)\n'}
+[0.181200] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.cameraModelToROSRationalPolynomialDistortion\n'}
+[0.181216] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.cameraModelToROSRationalPolynomialDistortion (0 ms)\n'}
+[0.181232] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.cameraModelFromROSTreatsUnsetMatricesAsAbsent\n'}
+[0.181248] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.cameraModelFromROSTreatsUnsetMatricesAsAbsent (0 ms)\n'}
+[0.181264] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.cameraModelUnrectifiedFisheyeRoundTrip\n'}
+[0.181279] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.cameraModelUnrectifiedFisheyeRoundTrip (0 ms)\n'}
+[0.181294] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.cameraModelToROSSynthesizesPFromK\n'}
+[0.181310] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.cameraModelToROSSynthesizesPFromK (0 ms)\n'}
+[0.181326] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.globalDescriptorRoundTrip\n'}
+[0.181341] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.globalDescriptorRoundTrip (0 ms)\n'}
+[0.181356] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.globalDescriptorsVectorRoundTrip\n'}
+[0.181372] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.globalDescriptorsVectorRoundTrip (0 ms)\n'}
+[0.181388] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.globalDescriptorsEmptyRoundTrip\n'}
+[0.181403] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.globalDescriptorsEmptyRoundTrip (0 ms)\n'}
+[0.181421] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.userDataUncompressedRoundTrip\n'}
+[0.181437] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.userDataUncompressedRoundTrip (0 ms)\n'}
+[0.181453] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.userDataCompressedRoundTrip\n'}
+[0.181469] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.userDataCompressedRoundTrip (0 ms)\n'}
+[0.181486] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.userDataEmpty\n'}
+[0.181502] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.userDataEmpty (0 ms)\n'}
+[0.181522] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.stereoCameraModelFromROS\n'}
+[0.181539] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.stereoCameraModelFromROS (0 ms)\n'}
+[0.181554] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.odomInfoRoundTrip\n'}
+[0.181571] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.odomInfoRoundTrip (0 ms)\n'}
+[0.181588] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.odomInfoIgnoreDataDropsHeavyMembers\n'}
+[0.181605] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.odomInfoIgnoreDataDropsHeavyMembers (0 ms)\n'}
+[0.181622] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.odomInfoToStatistics\n'}
+[0.181639] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.odomInfoToStatistics (0 ms)\n'}
+[0.181656] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.odomInfoToStatisticsEmptyCovariance\n'}
+[0.181673] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.odomInfoToStatisticsEmptyCovariance (0 ms)\n'}
+[0.181689] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.odomInfoToStatisticsWithCovariance\n'}
+[0.181706] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.odomInfoToStatisticsWithCovariance (0 ms)\n'}
+[0.181724] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.odomInfoToStatisticsNoFeatures\n'}
+[0.181742] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.odomInfoToStatisticsNoFeatures (0 ms)\n'}
+[0.181759] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.mapGraphRoundTrip\n'}
+[0.181775] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.mapGraphRoundTrip (0 ms)\n'}
+[0.181791] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.mapGraphEmptyRoundTrip\n'}
+[0.181808] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.mapGraphEmptyRoundTrip (0 ms)\n'}
+[0.181824] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.mapDataRoundTrip\n'}
+[0.181840] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.mapDataRoundTrip (0 ms)\n'}
+[0.181856] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.nodeRoundTrip\n'}
+[0.181872] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.nodeRoundTrip (0 ms)\n'}
+[0.181889] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.nodeGroundTruthRoundTrip\n'}
+[0.181905] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.nodeGroundTruthRoundTrip (0 ms)\n'}
+[0.181921] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.nodeInfoRoundTripCarriesNoSensorData\n'}
+[0.181937] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.nodeInfoRoundTripCarriesNoSensorData (0 ms)\n'}
+[0.181955] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.nodeDataRoundTripCarriesWords\n'}
+[0.181972] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.nodeDataRoundTripCarriesWords (0 ms)\n'}
+[0.181988] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.nodeEmptyRoundTrip\n'}
+[0.182004] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.nodeEmptyRoundTrip (0 ms)\n'}
+[0.182021] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.sensorDataRoundTrip\n'}
+[0.182039] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.sensorDataRoundTrip (0 ms)\n'}
+[0.182056] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.sensorDataUserDataRoundTrip\n'}
+[0.182075] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.sensorDataUserDataRoundTrip (0 ms)\n'}
+[0.182093] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.infoRoundTrip\n'}
+[0.182110] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.infoRoundTrip (1 ms)\n'}
+[0.182126] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.transformPointCloudTranslation\n'}
+[0.182143] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.transformPointCloudTranslation (0 ms)\n'}
+[0.182159] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.transformPointCloudRotation\n'}
+[0.182176] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.transformPointCloudRotation (0 ms)\n'}
+[0.182194] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.transformPointCloudIdentityPreservesMetadata\n'}
+[0.182210] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.transformPointCloudIdentityPreservesMetadata (0 ms)\n'}
+[0.182226] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.deskewConstantVelocityHeaderAtFirstPoint\n'}
+[0.182242] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.deskewConstantVelocityHeaderAtFirstPoint (0 ms)\n'}
+[0.182257] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.deskewConstantVelocityHeaderAtLastPoint\n'}
+[0.182273] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.deskewConstantVelocityHeaderAtLastPoint (0 ms)\n'}
+[0.182289] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.deskewConstantVelocityStationaryRobotIsNoOp\n'}
+[0.182305] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.deskewConstantVelocityStationaryRobotIsNoOp (0 ms)\n'}
+[0.182321] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.deskewTimeAsFloat32SecondsOffset\n'}
+[0.182336] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.deskewTimeAsFloat32SecondsOffset (0 ms)\n'}
+[0.182352] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.deskewTimeAsUint32NanosecondsOffset\n'}
+[0.182367] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.deskewTimeAsUint32NanosecondsOffset (0 ms)\n'}
+[0.182383] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.deskewTimeAsFloat64AbsoluteSeconds\n'}
+[0.182399] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.deskewTimeAsFloat64AbsoluteSeconds (1 ms)\n'}
+[0.182415] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.deskewTimeAsFloat64AbsoluteMilliseconds\n'}
+[0.182430] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.deskewTimeAsFloat64AbsoluteMilliseconds (0 ms)\n'}
+[0.182446] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.deskewTimeOnColumnsWithMultipleRings\n'}
+[0.182463] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.deskewTimeOnColumnsWithMultipleRings (0 ms)\n'}
+[0.182478] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.deskewTimeOnRowsWithMultipleRings\n'}
+[0.182496] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.deskewTimeOnRowsWithMultipleRings (0 ms)\n'}
+[0.185298] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.deskewLayoutsAgree\n'}
+[0.185349] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.deskewLayoutsAgree (0 ms)\n'}
+[0.185373] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.deskewAcceptsEveryTimeFieldName\n'}
+[0.185393] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.deskewAcceptsEveryTimeFieldName (0 ms)\n'}
+[0.185413] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.deskewHandlesDescendingTimestamps\n'}
+[0.185432] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.deskewHandlesDescendingTimestamps (0 ms)\n'}
+[0.185452] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.deskewRejectsUnknownTimeFieldName\n'}
+[0.185470] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.deskewRejectsUnknownTimeFieldName (0 ms)\n'}
+[0.185488] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.deskewRejectsUnsupportedTimeDatatype\n'}
+[0.185509] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.deskewRejectsUnsupportedTimeDatatype (0 ms)\n'}
+[0.185530] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.deskewWithRotationIsAnchoredAtTheHeaderStamp\n'}
+[0.185555] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.deskewWithRotationIsAnchoredAtTheHeaderStamp (0 ms)\n'}
+[0.185573] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.deskewPassesThroughWhenThereIsNoTimeSpread\n'}
+[0.185591] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.deskewPassesThroughWhenThereIsNoTimeSpread (0 ms)\n'}
+[0.185609] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.deskewIsIdempotent\n'}
+[0.185628] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.deskewIsIdempotent (0 ms)\n'}
+[0.185646] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.deskewWithMotionFollowsANonLinearMotionPerPoint\n'}
+[0.185664] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.deskewWithMotionFollowsANonLinearMotionPerPoint (0 ms)\n'}
+[0.185682] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.deskewWithMotionAndSlerpOnlyAsksForTheSweepEnds\n'}
+[0.185701] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.deskewWithMotionAndSlerpOnlyAsksForTheSweepEnds (0 ms)\n'}
+[0.185720] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.deskewWithMotionFailsWhenTheMotionDoes\n'}
+[0.185737] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.deskewWithMotionFailsWhenTheMotionDoes (0 ms)\n'}
+[0.185756] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.deskewClampsSamplesOutsideTheSweep\n'}
+[0.185773] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.deskewClampsSamplesOutsideTheSweep (1 ms)\n'}
+[0.185791] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.deskewWithoutTimeFieldFails\n'}
+[0.185808] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.deskewWithoutTimeFieldFails (0 ms)\n'}
+[0.185825] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.deskewNullVelocityFails\n'}
+[0.185843] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.deskewNullVelocityFails (0 ms)\n'}
+[0.185861] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.rgbdImageRoundTrip\n'}
+[0.185914] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.rgbdImageRoundTrip (0 ms)\n'}
+[0.185934] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.rgbdImageFromROSAliasesTheMessage\n'}
+[0.185953] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.rgbdImageFromROSAliasesTheMessage (0 ms)\n'}
+[0.185971] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.toCvCopyReadsRawImages\n'}
+[0.185991] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.toCvCopyReadsRawImages (0 ms)\n'}
+[0.186010] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.toCvCopyEmptyImageYieldsEmptyPtr\n'}
+[0.186032] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.toCvCopyEmptyImageYieldsEmptyPtr (0 ms)\n'}
+[0.186051] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.toCvShareAliasesRawImages\n'}
+[0.186080] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.toCvShareAliasesRawImages (0 ms)\n'}
+[0.186111] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.toCvCopyReadsCompressedDepth\n'}
+[0.186141] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.toCvCopyReadsCompressedDepth (1 ms)\n'}
+[0.186171] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.toCvShareReadsCompressedDepth\n'}
+[0.186194] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.toCvShareReadsCompressedDepth (0 ms)\n'}
+[0.186213] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.toCvShareOnAnEmptyMessageGivesEmptyImages\n'}
+[0.186231] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.toCvShareOnAnEmptyMessageGivesEmptyImages (0 ms)\n'}
+[0.186322] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.rgbdImageFromROSOnAnEmptyMessageIsInvalid\n'}
+[0.186343] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.rgbdImageFromROSOnAnEmptyMessageIsInvalid (0 ms)\n'}
+[0.186362] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.rgbdImageFromROSWithoutDepthKeepsTheColorImage\n'}
+[0.186380] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.rgbdImageFromROSWithoutDepthKeepsTheColorImage (0 ms)\n'}
+[0.186397] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.toCvCopyLabels16BitsCompressedRgb\n'}
+[0.186415] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.toCvCopyLabels16BitsCompressedRgb (0 ms)\n'}
+[0.186431] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.toCvCopyReadsCompressedRgb\n'}
+[0.186448] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.toCvCopyReadsCompressedRgb (0 ms)\n'}
+[0.186465] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.sensorDataToROSCopyRawDataCarriesImages\n'}
+[0.186481] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.sensorDataToROSCopyRawDataCarriesImages (0 ms)\n'}
+[0.186498] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.sensorDataLaserScanRoundTrip\n'}
+[0.186518] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.sensorDataLaserScanRoundTrip (0 ms)\n'}
+[0.186535] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.sensorDataLaserScanRoundTripEveryFormat\n'}
+[0.186552] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.sensorDataLaserScanRoundTripEveryFormat (0 ms)\n'}
+[0.186568] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.sensorDataStereoModelRoundTrip\n'}
+[0.186584] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.sensorDataStereoModelRoundTrip (0 ms)\n'}
+[0.186609] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.nodeWithStereoModelRoundTrip\n'}
+[0.186627] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.nodeWithStereoModelRoundTrip (0 ms)\n'}
+[0.186645] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.infoToROSKeepsACallerSuppliedStamp\n'}
+[0.186662] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.infoToROSKeepsACallerSuppliedStamp (0 ms)\n'}
+[0.186678] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.infoOdomCacheRoundTrip\n'}
+[0.186694] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.infoOdomCacheRoundTrip (0 ms)\n'}
+[0.186710] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.getTransformReadsTheBuffer\n'}
+[0.186725] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.getTransformReadsTheBuffer (0 ms)\n'}
+[0.186741] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.getTransformReturnsNullWhenUnknown\n'}
+[0.186757] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.getTransformReturnsNullWhenUnknown (0 ms)\n'}
+[0.186773] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.getTransformIsInvertedByFrameOrder\n'}
+[0.186788] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.getTransformIsInvertedByFrameOrder (0 ms)\n'}
+[0.186804] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.getTransformDoesNotWaitForATransformTooOldToArrive\n'}
+[0.190993] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.getTransformDoesNotWaitForATransformTooOldToArrive (9 ms)\n'}
+[0.191068] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.getTransformStillWaitsForANewerTransform\n'}
+[0.198613] (-) TimerEvent: {}
+[0.298762] (-) TimerEvent: {}
+[0.399180] (-) TimerEvent: {}
+[0.497240] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.getTransformStillWaitsForANewerTransform (306 ms)\n'}
+[0.497426] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.getMovingTransformMeasuresMotionBetweenStamps\n'}
+[0.497486] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.getMovingTransformMeasuresMotionBetweenStamps (0 ms)\n'}
+[0.497551] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.getMovingTransformInterpolatesBetweenStamps\n'}
+[0.497601] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.getMovingTransformInterpolatesBetweenStamps (0 ms)\n'}
+[0.497645] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.getMovingTransformIsNullWithoutAFixedFrame\n'}
+[0.497678] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.getMovingTransformIsNullWithoutAFixedFrame (0 ms)\n'}
+[0.497697] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.convertScanMsgProducesALaserScan\n'}
+[0.500774] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.convertScanMsgProducesALaserScan (1 ms)\n'}
+[0.500849] (-) TimerEvent: {}
+[0.500859] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.convertScanMsgRejectsMalformedScans\n'}
+[0.500886] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.convertScanMsgRejectsMalformedScans (0 ms)\n'}
+[0.500909] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.convertScanMsgFailsWithoutTf\n'}
+[0.500935] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.convertScanMsgFailsWithoutTf (0 ms)\n'}
+[0.500958] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.convertScan3dMsgKeepsLocalTransformAndLimits\n'}
+[0.500978] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.convertScan3dMsgKeepsLocalTransformAndLimits (0 ms)\n'}
+[0.500997] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.convertScan3dMsgFailsWithoutTf\n'}
+[0.501015] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.convertScan3dMsgFailsWithoutTf (0 ms)\n'}
+[0.501033] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.landmarksFromROSAppliesTfAndDefaultVariance\n'}
+[0.501051] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.landmarksFromROSAppliesTfAndDefaultVariance (0 ms)\n'}
+[0.501069] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.landmarksFromROSCorrectsForOdometryMotion\n'}
+[0.501086] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.landmarksFromROSCorrectsForOdometryMotion (0 ms)\n'}
+[0.501104] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.landmarksFromROSKeepsProvidedCovariance\n'}
+[0.501121] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.landmarksFromROSKeepsProvidedCovariance (0 ms)\n'}
+[0.501139] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.landmarksFromROSRejectsNonPositiveIds\n'}
+[0.501156] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.landmarksFromROSRejectsNonPositiveIds (0 ms)\n'}
+[0.501173] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.deskewWithTfBufferSlerp\n'}
+[0.501190] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.deskewWithTfBufferSlerp (0 ms)\n'}
+[0.501207] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.deskewWithTfBufferPerPointLookup\n'}
+[0.501224] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.deskewWithTfBufferPerPointLookup (1 ms)\n'}
+[0.501241] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.deskewSlerpLinearizesNonLinearMotion\n'}
+[0.501257] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.deskewSlerpLinearizesNonLinearMotion (0 ms)\n'}
+[0.501277] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.deskewWithTfBufferFailsWithoutTf\n'}
+[0.501293] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.deskewWithTfBufferFailsWithoutTf (0 ms)\n'}
+[0.501310] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.convertRGBDMsgsSingleCamera\n'}
+[0.501327] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.convertRGBDMsgsSingleCamera (0 ms)\n'}
+[0.501343] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.convertRGBDMsgsColorOnlyRGBDImage\n'}
+[0.501359] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.convertRGBDMsgsColorOnlyRGBDImage (0 ms)\n'}
+[0.501376] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.convertRGBDMsgsMultiCameraSideBySide\n'}
+[0.501392] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.convertRGBDMsgsMultiCameraSideBySide (0 ms)\n'}
+[0.501408] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.convertRGBDMsgsSyncsToOdomStamp\n'}
+[0.501424] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.convertRGBDMsgsSyncsToOdomStamp (0 ms)\n'}
+[0.501441] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.convertRGBDMsgsSyncsEachCameraAtItsOwnStamp\n'}
+[0.501457] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.convertRGBDMsgsSyncsEachCameraAtItsOwnStamp (0 ms)\n'}
+[0.501475] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.convertRGBDMsgsPrefersTheDepthStampWhenTheyDiffer\n'}
+[0.501496] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.convertRGBDMsgsPrefersTheDepthStampWhenTheyDiffer (0 ms)\n'}
+[0.501515] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.convertRGBDMsgsMultiStereoBuildsOneModelPerPair\n'}
+[0.501532] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.convertRGBDMsgsMultiStereoBuildsOneModelPerPair (0 ms)\n'}
+[0.501548] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.convertRGBDMsgsSurvivesAFailedOdomLookup\n'}
+[0.501564] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.convertRGBDMsgsSurvivesAFailedOdomLookup (0 ms)\n'}
+[0.501603] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.convertCameraModelsMsgsRGBDFromCameraInfos\n'}
+[0.501623] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.convertCameraModelsMsgsRGBDFromCameraInfos (0 ms)\n'}
+[0.501640] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.convertCameraModelsMsgsStereoFromCameraInfos\n'}
+[0.501656] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.convertCameraModelsMsgsStereoFromCameraInfos (0 ms)\n'}
+[0.501673] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.convertCameraModelsMsgsFailsWithoutTheCameraTransform\n'}
+[0.501689] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.convertCameraModelsMsgsFailsWithoutTheCameraTransform (0 ms)\n'}
+[0.501705] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.convertStereoMsgSyncsToOdomStamp\n'}
+[0.501722] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.convertStereoMsgSyncsToOdomStamp (0 ms)\n'}
+[0.501738] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.convertScan3dMsgSyncsToOdomStamp\n'}
+[0.501754] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.convertScan3dMsgSyncsToOdomStamp (0 ms)\n'}
+[0.501771] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.convertScanMsgSyncsToOdomStamp\n'}
+[0.501787] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.convertScanMsgSyncsToOdomStamp (0 ms)\n'}
+[0.501803] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.convertScanMsgDeskewsWithOdometryTf\n'}
+[0.501822] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.convertScanMsgDeskewsWithOdometryTf (0 ms)\n'}
+[0.501839] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.convertScanMsgUsesTheScanAsItIsWithoutOdometryTf\n'}
+[0.501856] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.convertScanMsgUsesTheScanAsItIsWithoutOdometryTf (0 ms)\n'}
+[0.501873] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.convertRGBDMsgsRejectsBadEncoding\n'}
+[0.501890] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.convertRGBDMsgsRejectsBadEncoding (0 ms)\n'}
+[0.501907] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.convertRGBDMsgsFailsWithoutTf\n'}
+[0.501923] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.convertRGBDMsgsFailsWithoutTf (0 ms)\n'}
+[0.501939] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.convertRGBDMsgsCarriesLocalFeatures\n'}
+[0.501955] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.convertRGBDMsgsCarriesLocalFeatures (0 ms)\n'}
+[0.501972] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.convertStereoMsgProducesAStereoModel\n'}
+[0.501987] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.convertStereoMsgProducesAStereoModel (0 ms)\n'}
+[0.502003] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.convertStereoMsgConvertsColorToMono\n'}
+[0.502019] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.convertStereoMsgConvertsColorToMono (0 ms)\n'}
+[0.502035] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.convertStereoMsgRejectsBadEncoding\n'}
+[0.502051] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.convertStereoMsgRejectsBadEncoding (0 ms)\n'}
+[0.502067] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.convertStereoMsgFailsWithoutTf\n'}
+[0.502086] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.convertStereoMsgFailsWithoutTf (0 ms)\n'}
+[0.502104] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.imuRoundTrip\n'}
+[0.502121] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.imuRoundTrip (0 ms)\n'}
+[0.502139] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.compressedDepthRoundTrip\n'}
+[0.502157] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.compressedDepthRoundTrip (1 ms)\n'}
+[0.502174] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.compressedDepthTransportToRtabmapOldFormatIsPng\n'}
+[0.502191] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.compressedDepthTransportToRtabmapOldFormatIsPng (0 ms)\n'}
+[0.502209] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.compressedDepthUnsupported\n'}
+[0.502226] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.compressedDepthUnsupported (0 ms)\n'}
+[0.502242] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.uncompressDepthImageAcceptsEveryFormat\n'}
+[0.502259] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.uncompressDepthImageAcceptsEveryFormat (0 ms)\n'}
+[0.502275] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.uncompressDepthImageEmptyOrInvalid\n'}
+[0.502291] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.uncompressDepthImageEmptyOrInvalid (0 ms)\n'}
+[0.502307] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.compressDepthImageSetsTheFormat\n'}
+[0.502323] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.compressDepthImageSetsTheFormat (0 ms)\n'}
+[0.502339] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.compressDepthImageLegacyIsRtabmapFormat\n'}
+[0.507283] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.compressDepthImageLegacyIsRtabmapFormat (5 ms)\n'}
+[0.507364] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.compressDepthImageInMillimeters\n'}
+[0.507391] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.compressDepthImageInMillimeters (0 ms)\n'}
+[0.507414] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.rgbdImageToROSConvertsCompressedDepth\n'}
+[0.507435] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.rgbdImageToROSConvertsCompressedDepth (0 ms)\n'}
+[0.507456] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.rgbdImageToROSKeepsCompressedImages\n'}
+[0.507475] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.rgbdImageToROSKeepsCompressedImages (0 ms)\n'}
+[0.507494] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.toCompressedImageMsgSetsTheTransportFormat\n'}
+[0.507521] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.toCompressedImageMsgSetsTheTransportFormat (0 ms)\n'}
+[0.507540] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.compressedImageTransportFormatReads16BitsColor\n'}
+[0.507560] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.compressedImageTransportFormatReads16BitsColor (0 ms)\n'}
+[0.507580] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.compressedImageTransportFormatRejectsUnsupportedPngs\n'}
+[0.507601] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.compressedImageTransportFormatRejectsUnsupportedPngs (0 ms)\n'}
+[0.507620] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.compressedImageTransportFormatSkipsJpegMarkers\n'}
+[0.507637] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.compressedImageTransportFormatSkipsJpegMarkers (0 ms)\n'}
+[0.507655] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.rgbdImageToROSKeepsACompressedStereoPair\n'}
+[0.507675] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.rgbdImageToROSKeepsACompressedStereoPair (1 ms)\n'}
+[0.507693] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.sensorDataFromROSKeepsARawImageNextToACompressedOne\n'}
+[0.507712] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.sensorDataFromROSKeepsARawImageNextToACompressedOne (0 ms)\n'}
+[0.507729] (rtabmap_conversions) StdoutLine: {'line': b'1: [ RUN      ] MsgConversion.rgbdImageFromROSKeepsFeatures\n'}
+[0.507746] (rtabmap_conversions) StdoutLine: {'line': b'1: [       OK ] MsgConversion.rgbdImageFromROSKeepsFeatures (0 ms)\n'}
+[0.507763] (rtabmap_conversions) StdoutLine: {'line': b'1: [----------] 175 tests from MsgConversion (330 ms total)\n'}
+[0.507780] (rtabmap_conversions) StdoutLine: {'line': b'1: \n'}
+[0.507797] (rtabmap_conversions) StdoutLine: {'line': b'1: [----------] Global test environment tear-down\n'}
+[0.507854] (rtabmap_conversions) StdoutLine: {'line': b'1: [==========] 175 tests from 1 test suite ran. (330 ms total)\n'}
+[0.507886] (rtabmap_conversions) StdoutLine: {'line': b'1: [  PASSED  ] 175 tests.\n'}
+[0.519176] (rtabmap_conversions) StdoutLine: {'line': b'1: -- run_test.py: return code 0\n'}
+[0.519281] (rtabmap_conversions) StdoutLine: {'line': b"1: -- run_test.py: inject classname prefix into gtest result file '/home/hyukseong/code_devel01/rtabmap_ros/build/rtabmap_conversions/test_results/rtabmap_conversions/test_msg_conversion.gtest.xml'\n"}
+[0.519312] (rtabmap_conversions) StdoutLine: {'line': b"1: -- run_test.py: verify result file '/home/hyukseong/code_devel01/rtabmap_ros/build/rtabmap_conversions/test_results/rtabmap_conversions/test_msg_conversion.gtest.xml'\n"}
+[0.524430] (rtabmap_conversions) StdoutLine: {'line': b'1/1 Test #1: test_msg_conversion ..............   Passed    0.50 sec\n'}
+[0.524582] (rtabmap_conversions) StdoutLine: {'line': b'\n'}
+[0.524620] (rtabmap_conversions) StdoutLine: {'line': b'The following tests passed:\n'}
+[0.524645] (rtabmap_conversions) StdoutLine: {'line': b'\ttest_msg_conversion\n'}
+[0.524666] (rtabmap_conversions) StdoutLine: {'line': b'\n'}
+[0.524687] (rtabmap_conversions) StdoutLine: {'line': b'100% tests passed, 0 tests failed out of 1\n'}
+[0.524706] (rtabmap_conversions) StdoutLine: {'line': b'\n'}
+[0.524727] (rtabmap_conversions) StdoutLine: {'line': b'Label Time Summary:\n'}
+[0.524744] (rtabmap_conversions) StdoutLine: {'line': b'gtest    =   0.50 sec*proc (1 test)\n'}
+[0.524762] (rtabmap_conversions) StdoutLine: {'line': b'\n'}
+[0.524780] (rtabmap_conversions) StdoutLine: {'line': b'Total Test time (real) =   0.50 sec\n'}
+[0.530232] (rtabmap_conversions) CommandEnded: {'returncode': 0}
+[0.530502] (rtabmap_conversions) JobEnded: {'identifier': 'rtabmap_conversions', 'rc': 0}
+[0.530835] (-) EventReactorShutdown: {}

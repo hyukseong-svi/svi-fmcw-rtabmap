@@ -1,0 +1,395 @@
+UpdateCTestConfiguration  from :/home/hyukseong/code_devel01/rtabmap_ros/build/rtabmap_conversions/CTestConfiguration.ini
+Parse Config file:/home/hyukseong/code_devel01/rtabmap_ros/build/rtabmap_conversions/CTestConfiguration.ini
+   Site: SVI-Alienware18-Area51
+   Build name: (empty)
+ Add coverage exclude regular expressions.
+Create new tag: 20261223-1830 - Experimental
+UpdateCTestConfiguration  from :/home/hyukseong/code_devel01/rtabmap_ros/build/rtabmap_conversions/CTestConfiguration.ini
+Parse Config file:/home/hyukseong/code_devel01/rtabmap_ros/build/rtabmap_conversions/CTestConfiguration.ini
+Test project /home/hyukseong/code_devel01/rtabmap_ros/build/rtabmap_conversions
+Constructing a list of tests
+Done constructing a list of tests
+Updating test list for fixtures
+Added 0 tests to meet fixture requirements
+Checking test dependency graph...
+Checking test dependency graph end
+test 1
+    Start 1: test_msg_conversion
+
+1: Test command: /usr/bin/python3 "-u" "/opt/ros/humble/share/ament_cmake_test/cmake/run_test.py" "/home/hyukseong/code_devel01/rtabmap_ros/build/rtabmap_conversions/test_results/rtabmap_conversions/test_msg_conversion.gtest.xml" "--package-name" "rtabmap_conversions" "--output-file" "/home/hyukseong/code_devel01/rtabmap_ros/build/rtabmap_conversions/ament_cmake_gtest/test_msg_conversion.txt" "--command" "/home/hyukseong/code_devel01/rtabmap_ros/build/rtabmap_conversions/test_msg_conversion" "--gtest_output=xml:/home/hyukseong/code_devel01/rtabmap_ros/build/rtabmap_conversions/test_results/rtabmap_conversions/test_msg_conversion.gtest.xml"
+1: Test timeout computed to be: 60
+1: -- run_test.py: invoking following command in '/home/hyukseong/code_devel01/rtabmap_ros/build/rtabmap_conversions':
+1:  - /home/hyukseong/code_devel01/rtabmap_ros/build/rtabmap_conversions/test_msg_conversion --gtest_output=xml:/home/hyukseong/code_devel01/rtabmap_ros/build/rtabmap_conversions/test_results/rtabmap_conversions/test_msg_conversion.gtest.xml
+1: Running main() from /opt/ros/humble/src/gtest_vendor/src/gtest_main.cc
+1: [==========] Running 175 tests from 1 test suite.
+1: [----------] Global test environment set-up.
+1: [----------] 175 tests from MsgConversion
+1: [ RUN      ] MsgConversion.transformGeometryMsgRoundTrip
+1: [       OK ] MsgConversion.transformGeometryMsgRoundTrip (0 ms)
+1: [ RUN      ] MsgConversion.transformGeometryMsgQuaternionIsNormalized
+1: [       OK ] MsgConversion.transformGeometryMsgQuaternionIsNormalized (0 ms)
+1: [ RUN      ] MsgConversion.transformGeometryMsgNullRoundTrip
+1: [       OK ] MsgConversion.transformGeometryMsgNullRoundTrip (0 ms)
+1: [ RUN      ] MsgConversion.transformGeometryMsgIdentityIsNotNull
+1: [       OK ] MsgConversion.transformGeometryMsgIdentityIsNotNull (0 ms)
+1: [ RUN      ] MsgConversion.transformTFRoundTrip
+1: [       OK ] MsgConversion.transformTFRoundTrip (0 ms)
+1: [ RUN      ] MsgConversion.transformTFIdentityRoundTrip
+1: [       OK ] MsgConversion.transformTFIdentityRoundTrip (0 ms)
+1: [ RUN      ] MsgConversion.transformToTFWritesTranslationAndRotation
+1: [       OK ] MsgConversion.transformToTFWritesTranslationAndRotation (0 ms)
+1: [ RUN      ] MsgConversion.transformToTFNullReturnsFalseAndNaN
+1: [       OK ] MsgConversion.transformToTFNullReturnsFalseAndNaN (0 ms)
+1: [ RUN      ] MsgConversion.transformToTFNullPoisonsComposition
+1: [       OK ] MsgConversion.transformToTFNullPoisonsComposition (0 ms)
+1: [ RUN      ] MsgConversion.transformFromTFDetectsNaN
+1: [       OK ] MsgConversion.transformFromTFDetectsNaN (0 ms)
+1: [ RUN      ] MsgConversion.transformTFNullRoundTrip
+1: [       OK ] MsgConversion.transformTFNullRoundTrip (0 ms)
+1: [ RUN      ] MsgConversion.transformFromTFAcceptsValidTransforms
+1: [       OK ] MsgConversion.transformFromTFAcceptsValidTransforms (0 ms)
+1: [ RUN      ] MsgConversion.transformPoseMsgRoundTrip
+1: [       OK ] MsgConversion.transformPoseMsgRoundTrip (0 ms)
+1: [ RUN      ] MsgConversion.transformPoseMsgNullIsNull
+1: [       OK ] MsgConversion.transformPoseMsgNullIsNull (0 ms)
+1: [ RUN      ] MsgConversion.transformPoseMsgIgnoreRotationIfNotSet
+1: [       OK ] MsgConversion.transformPoseMsgIgnoreRotationIfNotSet (0 ms)
+1: [ RUN      ] MsgConversion.point2fRoundTrip
+1: [       OK ] MsgConversion.point2fRoundTrip (0 ms)
+1: [ RUN      ] MsgConversion.points2fVectorRoundTrip
+1: [       OK ] MsgConversion.points2fVectorRoundTrip (0 ms)
+1: [ RUN      ] MsgConversion.point3fRoundTrip
+1: [       OK ] MsgConversion.point3fRoundTrip (0 ms)
+1: [ RUN      ] MsgConversion.points3fVectorRoundTripWithoutTransform
+1: [       OK ] MsgConversion.points3fVectorRoundTripWithoutTransform (0 ms)
+1: [ RUN      ] MsgConversion.points3fTransformIsAppliedOnBothDirections
+1: [       OK ] MsgConversion.points3fTransformIsAppliedOnBothDirections (0 ms)
+1: [ RUN      ] MsgConversion.points3fFromROSAppendsToExistingVector
+1: [       OK ] MsgConversion.points3fFromROSAppendsToExistingVector (1 ms)
+1: [ RUN      ] MsgConversion.keypointRoundTrip
+1: [       OK ] MsgConversion.keypointRoundTrip (0 ms)
+1: [ RUN      ] MsgConversion.keypointsFromROSAppendsAndAppliesXShift
+1: [       OK ] MsgConversion.keypointsFromROSAppendsAndAppliesXShift (0 ms)
+1: [ RUN      ] MsgConversion.timestampRoundTrip
+1: [       OK ] MsgConversion.timestampRoundTrip (0 ms)
+1: [ RUN      ] MsgConversion.timestampToROSUsesRosClock
+1: [       OK ] MsgConversion.timestampToROSUsesRosClock (0 ms)
+1: [ RUN      ] MsgConversion.timestampZeroRoundTrip
+1: [       OK ] MsgConversion.timestampZeroRoundTrip (0 ms)
+1: [ RUN      ] MsgConversion.sizeOfPointField
+1: [       OK ] MsgConversion.sizeOfPointField (0 ms)
+1: [ RUN      ] MsgConversion.sizeOfPointFieldThrowsOnUnknownType
+1: [       OK ] MsgConversion.sizeOfPointFieldThrowsOnUnknownType (0 ms)
+1: [ RUN      ] MsgConversion.getClosestIterator
+1: [       OK ] MsgConversion.getClosestIterator (0 ms)
+1: [ RUN      ] MsgConversion.getClosestIteratorSingleEntry
+1: [       OK ] MsgConversion.getClosestIteratorSingleEntry (0 ms)
+1: [ RUN      ] MsgConversion.compressedMatRoundTrip
+1: [       OK ] MsgConversion.compressedMatRoundTrip (0 ms)
+1: [ RUN      ] MsgConversion.compressedMatEmptyRoundTrip
+1: [       OK ] MsgConversion.compressedMatEmptyRoundTrip (0 ms)
+1: [ RUN      ] MsgConversion.compressedMatFromBytesCopyFlag
+1: [       OK ] MsgConversion.compressedMatFromBytesCopyFlag (0 ms)
+1: [ RUN      ] MsgConversion.envSensorRoundTrip
+1: [       OK ] MsgConversion.envSensorRoundTrip (0 ms)
+1: [ RUN      ] MsgConversion.envSensorsRoundTripKeyedByType
+1: [       OK ] MsgConversion.envSensorsRoundTripKeyedByType (0 ms)
+1: [ RUN      ] MsgConversion.linkRoundTrip
+1: [       OK ] MsgConversion.linkRoundTrip (0 ms)
+1: [ RUN      ] MsgConversion.cameraModelFromROSReadsIntrinsics
+1: [       OK ] MsgConversion.cameraModelFromROSReadsIntrinsics (0 ms)
+1: [ RUN      ] MsgConversion.cameraModelToROSRectifiedHasNoDistortion
+1: [       OK ] MsgConversion.cameraModelToROSRectifiedHasNoDistortion (0 ms)
+1: [ RUN      ] MsgConversion.cameraModelFromROSPacksFisheyeDistortion
+1: [       OK ] MsgConversion.cameraModelFromROSPacksFisheyeDistortion (0 ms)
+1: [ RUN      ] MsgConversion.cameraModelToROSUnpacksFisheyeDistortion
+1: [       OK ] MsgConversion.cameraModelToROSUnpacksFisheyeDistortion (0 ms)
+1: [ RUN      ] MsgConversion.cameraModelToROSRationalPolynomialDistortion
+1: [       OK ] MsgConversion.cameraModelToROSRationalPolynomialDistortion (0 ms)
+1: [ RUN      ] MsgConversion.cameraModelFromROSTreatsUnsetMatricesAsAbsent
+1: [       OK ] MsgConversion.cameraModelFromROSTreatsUnsetMatricesAsAbsent (0 ms)
+1: [ RUN      ] MsgConversion.cameraModelUnrectifiedFisheyeRoundTrip
+1: [       OK ] MsgConversion.cameraModelUnrectifiedFisheyeRoundTrip (0 ms)
+1: [ RUN      ] MsgConversion.cameraModelToROSSynthesizesPFromK
+1: [       OK ] MsgConversion.cameraModelToROSSynthesizesPFromK (0 ms)
+1: [ RUN      ] MsgConversion.globalDescriptorRoundTrip
+1: [       OK ] MsgConversion.globalDescriptorRoundTrip (0 ms)
+1: [ RUN      ] MsgConversion.globalDescriptorsVectorRoundTrip
+1: [       OK ] MsgConversion.globalDescriptorsVectorRoundTrip (0 ms)
+1: [ RUN      ] MsgConversion.globalDescriptorsEmptyRoundTrip
+1: [       OK ] MsgConversion.globalDescriptorsEmptyRoundTrip (0 ms)
+1: [ RUN      ] MsgConversion.userDataUncompressedRoundTrip
+1: [       OK ] MsgConversion.userDataUncompressedRoundTrip (0 ms)
+1: [ RUN      ] MsgConversion.userDataCompressedRoundTrip
+1: [       OK ] MsgConversion.userDataCompressedRoundTrip (0 ms)
+1: [ RUN      ] MsgConversion.userDataEmpty
+1: [       OK ] MsgConversion.userDataEmpty (0 ms)
+1: [ RUN      ] MsgConversion.stereoCameraModelFromROS
+1: [       OK ] MsgConversion.stereoCameraModelFromROS (0 ms)
+1: [ RUN      ] MsgConversion.odomInfoRoundTrip
+1: [       OK ] MsgConversion.odomInfoRoundTrip (0 ms)
+1: [ RUN      ] MsgConversion.odomInfoIgnoreDataDropsHeavyMembers
+1: [       OK ] MsgConversion.odomInfoIgnoreDataDropsHeavyMembers (0 ms)
+1: [ RUN      ] MsgConversion.odomInfoToStatistics
+1: [       OK ] MsgConversion.odomInfoToStatistics (0 ms)
+1: [ RUN      ] MsgConversion.odomInfoToStatisticsEmptyCovariance
+1: [       OK ] MsgConversion.odomInfoToStatisticsEmptyCovariance (0 ms)
+1: [ RUN      ] MsgConversion.odomInfoToStatisticsWithCovariance
+1: [       OK ] MsgConversion.odomInfoToStatisticsWithCovariance (0 ms)
+1: [ RUN      ] MsgConversion.odomInfoToStatisticsNoFeatures
+1: [       OK ] MsgConversion.odomInfoToStatisticsNoFeatures (0 ms)
+1: [ RUN      ] MsgConversion.mapGraphRoundTrip
+1: [       OK ] MsgConversion.mapGraphRoundTrip (0 ms)
+1: [ RUN      ] MsgConversion.mapGraphEmptyRoundTrip
+1: [       OK ] MsgConversion.mapGraphEmptyRoundTrip (0 ms)
+1: [ RUN      ] MsgConversion.mapDataRoundTrip
+1: [       OK ] MsgConversion.mapDataRoundTrip (0 ms)
+1: [ RUN      ] MsgConversion.nodeRoundTrip
+1: [       OK ] MsgConversion.nodeRoundTrip (0 ms)
+1: [ RUN      ] MsgConversion.nodeGroundTruthRoundTrip
+1: [       OK ] MsgConversion.nodeGroundTruthRoundTrip (0 ms)
+1: [ RUN      ] MsgConversion.nodeInfoRoundTripCarriesNoSensorData
+1: [       OK ] MsgConversion.nodeInfoRoundTripCarriesNoSensorData (0 ms)
+1: [ RUN      ] MsgConversion.nodeDataRoundTripCarriesWords
+1: [       OK ] MsgConversion.nodeDataRoundTripCarriesWords (0 ms)
+1: [ RUN      ] MsgConversion.nodeEmptyRoundTrip
+1: [       OK ] MsgConversion.nodeEmptyRoundTrip (0 ms)
+1: [ RUN      ] MsgConversion.sensorDataRoundTrip
+1: [       OK ] MsgConversion.sensorDataRoundTrip (0 ms)
+1: [ RUN      ] MsgConversion.sensorDataUserDataRoundTrip
+1: [       OK ] MsgConversion.sensorDataUserDataRoundTrip (0 ms)
+1: [ RUN      ] MsgConversion.infoRoundTrip
+1: [       OK ] MsgConversion.infoRoundTrip (1 ms)
+1: [ RUN      ] MsgConversion.transformPointCloudTranslation
+1: [       OK ] MsgConversion.transformPointCloudTranslation (0 ms)
+1: [ RUN      ] MsgConversion.transformPointCloudRotation
+1: [       OK ] MsgConversion.transformPointCloudRotation (0 ms)
+1: [ RUN      ] MsgConversion.transformPointCloudIdentityPreservesMetadata
+1: [       OK ] MsgConversion.transformPointCloudIdentityPreservesMetadata (0 ms)
+1: [ RUN      ] MsgConversion.deskewConstantVelocityHeaderAtFirstPoint
+1: [       OK ] MsgConversion.deskewConstantVelocityHeaderAtFirstPoint (0 ms)
+1: [ RUN      ] MsgConversion.deskewConstantVelocityHeaderAtLastPoint
+1: [       OK ] MsgConversion.deskewConstantVelocityHeaderAtLastPoint (0 ms)
+1: [ RUN      ] MsgConversion.deskewConstantVelocityStationaryRobotIsNoOp
+1: [       OK ] MsgConversion.deskewConstantVelocityStationaryRobotIsNoOp (0 ms)
+1: [ RUN      ] MsgConversion.deskewTimeAsFloat32SecondsOffset
+1: [       OK ] MsgConversion.deskewTimeAsFloat32SecondsOffset (0 ms)
+1: [ RUN      ] MsgConversion.deskewTimeAsUint32NanosecondsOffset
+1: [       OK ] MsgConversion.deskewTimeAsUint32NanosecondsOffset (0 ms)
+1: [ RUN      ] MsgConversion.deskewTimeAsFloat64AbsoluteSeconds
+1: [       OK ] MsgConversion.deskewTimeAsFloat64AbsoluteSeconds (1 ms)
+1: [ RUN      ] MsgConversion.deskewTimeAsFloat64AbsoluteMilliseconds
+1: [       OK ] MsgConversion.deskewTimeAsFloat64AbsoluteMilliseconds (0 ms)
+1: [ RUN      ] MsgConversion.deskewTimeOnColumnsWithMultipleRings
+1: [       OK ] MsgConversion.deskewTimeOnColumnsWithMultipleRings (0 ms)
+1: [ RUN      ] MsgConversion.deskewTimeOnRowsWithMultipleRings
+1: [       OK ] MsgConversion.deskewTimeOnRowsWithMultipleRings (0 ms)
+1: [ RUN      ] MsgConversion.deskewLayoutsAgree
+1: [       OK ] MsgConversion.deskewLayoutsAgree (0 ms)
+1: [ RUN      ] MsgConversion.deskewAcceptsEveryTimeFieldName
+1: [       OK ] MsgConversion.deskewAcceptsEveryTimeFieldName (0 ms)
+1: [ RUN      ] MsgConversion.deskewHandlesDescendingTimestamps
+1: [       OK ] MsgConversion.deskewHandlesDescendingTimestamps (0 ms)
+1: [ RUN      ] MsgConversion.deskewRejectsUnknownTimeFieldName
+1: [       OK ] MsgConversion.deskewRejectsUnknownTimeFieldName (0 ms)
+1: [ RUN      ] MsgConversion.deskewRejectsUnsupportedTimeDatatype
+1: [       OK ] MsgConversion.deskewRejectsUnsupportedTimeDatatype (0 ms)
+1: [ RUN      ] MsgConversion.deskewWithRotationIsAnchoredAtTheHeaderStamp
+1: [       OK ] MsgConversion.deskewWithRotationIsAnchoredAtTheHeaderStamp (0 ms)
+1: [ RUN      ] MsgConversion.deskewPassesThroughWhenThereIsNoTimeSpread
+1: [       OK ] MsgConversion.deskewPassesThroughWhenThereIsNoTimeSpread (0 ms)
+1: [ RUN      ] MsgConversion.deskewIsIdempotent
+1: [       OK ] MsgConversion.deskewIsIdempotent (0 ms)
+1: [ RUN      ] MsgConversion.deskewWithMotionFollowsANonLinearMotionPerPoint
+1: [       OK ] MsgConversion.deskewWithMotionFollowsANonLinearMotionPerPoint (0 ms)
+1: [ RUN      ] MsgConversion.deskewWithMotionAndSlerpOnlyAsksForTheSweepEnds
+1: [       OK ] MsgConversion.deskewWithMotionAndSlerpOnlyAsksForTheSweepEnds (0 ms)
+1: [ RUN      ] MsgConversion.deskewWithMotionFailsWhenTheMotionDoes
+1: [       OK ] MsgConversion.deskewWithMotionFailsWhenTheMotionDoes (0 ms)
+1: [ RUN      ] MsgConversion.deskewClampsSamplesOutsideTheSweep
+1: [       OK ] MsgConversion.deskewClampsSamplesOutsideTheSweep (1 ms)
+1: [ RUN      ] MsgConversion.deskewWithoutTimeFieldFails
+1: [       OK ] MsgConversion.deskewWithoutTimeFieldFails (0 ms)
+1: [ RUN      ] MsgConversion.deskewNullVelocityFails
+1: [       OK ] MsgConversion.deskewNullVelocityFails (0 ms)
+1: [ RUN      ] MsgConversion.rgbdImageRoundTrip
+1: [       OK ] MsgConversion.rgbdImageRoundTrip (0 ms)
+1: [ RUN      ] MsgConversion.rgbdImageFromROSAliasesTheMessage
+1: [       OK ] MsgConversion.rgbdImageFromROSAliasesTheMessage (0 ms)
+1: [ RUN      ] MsgConversion.toCvCopyReadsRawImages
+1: [       OK ] MsgConversion.toCvCopyReadsRawImages (0 ms)
+1: [ RUN      ] MsgConversion.toCvCopyEmptyImageYieldsEmptyPtr
+1: [       OK ] MsgConversion.toCvCopyEmptyImageYieldsEmptyPtr (0 ms)
+1: [ RUN      ] MsgConversion.toCvShareAliasesRawImages
+1: [       OK ] MsgConversion.toCvShareAliasesRawImages (0 ms)
+1: [ RUN      ] MsgConversion.toCvCopyReadsCompressedDepth
+1: [       OK ] MsgConversion.toCvCopyReadsCompressedDepth (1 ms)
+1: [ RUN      ] MsgConversion.toCvShareReadsCompressedDepth
+1: [       OK ] MsgConversion.toCvShareReadsCompressedDepth (0 ms)
+1: [ RUN      ] MsgConversion.toCvShareOnAnEmptyMessageGivesEmptyImages
+1: [       OK ] MsgConversion.toCvShareOnAnEmptyMessageGivesEmptyImages (0 ms)
+1: [ RUN      ] MsgConversion.rgbdImageFromROSOnAnEmptyMessageIsInvalid
+1: [       OK ] MsgConversion.rgbdImageFromROSOnAnEmptyMessageIsInvalid (0 ms)
+1: [ RUN      ] MsgConversion.rgbdImageFromROSWithoutDepthKeepsTheColorImage
+1: [       OK ] MsgConversion.rgbdImageFromROSWithoutDepthKeepsTheColorImage (0 ms)
+1: [ RUN      ] MsgConversion.toCvCopyLabels16BitsCompressedRgb
+1: [       OK ] MsgConversion.toCvCopyLabels16BitsCompressedRgb (0 ms)
+1: [ RUN      ] MsgConversion.toCvCopyReadsCompressedRgb
+1: [       OK ] MsgConversion.toCvCopyReadsCompressedRgb (0 ms)
+1: [ RUN      ] MsgConversion.sensorDataToROSCopyRawDataCarriesImages
+1: [       OK ] MsgConversion.sensorDataToROSCopyRawDataCarriesImages (0 ms)
+1: [ RUN      ] MsgConversion.sensorDataLaserScanRoundTrip
+1: [       OK ] MsgConversion.sensorDataLaserScanRoundTrip (0 ms)
+1: [ RUN      ] MsgConversion.sensorDataLaserScanRoundTripEveryFormat
+1: [       OK ] MsgConversion.sensorDataLaserScanRoundTripEveryFormat (0 ms)
+1: [ RUN      ] MsgConversion.sensorDataStereoModelRoundTrip
+1: [       OK ] MsgConversion.sensorDataStereoModelRoundTrip (0 ms)
+1: [ RUN      ] MsgConversion.nodeWithStereoModelRoundTrip
+1: [       OK ] MsgConversion.nodeWithStereoModelRoundTrip (0 ms)
+1: [ RUN      ] MsgConversion.infoToROSKeepsACallerSuppliedStamp
+1: [       OK ] MsgConversion.infoToROSKeepsACallerSuppliedStamp (0 ms)
+1: [ RUN      ] MsgConversion.infoOdomCacheRoundTrip
+1: [       OK ] MsgConversion.infoOdomCacheRoundTrip (0 ms)
+1: [ RUN      ] MsgConversion.getTransformReadsTheBuffer
+1: [       OK ] MsgConversion.getTransformReadsTheBuffer (0 ms)
+1: [ RUN      ] MsgConversion.getTransformReturnsNullWhenUnknown
+1: [       OK ] MsgConversion.getTransformReturnsNullWhenUnknown (0 ms)
+1: [ RUN      ] MsgConversion.getTransformIsInvertedByFrameOrder
+1: [       OK ] MsgConversion.getTransformIsInvertedByFrameOrder (0 ms)
+1: [ RUN      ] MsgConversion.getTransformDoesNotWaitForATransformTooOldToArrive
+1: [       OK ] MsgConversion.getTransformDoesNotWaitForATransformTooOldToArrive (9 ms)
+1: [ RUN      ] MsgConversion.getTransformStillWaitsForANewerTransform
+1: [       OK ] MsgConversion.getTransformStillWaitsForANewerTransform (306 ms)
+1: [ RUN      ] MsgConversion.getMovingTransformMeasuresMotionBetweenStamps
+1: [       OK ] MsgConversion.getMovingTransformMeasuresMotionBetweenStamps (0 ms)
+1: [ RUN      ] MsgConversion.getMovingTransformInterpolatesBetweenStamps
+1: [       OK ] MsgConversion.getMovingTransformInterpolatesBetweenStamps (0 ms)
+1: [ RUN      ] MsgConversion.getMovingTransformIsNullWithoutAFixedFrame
+1: [       OK ] MsgConversion.getMovingTransformIsNullWithoutAFixedFrame (0 ms)
+1: [ RUN      ] MsgConversion.convertScanMsgProducesALaserScan
+1: [       OK ] MsgConversion.convertScanMsgProducesALaserScan (1 ms)
+1: [ RUN      ] MsgConversion.convertScanMsgRejectsMalformedScans
+1: [       OK ] MsgConversion.convertScanMsgRejectsMalformedScans (0 ms)
+1: [ RUN      ] MsgConversion.convertScanMsgFailsWithoutTf
+1: [       OK ] MsgConversion.convertScanMsgFailsWithoutTf (0 ms)
+1: [ RUN      ] MsgConversion.convertScan3dMsgKeepsLocalTransformAndLimits
+1: [       OK ] MsgConversion.convertScan3dMsgKeepsLocalTransformAndLimits (0 ms)
+1: [ RUN      ] MsgConversion.convertScan3dMsgFailsWithoutTf
+1: [       OK ] MsgConversion.convertScan3dMsgFailsWithoutTf (0 ms)
+1: [ RUN      ] MsgConversion.landmarksFromROSAppliesTfAndDefaultVariance
+1: [       OK ] MsgConversion.landmarksFromROSAppliesTfAndDefaultVariance (0 ms)
+1: [ RUN      ] MsgConversion.landmarksFromROSCorrectsForOdometryMotion
+1: [       OK ] MsgConversion.landmarksFromROSCorrectsForOdometryMotion (0 ms)
+1: [ RUN      ] MsgConversion.landmarksFromROSKeepsProvidedCovariance
+1: [       OK ] MsgConversion.landmarksFromROSKeepsProvidedCovariance (0 ms)
+1: [ RUN      ] MsgConversion.landmarksFromROSRejectsNonPositiveIds
+1: [       OK ] MsgConversion.landmarksFromROSRejectsNonPositiveIds (0 ms)
+1: [ RUN      ] MsgConversion.deskewWithTfBufferSlerp
+1: [       OK ] MsgConversion.deskewWithTfBufferSlerp (0 ms)
+1: [ RUN      ] MsgConversion.deskewWithTfBufferPerPointLookup
+1: [       OK ] MsgConversion.deskewWithTfBufferPerPointLookup (1 ms)
+1: [ RUN      ] MsgConversion.deskewSlerpLinearizesNonLinearMotion
+1: [       OK ] MsgConversion.deskewSlerpLinearizesNonLinearMotion (0 ms)
+1: [ RUN      ] MsgConversion.deskewWithTfBufferFailsWithoutTf
+1: [       OK ] MsgConversion.deskewWithTfBufferFailsWithoutTf (0 ms)
+1: [ RUN      ] MsgConversion.convertRGBDMsgsSingleCamera
+1: [       OK ] MsgConversion.convertRGBDMsgsSingleCamera (0 ms)
+1: [ RUN      ] MsgConversion.convertRGBDMsgsColorOnlyRGBDImage
+1: [       OK ] MsgConversion.convertRGBDMsgsColorOnlyRGBDImage (0 ms)
+1: [ RUN      ] MsgConversion.convertRGBDMsgsMultiCameraSideBySide
+1: [       OK ] MsgConversion.convertRGBDMsgsMultiCameraSideBySide (0 ms)
+1: [ RUN      ] MsgConversion.convertRGBDMsgsSyncsToOdomStamp
+1: [       OK ] MsgConversion.convertRGBDMsgsSyncsToOdomStamp (0 ms)
+1: [ RUN      ] MsgConversion.convertRGBDMsgsSyncsEachCameraAtItsOwnStamp
+1: [       OK ] MsgConversion.convertRGBDMsgsSyncsEachCameraAtItsOwnStamp (0 ms)
+1: [ RUN      ] MsgConversion.convertRGBDMsgsPrefersTheDepthStampWhenTheyDiffer
+1: [       OK ] MsgConversion.convertRGBDMsgsPrefersTheDepthStampWhenTheyDiffer (0 ms)
+1: [ RUN      ] MsgConversion.convertRGBDMsgsMultiStereoBuildsOneModelPerPair
+1: [       OK ] MsgConversion.convertRGBDMsgsMultiStereoBuildsOneModelPerPair (0 ms)
+1: [ RUN      ] MsgConversion.convertRGBDMsgsSurvivesAFailedOdomLookup
+1: [       OK ] MsgConversion.convertRGBDMsgsSurvivesAFailedOdomLookup (0 ms)
+1: [ RUN      ] MsgConversion.convertCameraModelsMsgsRGBDFromCameraInfos
+1: [       OK ] MsgConversion.convertCameraModelsMsgsRGBDFromCameraInfos (0 ms)
+1: [ RUN      ] MsgConversion.convertCameraModelsMsgsStereoFromCameraInfos
+1: [       OK ] MsgConversion.convertCameraModelsMsgsStereoFromCameraInfos (0 ms)
+1: [ RUN      ] MsgConversion.convertCameraModelsMsgsFailsWithoutTheCameraTransform
+1: [       OK ] MsgConversion.convertCameraModelsMsgsFailsWithoutTheCameraTransform (0 ms)
+1: [ RUN      ] MsgConversion.convertStereoMsgSyncsToOdomStamp
+1: [       OK ] MsgConversion.convertStereoMsgSyncsToOdomStamp (0 ms)
+1: [ RUN      ] MsgConversion.convertScan3dMsgSyncsToOdomStamp
+1: [       OK ] MsgConversion.convertScan3dMsgSyncsToOdomStamp (0 ms)
+1: [ RUN      ] MsgConversion.convertScanMsgSyncsToOdomStamp
+1: [       OK ] MsgConversion.convertScanMsgSyncsToOdomStamp (0 ms)
+1: [ RUN      ] MsgConversion.convertScanMsgDeskewsWithOdometryTf
+1: [       OK ] MsgConversion.convertScanMsgDeskewsWithOdometryTf (0 ms)
+1: [ RUN      ] MsgConversion.convertScanMsgUsesTheScanAsItIsWithoutOdometryTf
+1: [       OK ] MsgConversion.convertScanMsgUsesTheScanAsItIsWithoutOdometryTf (0 ms)
+1: [ RUN      ] MsgConversion.convertRGBDMsgsRejectsBadEncoding
+1: [       OK ] MsgConversion.convertRGBDMsgsRejectsBadEncoding (0 ms)
+1: [ RUN      ] MsgConversion.convertRGBDMsgsFailsWithoutTf
+1: [       OK ] MsgConversion.convertRGBDMsgsFailsWithoutTf (0 ms)
+1: [ RUN      ] MsgConversion.convertRGBDMsgsCarriesLocalFeatures
+1: [       OK ] MsgConversion.convertRGBDMsgsCarriesLocalFeatures (0 ms)
+1: [ RUN      ] MsgConversion.convertStereoMsgProducesAStereoModel
+1: [       OK ] MsgConversion.convertStereoMsgProducesAStereoModel (0 ms)
+1: [ RUN      ] MsgConversion.convertStereoMsgConvertsColorToMono
+1: [       OK ] MsgConversion.convertStereoMsgConvertsColorToMono (0 ms)
+1: [ RUN      ] MsgConversion.convertStereoMsgRejectsBadEncoding
+1: [       OK ] MsgConversion.convertStereoMsgRejectsBadEncoding (0 ms)
+1: [ RUN      ] MsgConversion.convertStereoMsgFailsWithoutTf
+1: [       OK ] MsgConversion.convertStereoMsgFailsWithoutTf (0 ms)
+1: [ RUN      ] MsgConversion.imuRoundTrip
+1: [       OK ] MsgConversion.imuRoundTrip (0 ms)
+1: [ RUN      ] MsgConversion.compressedDepthRoundTrip
+1: [       OK ] MsgConversion.compressedDepthRoundTrip (1 ms)
+1: [ RUN      ] MsgConversion.compressedDepthTransportToRtabmapOldFormatIsPng
+1: [       OK ] MsgConversion.compressedDepthTransportToRtabmapOldFormatIsPng (0 ms)
+1: [ RUN      ] MsgConversion.compressedDepthUnsupported
+1: [       OK ] MsgConversion.compressedDepthUnsupported (0 ms)
+1: [ RUN      ] MsgConversion.uncompressDepthImageAcceptsEveryFormat
+1: [       OK ] MsgConversion.uncompressDepthImageAcceptsEveryFormat (0 ms)
+1: [ RUN      ] MsgConversion.uncompressDepthImageEmptyOrInvalid
+1: [       OK ] MsgConversion.uncompressDepthImageEmptyOrInvalid (0 ms)
+1: [ RUN      ] MsgConversion.compressDepthImageSetsTheFormat
+1: [       OK ] MsgConversion.compressDepthImageSetsTheFormat (0 ms)
+1: [ RUN      ] MsgConversion.compressDepthImageLegacyIsRtabmapFormat
+1: [       OK ] MsgConversion.compressDepthImageLegacyIsRtabmapFormat (5 ms)
+1: [ RUN      ] MsgConversion.compressDepthImageInMillimeters
+1: [       OK ] MsgConversion.compressDepthImageInMillimeters (0 ms)
+1: [ RUN      ] MsgConversion.rgbdImageToROSConvertsCompressedDepth
+1: [       OK ] MsgConversion.rgbdImageToROSConvertsCompressedDepth (0 ms)
+1: [ RUN      ] MsgConversion.rgbdImageToROSKeepsCompressedImages
+1: [       OK ] MsgConversion.rgbdImageToROSKeepsCompressedImages (0 ms)
+1: [ RUN      ] MsgConversion.toCompressedImageMsgSetsTheTransportFormat
+1: [       OK ] MsgConversion.toCompressedImageMsgSetsTheTransportFormat (0 ms)
+1: [ RUN      ] MsgConversion.compressedImageTransportFormatReads16BitsColor
+1: [       OK ] MsgConversion.compressedImageTransportFormatReads16BitsColor (0 ms)
+1: [ RUN      ] MsgConversion.compressedImageTransportFormatRejectsUnsupportedPngs
+1: [       OK ] MsgConversion.compressedImageTransportFormatRejectsUnsupportedPngs (0 ms)
+1: [ RUN      ] MsgConversion.compressedImageTransportFormatSkipsJpegMarkers
+1: [       OK ] MsgConversion.compressedImageTransportFormatSkipsJpegMarkers (0 ms)
+1: [ RUN      ] MsgConversion.rgbdImageToROSKeepsACompressedStereoPair
+1: [       OK ] MsgConversion.rgbdImageToROSKeepsACompressedStereoPair (1 ms)
+1: [ RUN      ] MsgConversion.sensorDataFromROSKeepsARawImageNextToACompressedOne
+1: [       OK ] MsgConversion.sensorDataFromROSKeepsARawImageNextToACompressedOne (0 ms)
+1: [ RUN      ] MsgConversion.rgbdImageFromROSKeepsFeatures
+1: [       OK ] MsgConversion.rgbdImageFromROSKeepsFeatures (0 ms)
+1: [----------] 175 tests from MsgConversion (330 ms total)
+1: 
+1: [----------] Global test environment tear-down
+1: [==========] 175 tests from 1 test suite ran. (330 ms total)
+1: [  PASSED  ] 175 tests.
+1: -- run_test.py: return code 0
+1: -- run_test.py: inject classname prefix into gtest result file '/home/hyukseong/code_devel01/rtabmap_ros/build/rtabmap_conversions/test_results/rtabmap_conversions/test_msg_conversion.gtest.xml'
+1: -- run_test.py: verify result file '/home/hyukseong/code_devel01/rtabmap_ros/build/rtabmap_conversions/test_results/rtabmap_conversions/test_msg_conversion.gtest.xml'
+1/1 Test #1: test_msg_conversion ..............   Passed    0.50 sec
+
+The following tests passed:
+	test_msg_conversion
+
+100% tests passed, 0 tests failed out of 1
+
+Label Time Summary:
+gtest    =   0.50 sec*proc (1 test)
+
+Total Test time (real) =   0.50 sec

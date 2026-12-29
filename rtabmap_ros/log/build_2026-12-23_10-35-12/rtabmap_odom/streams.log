@@ -1,0 +1,109 @@
+[0.013s] Invoking command in '/home/hyukseong/code_devel01/rtabmap_ros/build/rtabmap_odom': AMENT_PREFIX_PATH=/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_conversions:/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_conversions:/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_msgs:/home/hyukseong/ros2_ws/install/spark_fast_lio:/home/hyukseong/ros2_ws/install/rtabmap_ros:/home/hyukseong/ros2_ws/install/rtabmap_launch:/home/hyukseong/ros2_ws/install/isaac_sim_mobile_robot_rtab_map:/home/hyukseong/ros2_ws/install/rtabmap_demos:/home/hyukseong/ros2_ws/install/rtabmap_examples:/home/hyukseong/ros2_ws/install/rtabmap_viz:/home/hyukseong/ros2_ws/install/rtabmap_slam:/home/hyukseong/ros2_ws/install/rtabmap_odom:/home/hyukseong/ros2_ws/install/rtabmap_util:/home/hyukseong/ros2_ws/install/rtabmap_sync:/home/hyukseong/ros2_ws/install/rtabmap_rviz_plugins:/home/hyukseong/ros2_ws/install/rtabmap_conversions:/home/hyukseong/ros2_ws/install/rtabmap_msgs:/home/hyukseong/ros2_ws/install/rtabmap_costmap_plugins:/home/hyukseong/ros2_ws/install/rtabmap:/home/hyukseong/ros2_ws/install/isaac-sim-mobile-robot-rtab-map:/home/hyukseong/ros2_ws/install/rtabmap_python:/opt/ros/humble LD_LIBRARY_PATH=/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_conversions/lib:/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/hyukseong/code_devel01/rtabmap_ros/rtabmap_odom -DCMAKE_CXX_FLAGS=-I/home/hyukseong/code_devel01/rtabmap/corelib/include -I/home/hyukseong/code_devel01/rtabmap_ros/rtabmap_conversions/include -DRTABMap_DIR=/home/hyukseong/code_devel01/rtabmap/build -DCMAKE_INSTALL_PREFIX=/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_odom
+[0.018s] -- Found ament_cmake_ros: 0.10.1 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[0.085s] -- Found cv_bridge: 3.2.1 (/opt/ros/humble/share/cv_bridge/cmake)
+[0.101s] -- Found rosidl_generator_c: 3.1.9 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.102s] -- Found rosidl_adapter: 3.1.9 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.105s] -- Found rosidl_generator_cpp: 3.1.9 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.109s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.116s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.142s] -- Found image_geometry: 3.2.1 (/opt/ros/humble/share/image_geometry/cmake)
+[0.142s] -- Found laser_geometry: 2.4.1 (/opt/ros/humble/share/laser_geometry/cmake)
+[0.157s] -- Found rmw_implementation_cmake: 6.1.4 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.158s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.213s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.233s] -- Found message_filters: 4.3.20 (/opt/ros/humble/share/message_filters/cmake)
+[0.234s] -- Found nav_msgs: 4.9.2 (/opt/ros/humble/share/nav_msgs/cmake)
+[0.241s] -- Found pcl_conversions: 2.4.5 (/opt/ros/humble/share/pcl_conversions/cmake)
+[0.257s] -- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+[0.273s] -- FLANN found (include: /usr/include, lib: /usr/lib/x86_64-linux-gnu/libflann_cpp.so)
+[0.438s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[0.443s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[0.525s] -- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+[0.529s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[0.532s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[0.612s] -- Found Qhull version 8.0.2
+[0.690s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[0.766s] -- Found pcl_ros: 2.4.5 (/opt/ros/humble/share/pcl_ros/cmake)
+[0.772s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[0.805s] -- Found pluginlib: 5.1.5 (/opt/ros/humble/share/pluginlib/cmake)
+[0.811s] -- Found rtabmap_conversions: 0.23.13 (/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_conversions/share/rtabmap_conversions/cmake)
+[0.842s] -- Found rtabmap_util: 0.23.13 (/home/hyukseong/ros2_ws/install/rtabmap_util/share/rtabmap_util/cmake)
+[0.921s] -- Found gtest sources under '/opt/ros/humble/src/gtest_vendor': C++ tests using 'Google Test' will be built
+[0.993s] -- Configuring done
+[1.004s] CMake Error at CMakeLists.txt:98 (add_library):
+[1.004s]   Target "rtabmap_odom" links to target "rtabmap::gui" but the target was not
+[1.004s]   found.  Perhaps a find_package() call is missing for an IMPORTED target, or
+[1.004s]   an ALIAS target is missing?
+[1.004s] 
+[1.004s] 
+[1.005s] CMake Error at CMakeLists.txt:104 (add_library):
+[1.005s]   Target "rtabmap_odom_plugins" links to target "rtabmap::gui" but the target
+[1.005s]   was not found.  Perhaps a find_package() call is missing for an IMPORTED
+[1.005s]   target, or an ALIAS target is missing?
+[1.005s] 
+[1.005s] 
+[1.005s] CMake Error at CMakeLists.txt:119 (add_executable):
+[1.005s]   Target "rtabmap_rgbd_odometry" links to target "rtabmap::gui" but the
+[1.005s]   target was not found.  Perhaps a find_package() call is missing for an
+[1.005s]   IMPORTED target, or an ALIAS target is missing?
+[1.005s] 
+[1.005s] 
+[1.005s] CMake Error at CMakeLists.txt:123 (add_executable):
+[1.005s]   Target "rtabmap_stereo_odometry" links to target "rtabmap::gui" but the
+[1.005s]   target was not found.  Perhaps a find_package() call is missing for an
+[1.005s]   IMPORTED target, or an ALIAS target is missing?
+[1.005s] 
+[1.005s] 
+[1.005s] CMake Error at CMakeLists.txt:127 (add_executable):
+[1.005s]   Target "rtabmap_icp_odometry" links to target "rtabmap::gui" but the target
+[1.005s]   was not found.  Perhaps a find_package() call is missing for an IMPORTED
+[1.005s]   target, or an ALIAS target is missing?
+[1.005s] 
+[1.005s] 
+[1.005s] CMake Error at /opt/ros/humble/share/ament_cmake_gtest/cmake/ament_add_gtest_executable.cmake:50 (add_executable):
+[1.005s]   Target "test_odometry_ros" links to target "rtabmap::gui" but the target
+[1.005s]   was not found.  Perhaps a find_package() call is missing for an IMPORTED
+[1.005s]   target, or an ALIAS target is missing?
+[1.005s] Call Stack (most recent call first):
+[1.005s]   /opt/ros/humble/share/ament_cmake_gtest/cmake/ament_add_gtest_executable.cmake:37 (_ament_add_gtest_executable)
+[1.005s]   /opt/ros/humble/share/ament_cmake_gtest/cmake/ament_add_gtest.cmake:68 (ament_add_gtest_executable)
+[1.005s]   CMakeLists.txt:184 (ament_add_gtest)
+[1.005s]   CMakeLists.txt:202 (rtabmap_odom_add_node_test)
+[1.005s] 
+[1.005s] 
+[1.005s] CMake Error at /opt/ros/humble/share/ament_cmake_gtest/cmake/ament_add_gtest_executable.cmake:50 (add_executable):
+[1.005s]   Target "test_rgbd_odometry" links to target "rtabmap::gui" but the target
+[1.005s]   was not found.  Perhaps a find_package() call is missing for an IMPORTED
+[1.005s]   target, or an ALIAS target is missing?
+[1.005s] Call Stack (most recent call first):
+[1.005s]   /opt/ros/humble/share/ament_cmake_gtest/cmake/ament_add_gtest_executable.cmake:37 (_ament_add_gtest_executable)
+[1.005s]   /opt/ros/humble/share/ament_cmake_gtest/cmake/ament_add_gtest.cmake:68 (ament_add_gtest_executable)
+[1.005s]   CMakeLists.txt:184 (ament_add_gtest)
+[1.005s]   CMakeLists.txt:203 (rtabmap_odom_add_node_test)
+[1.005s] 
+[1.006s] 
+[1.006s] CMake Error at /opt/ros/humble/share/ament_cmake_gtest/cmake/ament_add_gtest_executable.cmake:50 (add_executable):
+[1.006s]   Target "test_stereo_odometry" links to target "rtabmap::gui" but the target
+[1.006s]   was not found.  Perhaps a find_package() call is missing for an IMPORTED
+[1.006s]   target, or an ALIAS target is missing?
+[1.006s] Call Stack (most recent call first):
+[1.006s]   /opt/ros/humble/share/ament_cmake_gtest/cmake/ament_add_gtest_executable.cmake:37 (_ament_add_gtest_executable)
+[1.006s]   /opt/ros/humble/share/ament_cmake_gtest/cmake/ament_add_gtest.cmake:68 (ament_add_gtest_executable)
+[1.006s]   CMakeLists.txt:184 (ament_add_gtest)
+[1.006s]   CMakeLists.txt:204 (rtabmap_odom_add_node_test)
+[1.006s] 
+[1.006s] 
+[1.006s] CMake Error at /opt/ros/humble/share/ament_cmake_gtest/cmake/ament_add_gtest_executable.cmake:50 (add_executable):
+[1.006s]   Target "test_icp_odometry" links to target "rtabmap::gui" but the target
+[1.006s]   was not found.  Perhaps a find_package() call is missing for an IMPORTED
+[1.006s]   target, or an ALIAS target is missing?
+[1.006s] Call Stack (most recent call first):
+[1.006s]   /opt/ros/humble/share/ament_cmake_gtest/cmake/ament_add_gtest_executable.cmake:37 (_ament_add_gtest_executable)
+[1.006s]   /opt/ros/humble/share/ament_cmake_gtest/cmake/ament_add_gtest.cmake:68 (ament_add_gtest_executable)
+[1.006s]   CMakeLists.txt:184 (ament_add_gtest)
+[1.006s]   CMakeLists.txt:205 (rtabmap_odom_add_node_test)
+[1.006s] 
+[1.006s] 
+[1.158s] -- Generating done
+[1.160s] CMake Generate step failed.  Build files cannot be regenerated correctly.
+[1.172s] Invoked command in '/home/hyukseong/code_devel01/rtabmap_ros/build/rtabmap_odom' returned '1': AMENT_PREFIX_PATH=/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_conversions:/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_conversions:/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_msgs:/home/hyukseong/ros2_ws/install/spark_fast_lio:/home/hyukseong/ros2_ws/install/rtabmap_ros:/home/hyukseong/ros2_ws/install/rtabmap_launch:/home/hyukseong/ros2_ws/install/isaac_sim_mobile_robot_rtab_map:/home/hyukseong/ros2_ws/install/rtabmap_demos:/home/hyukseong/ros2_ws/install/rtabmap_examples:/home/hyukseong/ros2_ws/install/rtabmap_viz:/home/hyukseong/ros2_ws/install/rtabmap_slam:/home/hyukseong/ros2_ws/install/rtabmap_odom:/home/hyukseong/ros2_ws/install/rtabmap_util:/home/hyukseong/ros2_ws/install/rtabmap_sync:/home/hyukseong/ros2_ws/install/rtabmap_rviz_plugins:/home/hyukseong/ros2_ws/install/rtabmap_conversions:/home/hyukseong/ros2_ws/install/rtabmap_msgs:/home/hyukseong/ros2_ws/install/rtabmap_costmap_plugins:/home/hyukseong/ros2_ws/install/rtabmap:/home/hyukseong/ros2_ws/install/isaac-sim-mobile-robot-rtab-map:/home/hyukseong/ros2_ws/install/rtabmap_python:/opt/ros/humble LD_LIBRARY_PATH=/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_conversions/lib:/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/hyukseong/code_devel01/rtabmap_ros/rtabmap_odom -DCMAKE_CXX_FLAGS=-I/home/hyukseong/code_devel01/rtabmap/corelib/include -I/home/hyukseong/code_devel01/rtabmap_ros/rtabmap_conversions/include -DRTABMap_DIR=/home/hyukseong/code_devel01/rtabmap/build -DCMAKE_INSTALL_PREFIX=/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_odom

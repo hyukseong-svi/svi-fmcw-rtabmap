@@ -1,0 +1,100 @@
+[0.012s] Invoking command in '/home/hyukseong/code_devel01/rtabmap_ros/build/rtabmap_odom': AMENT_PREFIX_PATH=/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_conversions:/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_conversions:/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_msgs:/home/hyukseong/ros2_ws/install/spark_fast_lio:/home/hyukseong/ros2_ws/install/rtabmap_ros:/home/hyukseong/ros2_ws/install/rtabmap_launch:/home/hyukseong/ros2_ws/install/isaac_sim_mobile_robot_rtab_map:/home/hyukseong/ros2_ws/install/rtabmap_demos:/home/hyukseong/ros2_ws/install/rtabmap_examples:/home/hyukseong/ros2_ws/install/rtabmap_viz:/home/hyukseong/ros2_ws/install/rtabmap_slam:/home/hyukseong/ros2_ws/install/rtabmap_odom:/home/hyukseong/ros2_ws/install/rtabmap_util:/home/hyukseong/ros2_ws/install/rtabmap_sync:/home/hyukseong/ros2_ws/install/rtabmap_rviz_plugins:/home/hyukseong/ros2_ws/install/rtabmap_conversions:/home/hyukseong/ros2_ws/install/rtabmap_msgs:/home/hyukseong/ros2_ws/install/rtabmap_costmap_plugins:/home/hyukseong/ros2_ws/install/rtabmap:/home/hyukseong/ros2_ws/install/isaac-sim-mobile-robot-rtab-map:/home/hyukseong/ros2_ws/install/rtabmap_python:/opt/ros/humble LD_LIBRARY_PATH=/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_conversions/lib:/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/hyukseong/code_devel01/rtabmap_ros/rtabmap_odom -DCMAKE_CXX_FLAGS=-I/home/hyukseong/code_devel01/rtabmap/corelib/include -I/home/hyukseong/code_devel01/rtabmap_ros/rtabmap_conversions/include -DRTABMap_DIR=/home/hyukseong/ros2_ws/install/rtabmap/lib/rtabmap-0.24 -DCMAKE_INSTALL_PREFIX=/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_odom
+[0.019s] -- Found ament_cmake_ros: 0.10.1 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[0.085s] -- Found cv_bridge: 3.2.1 (/opt/ros/humble/share/cv_bridge/cmake)
+[0.099s] -- Found rosidl_generator_c: 3.1.9 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.100s] -- Found rosidl_adapter: 3.1.9 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.103s] -- Found rosidl_generator_cpp: 3.1.9 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.107s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.116s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.138s] -- Found image_geometry: 3.2.1 (/opt/ros/humble/share/image_geometry/cmake)
+[0.139s] -- Found laser_geometry: 2.4.1 (/opt/ros/humble/share/laser_geometry/cmake)
+[0.154s] -- Found rmw_implementation_cmake: 6.1.4 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.155s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.211s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.231s] -- Found message_filters: 4.3.20 (/opt/ros/humble/share/message_filters/cmake)
+[0.231s] -- Found nav_msgs: 4.9.2 (/opt/ros/humble/share/nav_msgs/cmake)
+[0.238s] -- Found pcl_conversions: 2.4.5 (/opt/ros/humble/share/pcl_conversions/cmake)
+[0.255s] -- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+[0.271s] -- FLANN found (include: /usr/include, lib: /usr/lib/x86_64-linux-gnu/libflann_cpp.so)
+[0.447s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[0.451s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[0.528s] -- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+[0.532s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[0.537s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[0.613s] -- Found Qhull version 8.0.2
+[0.691s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[0.766s] -- Found pcl_ros: 2.4.5 (/opt/ros/humble/share/pcl_ros/cmake)
+[0.772s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[0.805s] -- Found pluginlib: 5.1.5 (/opt/ros/humble/share/pluginlib/cmake)
+[0.812s] -- Found rtabmap_conversions: 0.23.13 (/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_conversions/share/rtabmap_conversions/cmake)
+[0.835s] -- Found rtabmap_util: 0.23.13 (/home/hyukseong/ros2_ws/install/rtabmap_util/share/rtabmap_util/cmake)
+[0.917s] -- Found gtest sources under '/opt/ros/humble/src/gtest_vendor': C++ tests using 'Google Test' will be built
+[0.990s] -- Configuring done
+[1.160s] -- Generating done
+[1.188s] -- Build files have been written to: /home/hyukseong/code_devel01/rtabmap_ros/build/rtabmap_odom
+[1.202s] Invoked command in '/home/hyukseong/code_devel01/rtabmap_ros/build/rtabmap_odom' returned '0': AMENT_PREFIX_PATH=/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_conversions:/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_conversions:/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_msgs:/home/hyukseong/ros2_ws/install/spark_fast_lio:/home/hyukseong/ros2_ws/install/rtabmap_ros:/home/hyukseong/ros2_ws/install/rtabmap_launch:/home/hyukseong/ros2_ws/install/isaac_sim_mobile_robot_rtab_map:/home/hyukseong/ros2_ws/install/rtabmap_demos:/home/hyukseong/ros2_ws/install/rtabmap_examples:/home/hyukseong/ros2_ws/install/rtabmap_viz:/home/hyukseong/ros2_ws/install/rtabmap_slam:/home/hyukseong/ros2_ws/install/rtabmap_odom:/home/hyukseong/ros2_ws/install/rtabmap_util:/home/hyukseong/ros2_ws/install/rtabmap_sync:/home/hyukseong/ros2_ws/install/rtabmap_rviz_plugins:/home/hyukseong/ros2_ws/install/rtabmap_conversions:/home/hyukseong/ros2_ws/install/rtabmap_msgs:/home/hyukseong/ros2_ws/install/rtabmap_costmap_plugins:/home/hyukseong/ros2_ws/install/rtabmap:/home/hyukseong/ros2_ws/install/isaac-sim-mobile-robot-rtab-map:/home/hyukseong/ros2_ws/install/rtabmap_python:/opt/ros/humble LD_LIBRARY_PATH=/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_conversions/lib:/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/hyukseong/code_devel01/rtabmap_ros/rtabmap_odom -DCMAKE_CXX_FLAGS=-I/home/hyukseong/code_devel01/rtabmap/corelib/include -I/home/hyukseong/code_devel01/rtabmap_ros/rtabmap_conversions/include -DRTABMap_DIR=/home/hyukseong/ros2_ws/install/rtabmap/lib/rtabmap-0.24 -DCMAKE_INSTALL_PREFIX=/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_odom
+[1.203s] Invoking command in '/home/hyukseong/code_devel01/rtabmap_ros/build/rtabmap_odom': AMENT_PREFIX_PATH=/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_conversions:/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_conversions:/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_msgs:/home/hyukseong/ros2_ws/install/spark_fast_lio:/home/hyukseong/ros2_ws/install/rtabmap_ros:/home/hyukseong/ros2_ws/install/rtabmap_launch:/home/hyukseong/ros2_ws/install/isaac_sim_mobile_robot_rtab_map:/home/hyukseong/ros2_ws/install/rtabmap_demos:/home/hyukseong/ros2_ws/install/rtabmap_examples:/home/hyukseong/ros2_ws/install/rtabmap_viz:/home/hyukseong/ros2_ws/install/rtabmap_slam:/home/hyukseong/ros2_ws/install/rtabmap_odom:/home/hyukseong/ros2_ws/install/rtabmap_util:/home/hyukseong/ros2_ws/install/rtabmap_sync:/home/hyukseong/ros2_ws/install/rtabmap_rviz_plugins:/home/hyukseong/ros2_ws/install/rtabmap_conversions:/home/hyukseong/ros2_ws/install/rtabmap_msgs:/home/hyukseong/ros2_ws/install/rtabmap_costmap_plugins:/home/hyukseong/ros2_ws/install/rtabmap:/home/hyukseong/ros2_ws/install/isaac-sim-mobile-robot-rtab-map:/home/hyukseong/ros2_ws/install/rtabmap_python:/opt/ros/humble LD_LIBRARY_PATH=/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_conversions/lib:/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/hyukseong/code_devel01/rtabmap_ros/build/rtabmap_odom -- -j24 -l24
+[1.237s] Consolidate compiler generated dependencies of target gtest_main
+[1.237s] Consolidate compiler generated dependencies of target gtest
+[1.240s] Consolidate compiler generated dependencies of target rtabmap_odom
+[1.244s] [  8%] Building CXX object gtest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o
+[1.244s] [  8%] Building CXX object gtest/CMakeFiles/gtest.dir/src/gtest-all.cc.o
+[1.256s] [ 12%] Building CXX object CMakeFiles/rtabmap_odom.dir/src/OdometryROS.cpp.o
+[1.624s] [ 16%] Linking CXX static library libgtest_main.a
+[1.646s] [ 16%] Built target gtest_main
+[2.621s] [ 20%] Linking CXX static library libgtest.a
+[2.656s] [ 20%] Built target gtest
+[11.756s] [ 25%] Linking CXX shared library librtabmap_odom.so
+[13.101s] [ 25%] Built target rtabmap_odom
+[13.120s] Consolidate compiler generated dependencies of target rtabmap_odom_plugins
+[13.140s] [ 29%] Building CXX object CMakeFiles/rtabmap_odom_plugins.dir/src/nodelets/stereo_odometry.cpp.o
+[13.141s] [ 33%] Building CXX object CMakeFiles/rtabmap_odom_plugins.dir/src/nodelets/rgbd_odometry.cpp.o
+[13.141s] [ 37%] Building CXX object CMakeFiles/rtabmap_odom_plugins.dir/src/nodelets/icp_odometry.cpp.o
+[27.794s] [ 41%] Linking CXX shared library librtabmap_odom_plugins.so
+[30.386s] [ 41%] Built target rtabmap_odom_plugins
+[30.408s] [ 45%] Building CXX object CMakeFiles/test_rgbd_odometry.dir/test/test_rgbd_odometry.cpp.o
+[30.408s] [ 50%] Building CXX object CMakeFiles/test_odometry_ros.dir/test/test_odometry_ros.cpp.o
+[30.408s] [ 54%] Building CXX object CMakeFiles/rtabmap_rgbd_odometry.dir/src/RGBDOdometryNode.cpp.o
+[30.408s] [ 58%] Building CXX object CMakeFiles/test_icp_odometry.dir/test/test_icp_odometry.cpp.o
+[30.410s] [ 62%] Building CXX object CMakeFiles/test_stereo_odometry.dir/test/test_stereo_odometry.cpp.o
+[30.410s] [ 66%] Building CXX object CMakeFiles/rtabmap_icp_odometry.dir/src/ICPOdometryNode.cpp.o
+[30.410s] [ 70%] Building CXX object CMakeFiles/rtabmap_stereo_odometry.dir/src/StereoOdometryNode.cpp.o
+[36.079s] [ 75%] Linking CXX executable icp_odometry
+[36.167s] [ 79%] Linking CXX executable rgbd_odometry
+[36.310s] [ 83%] Linking CXX executable stereo_odometry
+[38.330s] /usr/bin/ld: librtabmap_odom_plugins.so: undefined reference to `rtabmap::LaserScan::isScanHasFMCW(rtabmap::LaserScan::Format const&)'
+[38.350s] collect2: error: ld returned 1 exit status
+[38.352s] gmake[2]: *** [CMakeFiles/rtabmap_icp_odometry.dir/build.make:524: icp_odometry] Error 1
+[38.352s] gmake[1]: *** [CMakeFiles/Makefile2:278: CMakeFiles/rtabmap_icp_odometry.dir/all] Error 2
+[38.352s] gmake[1]: *** Waiting for unfinished jobs....
+[38.509s] /usr/bin/ld: librtabmap_odom_plugins.so: undefined reference to `rtabmap::LaserScan::isScanHasFMCW(rtabmap::LaserScan::Format const&)'
+[38.528s] collect2: error: ld returned 1 exit status
+[38.531s] gmake[2]: *** [CMakeFiles/rtabmap_rgbd_odometry.dir/build.make:524: rgbd_odometry] Error 1
+[38.531s] gmake[1]: *** [CMakeFiles/Makefile2:224: CMakeFiles/rtabmap_rgbd_odometry.dir/all] Error 2
+[38.540s] /usr/bin/ld: librtabmap_odom_plugins.so: undefined reference to `rtabmap::LaserScan::isScanHasFMCW(rtabmap::LaserScan::Format const&)'
+[38.558s] collect2: error: ld returned 1 exit status
+[38.560s] gmake[2]: *** [CMakeFiles/rtabmap_stereo_odometry.dir/build.make:524: stereo_odometry] Error 1
+[38.561s] gmake[1]: *** [CMakeFiles/Makefile2:251: CMakeFiles/rtabmap_stereo_odometry.dir/all] Error 2
+[45.293s] [ 87%] Linking CXX executable test_stereo_odometry
+[46.857s] [ 91%] Linking CXX executable test_odometry_ros
+[47.484s] [ 95%] Linking CXX executable test_rgbd_odometry
+[48.453s] /usr/bin/ld: librtabmap_odom_plugins.so: undefined reference to `rtabmap::LaserScan::isScanHasFMCW(rtabmap::LaserScan::Format const&)'
+[48.498s] collect2: error: ld returned 1 exit status
+[48.500s] gmake[2]: *** [CMakeFiles/test_stereo_odometry.dir/build.make:568: test_stereo_odometry] Error 1
+[48.500s] gmake[1]: *** [CMakeFiles/Makefile2:365: CMakeFiles/test_stereo_odometry.dir/all] Error 2
+[49.931s] /usr/bin/ld: librtabmap_odom_plugins.so: undefined reference to `rtabmap::LaserScan::isScanHasFMCW(rtabmap::LaserScan::Format const&)'
+[49.980s] collect2: error: ld returned 1 exit status
+[49.982s] gmake[2]: *** [CMakeFiles/test_odometry_ros.dir/build.make:568: test_odometry_ros] Error 1
+[49.982s] gmake[1]: *** [CMakeFiles/Makefile2:307: CMakeFiles/test_odometry_ros.dir/all] Error 2
+[50.414s] /usr/bin/ld: librtabmap_odom_plugins.so: undefined reference to `rtabmap::LaserScan::isScanHasFMCW(rtabmap::LaserScan::Format const&)'
+[50.459s] collect2: error: ld returned 1 exit status
+[50.461s] gmake[2]: *** [CMakeFiles/test_rgbd_odometry.dir/build.make:568: test_rgbd_odometry] Error 1
+[50.461s] gmake[1]: *** [CMakeFiles/Makefile2:336: CMakeFiles/test_rgbd_odometry.dir/all] Error 2
+[50.975s] [100%] Linking CXX executable test_icp_odometry
+[54.036s] /usr/bin/ld: CMakeFiles/test_icp_odometry.dir/test/test_icp_odometry.cpp.o: in function `rtabmap::LaserScan::hasFMCW() const':
+[54.037s] test_icp_odometry.cpp:(.text._ZNK7rtabmap9LaserScan7hasFMCWEv[_ZNK7rtabmap9LaserScan7hasFMCWEv]+0x1c): undefined reference to `rtabmap::LaserScan::isScanHasFMCW(rtabmap::LaserScan::Format const&)'
+[54.167s] collect2: error: ld returned 1 exit status
+[54.169s] gmake[2]: *** [CMakeFiles/test_icp_odometry.dir/build.make:568: test_icp_odometry] Error 1
+[54.170s] gmake[1]: *** [CMakeFiles/Makefile2:394: CMakeFiles/test_icp_odometry.dir/all] Error 2
+[54.170s] gmake: *** [Makefile:146: all] Error 2
+[54.171s] Invoked command in '/home/hyukseong/code_devel01/rtabmap_ros/build/rtabmap_odom' returned '2': AMENT_PREFIX_PATH=/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_conversions:/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_conversions:/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_msgs:/home/hyukseong/ros2_ws/install/spark_fast_lio:/home/hyukseong/ros2_ws/install/rtabmap_ros:/home/hyukseong/ros2_ws/install/rtabmap_launch:/home/hyukseong/ros2_ws/install/isaac_sim_mobile_robot_rtab_map:/home/hyukseong/ros2_ws/install/rtabmap_demos:/home/hyukseong/ros2_ws/install/rtabmap_examples:/home/hyukseong/ros2_ws/install/rtabmap_viz:/home/hyukseong/ros2_ws/install/rtabmap_slam:/home/hyukseong/ros2_ws/install/rtabmap_odom:/home/hyukseong/ros2_ws/install/rtabmap_util:/home/hyukseong/ros2_ws/install/rtabmap_sync:/home/hyukseong/ros2_ws/install/rtabmap_rviz_plugins:/home/hyukseong/ros2_ws/install/rtabmap_conversions:/home/hyukseong/ros2_ws/install/rtabmap_msgs:/home/hyukseong/ros2_ws/install/rtabmap_costmap_plugins:/home/hyukseong/ros2_ws/install/rtabmap:/home/hyukseong/ros2_ws/install/isaac-sim-mobile-robot-rtab-map:/home/hyukseong/ros2_ws/install/rtabmap_python:/opt/ros/humble LD_LIBRARY_PATH=/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_conversions/lib:/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/hyukseong/code_devel01/rtabmap_ros/install/rtabmap_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/hyukseong/code_devel01/rtabmap_ros/build/rtabmap_odom -- -j24 -l24
