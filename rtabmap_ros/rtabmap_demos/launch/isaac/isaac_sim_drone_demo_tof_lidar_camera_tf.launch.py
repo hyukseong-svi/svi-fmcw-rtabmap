@@ -152,7 +152,9 @@ def generate_launch_description():
         DeclareLaunchArgument(
             'mcap_path',
             default_value=os.path.expanduser(
-                '~/Documents/Test_1222_ToF_LiDAR_CameraTF_0.mcap'
+                #'~/Documents/Test_1222_ToF_LiDAR_CameraTF_0.mcap'
+                '~/Documents/1229_WaterTower_TopOnly_ToF_Continuous_0.mcap'
+                #'~/Documents/1229_WaterTowerTop_ToF_Continuous_0.mcap'
             ),
             description='ToF camera and LiDAR MCAP path.',
         ),

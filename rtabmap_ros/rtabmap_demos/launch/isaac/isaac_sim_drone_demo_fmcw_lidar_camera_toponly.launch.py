@@ -18,6 +18,9 @@ def generate_launch_description():
     bag_rate = LaunchConfiguration('bag_rate')
     start_offset = LaunchConfiguration('start_offset')
     lidar_topic = LaunchConfiguration('lidar_topic')
+    rgb_topic = LaunchConfiguration('rgb_topic')
+    depth_topic = LaunchConfiguration('depth_topic')
+    camera_info_topic = LaunchConfiguration('camera_info_topic')
     imu_topic = LaunchConfiguration('imu_topic')
     tf_topic = LaunchConfiguration('tf_topic')
     tf_static_topic = LaunchConfiguration('tf_static_topic')
@@ -26,6 +29,7 @@ def generate_launch_description():
     odom_frame_id = LaunchConfiguration('odom_frame_id')
     map_frame_id = LaunchConfiguration('map_frame_id')
     database_path = LaunchConfiguration('database_path')
+    save_raw_scans = LaunchConfiguration('save_raw_scans')
 
     rtabmap_parameters = {
         'use_sim_time': use_sim_time,
@@ -53,7 +57,7 @@ def generate_launch_description():
         'RGBD/ProximityBySpace': 'false',
         'RGBD/ProximityPathMaxNeighbors': '0',
         'Icp/VoxelSize': '0.1',
-        'Icp/MaxCorrespondenceDistance': '8.0',
+        'Icp/MaxCorrespondenceDistance': '0.5',
         'Icp/MaxTranslation': '8.0',
         'Icp/PointToPlane': 'true',
         'Icp/Iterations': '30',
@@ -121,6 +125,7 @@ def generate_launch_description():
     )
 
     raw_scan_saver = Node(
+        condition=IfCondition(save_raw_scans),
         package='rtabmap_demos',
         executable='save_fmcw_scans_to_pcd.py',
         name='fmcw_scan_pcd_saver',
@@ -158,6 +163,22 @@ def generate_launch_description():
         parameters=[{'use_sim_time': use_sim_time}],
     )
 
+    rgb_image_view = Node(
+        package='rqt_image_view',
+        executable='rqt_image_view',
+        name='rgb_image_view',
+        arguments=[rgb_topic],
+        output='screen',
+    )
+
+    depth_image_view = Node(
+        package='rqt_image_view',
+        executable='rqt_image_view',
+        name='depth_image_view',
+        arguments=[depth_topic],
+        output='screen',
+    )
+
     sensor_frame_marker = Node(
         condition=IfCondition(LaunchConfiguration('rviz')),
         package='rtabmap_demos',
@@ -180,7 +201,8 @@ def generate_launch_description():
             '--rate', bag_rate,
             '--disable-keyboard-controls',
             '--topics',
-            lidar_topic, imu_topic, tf_topic, tf_static_topic, clock_topic,
+            lidar_topic, rgb_topic, depth_topic, camera_info_topic,
+            imu_topic, tf_topic, tf_static_topic, clock_topic,
         ],
         output='screen',
     )
@@ -191,13 +213,29 @@ def generate_launch_description():
             'mcap_path',
             default_value=os.path.expanduser(
                 '~/Documents/1223_FMCW_WaterTower_Continuous_TopOnly_0.mcap'
+                #'~/Documents/1229_WaterTowerTop_ToF_Continuous_0.mcap'
             ),
             description='Continuous TopOnly FMCW Water Tower MCAP.',
         ),
         DeclareLaunchArgument('play_bag', default_value='true'),
-        DeclareLaunchArgument('bag_rate', default_value='1.0'),
+        DeclareLaunchArgument('bag_rate', default_value='5.0'),
         DeclareLaunchArgument('start_offset', default_value='0.0'),
         DeclareLaunchArgument('lidar_topic', default_value='/fmcw/points'),
+        DeclareLaunchArgument(
+            'rgb_topic',
+            default_value='/drone1/camera/color/image_raw',
+            description='RGB camera image topic.',
+        ),
+        DeclareLaunchArgument(
+            'depth_topic',
+            default_value='/drone1/camera/depth',
+            description='Depth camera image topic.',
+        ),
+        DeclareLaunchArgument(
+            'camera_info_topic',
+            default_value='/drone1/camera/color/camera_info',
+            description='RGB camera calibration topic.',
+        ),
         DeclareLaunchArgument('imu_topic', default_value='/drone1/sensors/imu'),
         DeclareLaunchArgument('tf_topic', default_value='/tf'),
         DeclareLaunchArgument('tf_static_topic', default_value='/tf_static'),
@@ -225,6 +263,11 @@ def generate_launch_description():
             default_value=os.path.expanduser('~/Documents/fmcw_scan_pcd'),
             description='Directory for one raw PCD file per FMCW scan.',
         ),
+        DeclareLaunchArgument(
+            'save_raw_scans',
+            default_value='false',
+            description='Read the MCAP and export every FMCW scan to a PCD file.',
+        ),
         DeclareLaunchArgument('rtabmap_viz', default_value='true'),
         DeclareLaunchArgument('rviz', default_value='true'),
         rtabmap,
@@ -234,5 +277,7 @@ def generate_launch_description():
         rtabmap_viz,
         sensor_frame_marker,
         rviz,
+        rgb_image_view,
+        depth_image_view,
         play_mcap,
     ])
